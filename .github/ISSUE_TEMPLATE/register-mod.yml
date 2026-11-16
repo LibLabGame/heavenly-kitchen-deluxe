@@ -1,0 +1,76 @@
+name: Register a mod
+description: Ask for your mod to be listed in the in-game Marketplace (mods.json).
+title: "Register mod: "
+labels: ["mod-registration"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for making a mod! We add it to `mods.json` once we have checked it. Read
+        `docs/modding/README.md`, section 9, first. Being listed does not make a mod verified.
+  - type: input
+    id: repo
+    attributes:
+      label: Repository
+      description: The public GitHub repository whose Releases hold your compiled .hkmod.
+      placeholder: https://github.com/yourname/hk-my-mod
+    validations:
+      required: true
+  - type: input
+    id: group
+    attributes:
+      label: Group id
+      description: Must be io.github.<the repository owner>.
+      placeholder: io.github.yourname
+    validations:
+      required: true
+  - type: input
+    id: mod_id
+    attributes:
+      label: Mod id
+      description: The `id` in your mod.yml.
+      placeholder: my_mod
+    validations:
+      required: true
+  - type: input
+    id: name
+    attributes:
+      label: Name
+      description: As shown in the Marketplace (English).
+    validations:
+      required: true
+  - type: input
+    id: summary
+    attributes:
+      label: Summary
+      description: One line, up to 60 characters, in English.
+      placeholder: 12 street-food dishes and a taco cart
+    validations:
+      required: true
+  - type: dropdown
+    id: tags
+    attributes:
+      label: What does it add or change?
+      multiple: true
+      options: [dishes, appliances, cards, quests, rooms, characters, music and sound, translation, balance]
+    validations:
+      required: true
+  - type: input
+    id: asset
+    attributes:
+      label: Release asset name
+      description: The file name pattern of the .hkmod in your releases.
+      placeholder: my_mod-*.hkmod
+    validations:
+      required: true
+  - type: checkboxes
+    id: rules
+    attributes:
+      label: Rules
+      options:
+        - label: The content is mine or I have the right to share it, and it uses no LibLab art, models or audio.
+          required: true
+        - label: The content is suitable for everyone (no hateful, sexual or violent content, no real brands).
+          required: true
+        - label: I will keep old releases available, so franchises that use them keep opening.
+          required: true
