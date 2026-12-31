@@ -1,0 +1,302 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "definitions": {
+    "entry": {
+      "additionalProperties": false,
+      "properties": {
+        "adds_service": {
+          "enum": [
+            "takeaway",
+            "dine_in"
+          ]
+        },
+        "advancement_station": {
+          "description": "An id in appliances: bare, alias:id (base:griddle) or in full.",
+          "pattern": "^([a-z0-9_.-]+:)?[a-z0-9_/]+$",
+          "type": "string"
+        },
+        "appears_when_active_mains_at_least": {
+          "maximum": 20.0,
+          "minimum": 0.0,
+          "type": "integer"
+        },
+        "bonus": {
+          "additionalProperties": false,
+          "properties": {
+            "count": {
+              "maximum": 10.0,
+              "minimum": 1.0,
+              "type": "integer"
+            },
+            "station": {
+              "description": "An id in appliances: bare, alias:id (base:griddle) or in full.",
+              "pattern": "^([a-z0-9_.-]+:)?[a-z0-9_/]+$",
+              "type": "string"
+            }
+          },
+          "required": [
+            "station"
+          ],
+          "type": "object"
+        },
+        "category": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "changed_from_v1": {
+          "anyOf": [
+            {},
+            {
+              "type": "null"
+            }
+          ],
+          "description": "Design history; the game does not read it."
+        },
+        "debuff": {
+          "additionalProperties": false,
+          "properties": {
+            "delta": {
+              "maximum": 1000.0,
+              "minimum": -1000.0,
+              "type": "number"
+            },
+            "scope": {
+              "description": "An id in appliances: bare, alias:id (base:griddle) or in full.",
+              "pattern": "^([a-z0-9_.-]+:)?[a-z0-9_/]+$",
+              "type": "string"
+            },
+            "stat": {
+              "enum": [
+                "agile_pct",
+                "auto_checkout",
+                "auto_seat",
+                "burn_window_pct",
+                "carry_capacity",
+                "chef_move_speed_pct",
+                "chef_work_speed_cutting_pct",
+                "chef_work_speed_pct",
+                "cook_time_pct",
+                "decision_time_pct",
+                "different_meal_chance_pp",
+                "dish_clean_duration_pct",
+                "dish_clean_time_pct",
+                "extra_tip_chance_pp",
+                "fast_handoff_tip_pct",
+                "hide_patience_bars",
+                "hide_progress",
+                "loan_target_pct",
+                "messy_eater_chance_pp",
+                "mop_time_pct",
+                "oil_spill_rate_pct",
+                "open_duration_pct",
+                "order_on_tap",
+                "overtime",
+                "patience_base_pct",
+                "rush_wave_frequency_pct",
+                "shared_meal_chance_pp",
+                "side_dish_tip_pct",
+                "side_patience_reset",
+                "snack_restore_mult",
+                "spawn_group_size_pct",
+                "surge_group_size_cap",
+                "tip_clean_table_pct",
+                "tip_multiplier_pct",
+                "tip_payout_pct",
+                "upgrade_cost_pct",
+                "wave_frequency_pct"
+              ]
+            }
+          },
+          "required": [
+            "stat"
+          ],
+          "type": "object"
+        },
+        "demand_pct": {
+          "maximum": 1000.0,
+          "minimum": 0.0,
+          "type": "number"
+        },
+        "disabled": {
+          "description": "Never drafted and not listed as a card to find; a save that holds it still loads (#1408).",
+          "type": "boolean"
+        },
+        "dish": {
+          "description": "An id in dishes: bare, alias:id (base:griddle) or in full.",
+          "pattern": "^([a-z0-9_.-]+:)?[a-z0-9_/]+$",
+          "type": "string"
+        },
+        "downside_text": {
+          "description": "Plain text, or @key for a string in lang/.",
+          "type": "string"
+        },
+        "effect": {
+          "additionalProperties": false,
+          "properties": {
+            "stat": {
+              "enum": [
+                "agile_pct",
+                "auto_checkout",
+                "auto_seat",
+                "burn_window_pct",
+                "carry_capacity",
+                "chef_move_speed_pct",
+                "chef_work_speed_cutting_pct",
+                "chef_work_speed_pct",
+                "cook_time_pct",
+                "decision_time_pct",
+                "different_meal_chance_pp",
+                "dish_clean_duration_pct",
+                "dish_clean_time_pct",
+                "extra_tip_chance_pp",
+                "fast_handoff_tip_pct",
+                "hide_patience_bars",
+                "hide_progress",
+                "loan_target_pct",
+                "messy_eater_chance_pp",
+                "mop_time_pct",
+                "oil_spill_rate_pct",
+                "open_duration_pct",
+                "order_on_tap",
+                "overtime",
+                "patience_base_pct",
+                "rush_wave_frequency_pct",
+                "shared_meal_chance_pp",
+                "side_dish_tip_pct",
+                "side_patience_reset",
+                "snack_restore_mult",
+                "spawn_group_size_pct",
+                "surge_group_size_cap",
+                "tip_clean_table_pct",
+                "tip_multiplier_pct",
+                "tip_payout_pct",
+                "upgrade_cost_pct",
+                "wave_frequency_pct"
+              ]
+            },
+            "value": {
+              "maximum": 1000.0,
+              "minimum": -1000.0,
+              "type": "number"
+            }
+          },
+          "required": [
+            "stat"
+          ],
+          "type": "object"
+        },
+        "grants": {
+          "items": {
+            "description": "An id in appliances: bare, alias:id (base:griddle) or in full.",
+            "pattern": "^([a-z0-9_.-]+:)?[a-z0-9_/]+$",
+            "type": "string"
+          },
+          "type": "array"
+        },
+        "icon": {
+          "description": "A PNG under icons/.",
+          "pattern": "^([a-z0-9_]+:)?icons/[a-z0-9_/.-]+\\.png$",
+          "type": "string"
+        },
+        "id": {
+          "description": "This entry's own id.",
+          "pattern": "^[a-z0-9_]{1,64}$",
+          "type": "string"
+        },
+        "keeps_appliances": {
+          "type": "boolean"
+        },
+        "min_room_tier": {
+          "maximum": 5.0,
+          "minimum": 1.0,
+          "type": "integer"
+        },
+        "mode": {
+          "anyOf": [
+            {
+              "enum": [
+                "both",
+                "takeaway",
+                "dine_in"
+              ]
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "name": {
+          "description": "Plain text, or @key for a string in lang/.",
+          "type": "string"
+        },
+        "orig_debuff": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "Design history; the game does not read it."
+        },
+        "shared_core_options": {
+          "items": {
+            "description": "An id in appliances: bare, alias:id (base:griddle) or in full.",
+            "pattern": "^([a-z0-9_.-]+:)?[a-z0-9_/]+$",
+            "type": "string"
+          },
+          "type": "array"
+        },
+        "stamps": {
+          "maximum": 1000.0,
+          "minimum": 0.0,
+          "type": "integer"
+        },
+        "text": {
+          "description": "Plain text, or @key for a string in lang/.",
+          "type": "string"
+        },
+        "type": {
+          "enum": [
+            "daily",
+            "perk",
+            "star",
+            "side_dish",
+            "snack",
+            "86ed",
+            "quick_play_dish",
+            "advancement"
+          ]
+        },
+        "unique_per_run": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "id",
+        "type",
+        "name"
+      ],
+      "type": "object"
+    }
+  },
+  "description": "Trade-off, perk, star, side dish, snack, 86ed and Quick Play progression cards.",
+  "oneOf": [
+    {
+      "$ref": "#/definitions/entry"
+    },
+    {
+      "items": {
+        "$ref": "#/definitions/entry"
+      },
+      "type": "array"
+    }
+  ]
+}

@@ -1,0 +1,358 @@
+# Heavenly Kitchen base content 1.0.0, generated for modders. Do not edit: see README.md.
+- id: short_memory
+  name: "Short Memory"
+  desc: "Orders fade after 5 seconds. Remember them!"
+  goal_stars: 3
+  family: "Pressure"
+  emblem: emblem_short_memory
+  reward:
+    pin: pin_short_memory
+  modifiers:
+    order_visible_seconds: 5.0
+    order_visible_per_extra_item: 1.5
+    hint_ordered_priority: false
+- id: no_empathy
+  name: "No Empathy"
+  desc: "Patience bars are hidden, and everyone is 30% less patient."
+  goal_stars: 3
+  family: "Pressure"
+  emblem: emblem_no_empathy
+  reward:
+    pin: pin_no_empathy
+  modifiers:
+    patience_bars_hidden: true
+    base_patience_mult: 0.7
+- id: all_you_can_eat
+  name: "All You Can Eat"
+  desc: "Customers stay for 2 to 4 rounds and eat faster each time."
+  goal_stars: 3
+  family: "Crowd"
+  emblem: emblem_all_you_can_eat
+  reward:
+    pin: pin_all_you_can_eat
+  modifiers:
+    rounds_weights:
+      "2": 0.5
+      "3": 0.35
+      "4": 0.15
+    extra_items_per_round: 1
+    spawn_mult: 0.6
+- id: fast_food
+  name: "Fast Food"
+  desc: "Everything runs 1.5x faster. Orders appear without asking."
+  goal_stars: 3
+  family: "Pressure"
+  emblem: emblem_fast_food
+  reward:
+    pin: pin_fast_food
+  modifiers:
+    time_scale: 1.5
+    auto_reveal_orders: true
+- id: power_outage
+  name: "Power Outage"
+  desc: "The power is out all week. Only the light around your chef."
+  goal_stars: 2
+  family: "Weather"
+  emblem: emblem_power_outage
+  event: power_outage_day
+  reward:
+    pin: pin_power_outage
+  modifiers: {}
+- id: monsoon
+  name: "Monsoon Season"
+  desc: "Rain every single day. Patience drains 25% faster."
+  goal_stars: 3
+  family: "Weather"
+  emblem: emblem_monsoon
+  event: rain_day
+  reward:
+    pin: pin_monsoon
+  modifiers: {}
+- id: heatwave
+  name: "Heatwave"
+  desc: "A heatwave every day, but drinks restore twice as much."
+  goal_stars: 3
+  family: "Weather"
+  emblem: emblem_heatwave
+  event: heatwave_day
+  reward:
+    pin: pin_heatwave
+  modifiers:
+    snack_patience_mult: 2.0
+- id: lunch_rush
+  name: "Rush Week"
+  desc: "Every day is Lunch Rush: groups of 5 to 8 customers."
+  goal_stars: 2
+  family: "Crowd"
+  emblem: emblem_lunch_rush
+  event: lunch_rush_day
+  reward:
+    pin: pin_lunch_rush
+  modifiers: {}
+- id: hurricane
+  name: "Hurricane"
+  desc: "A hurricane every day: the power is out, lightning strikes and patience drains faster."
+  goal_stars: 2
+  family: "Weather"
+  emblem: emblem_hurricane
+  event: hurricane_day
+  reward:
+    pin: pin_hurricane
+  modifiers: {}
+- id: shallow_flood
+  name: "Shallow Flood"
+  desc: "Water on the floor every day. Everyone splashes along faster."
+  goal_stars: 3
+  family: "Weather"
+  emblem: emblem_shallow_flood
+  event: shallow_flood_day
+  reward:
+    pin: pin_shallow_flood
+  modifiers: {}
+- id: blizzard
+  name: "Blizzard"
+  desc: "Snow every day, and you cannot see how patient anyone is."
+  goal_stars: 3
+  family: "Weather"
+  emblem: emblem_blizzard
+  event: blizzard_day
+  reward:
+    pin: pin_blizzard
+  modifiers: {}
+- id: deep_flood
+  name: "Deep Flood"
+  desc: "The kitchen floods every day. Everyone wades slower and decor counts for nothing."
+  goal_stars: 2
+  family: "Weather"
+  emblem: emblem_deep_flood
+  event: flood_day
+  reward:
+    pin: pin_deep_flood
+  modifiers: {}
+- id: full_house
+  name: "Full House"
+  desc: "20% more customers every day. The bill stays the same."
+  goal_stars: 3
+  family: "Crowd"
+  emblem: emblem_full_house
+  reward:
+    pin: pin_full_house
+  modifiers:
+    spawn_mult: 1.2
+- id: second_helpings
+  name: "Second Helpings"
+  desc: "Every customer places a second order."
+  goal_stars: 3
+  family: "Crowd"
+  emblem: emblem_second_helpings
+  reward:
+    pin: pin_second_helpings
+  modifiers:
+    second_round_chance: 1.0
+- id: indecisive
+  name: "Indecisive Town"
+  desc: "Every customer is Hesitant: ordering takes twice as long."
+  goal_stars: 3
+  family: "Crowd"
+  emblem: emblem_indecisive
+  reward:
+    pin: pin_indecisive
+  modifiers:
+    force_debuff: hesitant
+- id: short_fuse
+  name: "Short Fuse"
+  desc: "Every customer is Impatient: 30% less patience."
+  goal_stars: 2
+  family: "Crowd"
+  emblem: emblem_short_fuse
+  reward:
+    pin: pin_short_fuse
+  modifiers:
+    force_debuff: impatience
+- id: messy_crowd
+  name: "Messy Crowd"
+  desc: "Every diner is a Messy Eater. Bring a mop."
+  goal_stars: 3
+  family: "Hazard"
+  emblem: emblem_messy_crowd
+  reward:
+    pin: pin_messy_crowd
+  modifiers:
+    service_mode: dine_in
+    force_debuff: messy_eater
+- id: long_lunch
+  name: "Long Lunch"
+  desc: "Every diner is a Slow Eater: tables stay full 50% longer."
+  goal_stars: 3
+  family: "Crowd"
+  emblem: emblem_long_lunch
+  reward:
+    pin: pin_long_lunch
+  modifiers:
+    service_mode: dine_in
+    force_debuff: slow_eater
+- id: grease_trap
+  name: "Grease Trap"
+  desc: "Hot appliances spill oil three times as often."
+  goal_stars: 3
+  family: "Hazard"
+  emblem: emblem_grease_trap
+  reward:
+    pin: pin_grease_trap
+  modifiers:
+    oil_spawn_mult: 3.0
+- id: burnt_offerings
+  name: "Burnt Offerings"
+  desc: "Food burns twice as fast on every appliance."
+  goal_stars: 3
+  family: "Hazard"
+  emblem: emblem_burnt_offerings
+  reward:
+    pin: pin_burnt_offerings
+  modifiers:
+    burn_time_mult: 0.5
+- id: slippery_floors
+  name: "Slippery Floors"
+  desc: "Oil spills slow you 50% longer. Agile cannot be upgraded."
+  goal_stars: 3
+  family: "Hazard"
+  emblem: emblem_slippery_floors
+  reward:
+    pin: pin_slippery_floors
+  modifiers:
+    oil_slow_seconds_mult: 1.5
+    lock_stat: agile
+- id: one_hand
+  name: "One Hand Tied"
+  desc: "You carry one item, all run long. No capacity upgrades."
+  goal_stars: 2
+  family: "Crew"
+  emblem: emblem_one_hand
+  reward:
+    pin: pin_one_hand
+  modifiers:
+    lock_stat: carrying_capacity
+- id: flat_feet
+  name: "Flat Feet"
+  desc: "Movement Speed cannot be upgraded."
+  goal_stars: 3
+  family: "Crew"
+  emblem: emblem_flat_feet
+  reward:
+    pin: pin_flat_feet
+  modifiers:
+    lock_stat: movement_speed
+- id: rookie_crew
+  name: "Rookie Crew"
+  desc: "No chef upgrades at all. Your layout must do the work."
+  goal_stars: 2
+  family: "Crew"
+  emblem: emblem_rookie_crew
+  reward:
+    pin: pin_rookie_crew
+  modifiers:
+    lock_stat: all
+- id: wrong_hand
+  name: "Wrong Hand"
+  desc: "Your FIFO or LIFO setting flips every day."
+  goal_stars: 3
+  family: "Crew"
+  emblem: emblem_wrong_hand
+  reward:
+    pin: pin_wrong_hand
+  modifiers:
+    stack_order_flips_daily: true
+- id: no_storage
+  name: "No Storage"
+  desc: "Pantries are banned. Only counters hold food."
+  goal_stars: 3
+  family: "Layout"
+  emblem: emblem_no_storage
+  reward:
+    pin: pin_no_storage
+  modifiers:
+    ban_stations: [pantry]
+- id: tiny_counters
+  name: "Tiny Counters"
+  desc: "Start with 2 Kitchen Counters instead of 5."
+  goal_stars: 3
+  family: "Layout"
+  emblem: emblem_tiny_counters
+  reward:
+    pin: pin_tiny_counters
+  modifiers:
+    starting_kitchen_counters: 2
+- id: single_window
+  name: "Single Window"
+  desc: "Only one Service Counter, all run long."
+  goal_stars: 3
+  family: "Layout"
+  emblem: emblem_single_window
+  reward:
+    pin: pin_single_window
+  modifiers:
+    service_mode: takeaway
+    max_service_counters: 1
+- id: set_in_stone
+  name: "Set in Stone"
+  desc: "After Day 1 nothing can be moved, only upgraded."
+  goal_stars: 2
+  family: "Layout"
+  emblem: emblem_set_in_stone
+  reward:
+    pin: pin_set_in_stone
+  modifiers:
+    lock_layout_after_day: 1
+- id: tight_budget
+  name: "Tight Budget"
+  desc: "All upgrades cost 50% more."
+  goal_stars: 3
+  family: "Money"
+  emblem: emblem_tight_budget
+  reward:
+    pin: pin_tight_budget
+  modifiers:
+    upgrade_cost_mult: 1.5
+- id: big_bill
+  name: "Big Bill, Big Tips"
+  desc: "Loan bills are 25% higher, but tips pay 50% more."
+  goal_stars: 3
+  family: "Money"
+  emblem: emblem_big_bill
+  reward:
+    pin: pin_big_bill
+  modifiers:
+    bill_mult: 1.25
+    tip_mult: 1.5
+- id: perfectionist
+  name: "Perfectionist"
+  desc: "Only PERFECT service earns a tip."
+  goal_stars: 3
+  family: "Money"
+  emblem: emblem_perfectionist
+  reward:
+    pin: pin_perfectionist
+  modifiers:
+    tip_tiers_paid: [perfect]
+- id: wild_cards
+  name: "Wild Cards"
+  desc: "Daily cards are picked for you. No re-rolls."
+  goal_stars: 3
+  family: "Cards"
+  emblem: emblem_wild_cards
+  reward:
+    pin: pin_wild_cards
+  modifiers:
+    daily_card_auto: true
+    reroll_disabled: true
+- id: blind_draft
+  name: "Blind Draft"
+  desc: "Daily cards stay face down until you pick one."
+  goal_stars: 3
+  family: "Cards"
+  emblem: emblem_blind_draft
+  reward:
+    pin: pin_blind_draft
+  modifiers:
+    daily_card_hidden: true
+    reroll_disabled: true

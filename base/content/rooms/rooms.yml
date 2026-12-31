@@ -1,0 +1,2133 @@
+# Heavenly Kitchen base content 1.0.0, generated for modders. Do not edit: see README.md.
+- id: classic_diner
+  name: "Classic Diner"
+  price_gems: 0
+  palette:
+    wall: "#E8B48A"
+    floor: "#C99A6B"
+  rarity: common
+  signature_prop: t199_classic_diner_neon_sign
+- id: cozy_bistro
+  name: "Cozy Bistro"
+  furniture:
+    wood: "#6B4530"
+    top: "#E9DCC8"
+    upholstery: "#8E2F2F"
+    cloth: "#F3E6D0"
+  price_gems: 0
+  palette:
+    wall: "#D98C6A"
+    floor: "#8A5A3C"
+  rarity: common
+  signature_prop: t200_cozy_bistro_chalkboard_menu
+- id: fresh_market
+  name: "Fresh Market"
+  furniture:
+    wood: "#A9805A"
+    top: "#EFEBDA"
+    upholstery: "#5E9A47"
+    cloth: "#F4F1E4"
+  price_gems: 0
+  palette:
+    wall: "#9FD18A"
+    floor: "#C7B38F"
+  rarity: common
+  signature_prop: t201_fresh_market_produce_crates
+- id: seaside_shack
+  welcome_mat:
+    shape: rect
+    texture: "ui/world/mat_common_coastal.png"
+  name: "Seaside Shack"
+  furniture:
+    wood: "#A8936F"
+    top: "#E4F0F3"
+    upholstery: "#2F78AE"
+    cloth: "#F2F7F8"
+  price_gems: 80
+  palette:
+    wall: "#7CC4E0"
+    floor: "#D9C08D"
+  rarity: common
+  signature_prop: t202_seaside_shack_life_ring
+- id: neon_night
+  welcome_mat:
+    shape: rect
+    texture: "ui/world/mat_common_neon.png"
+  name: "Neon Night"
+  furniture:
+    wood: "#3A3350"
+    top: "#2A2738"
+    upholstery: "#E23FA8"
+    cloth: "#D2F6F8"
+  price_gems: 80
+  palette:
+    wall: "#D02FE6"
+    floor: "#1FD6DC"
+  rarity: common
+  signature_prop: t203_neon_night_burger_sign
+- id: garden_terrace
+  name: "Garden Terrace"
+  furniture:
+    wood: "#8E6C46"
+    top: "#E8E3D2"
+    upholstery: "#5E9A47"
+    cloth: "#F5F2E3"
+  price_gems: 80
+  palette:
+    wall: "#7BBF5A"
+    floor: "#A07A4A"
+  rarity: common
+  signature_prop: t204_garden_terrace_hanging_planter
+- id: alpine_lodge
+  name: "Alpine Lodge"
+  furniture:
+    wood: "#7A4E2E"
+    top: "#D8C7AE"
+    upholstery: "#A6372E"
+    cloth: "#F1E7D6"
+  price_gems: 80
+  palette:
+    wall: "#A65A3A"
+    floor: "#6E4A2E"
+  rarity: common
+  signature_prop: t205_alpine_lodge_crossed_skis
+- id: candy_parlor
+  welcome_mat:
+    shape: arch
+    texture: "ui/world/mat_common_candy.png"
+  name: "Candy Parlor"
+  furniture:
+    wood: "#D98BAA"
+    top: "#FFF1F6"
+    upholstery: "#5FC4B8"
+    cloth: "#FFE3EE"
+  price_gems: 80
+  palette:
+    wall: "#F28DB2"
+    floor: "#9ED9D0"
+  rarity: common
+  signature_prop: t206_candy_parlor_lollipop_clock
+- id: desert_cantina
+  name: "Desert Cantina"
+  furniture:
+    wood: "#9A5C36"
+    top: "#E3B98E"
+    upholstery: "#2F8C8A"
+    cloth: "#F4E3C8"
+  price_gems: 80
+  palette:
+    wall: "#D9733F"
+    floor: "#8C5A3A"
+  rarity: common
+  signature_prop: t207_desert_cantina_woven_blanket
+- id: harvest_barn
+  name: "Harvest Barn"
+  furniture:
+    wood: "#8C5E38"
+    top: "#DCC7A2"
+    upholstery: "#B5443A"
+    cloth: "#F1E4C9"
+  price_gems: 80
+  palette:
+    wall: "#B5443A"
+    floor: "#7A5634"
+  rarity: common
+  signature_prop: t208_harvest_barn_hay_shelf
+- id: jungle_hut
+  name: "Jungle Hut"
+  furniture:
+    wood: "#9A7642"
+    top: "#D9C9A0"
+    upholstery: "#2F7A48"
+    cloth: "#EFE6CC"
+  price_gems: 80
+  palette:
+    wall: "#3E9A5B"
+    floor: "#6B4A2B"
+  rarity: common
+  signature_prop: t209_jungle_hut_tiki_mask
+- id: royal_tea_room
+  welcome_mat:
+    shape: arch
+    texture: "ui/world/mat_common_royal.png"
+  name: "Royal Tea Room"
+  furniture:
+    wood: "#5A3A2A"
+    top: "#F4EFE6"
+    upholstery: "#6A4FA0"
+    cloth: "#FBF6EC"
+  price_gems: 80
+  palette:
+    wall: "#6A4FA0"
+    floor: "#C9A44A"
+  rarity: common
+  signature_prop: t210_royal_tea_room_gilded_mirror
+- id: space_station
+  welcome_mat:
+    shape: rect
+    texture: "ui/world/mat_common_scifi.png"
+  name: "Space Station"
+  furniture:
+    wood: "#9AA8B8"
+    top: "#E6ECF2"
+    upholstery: "#2E4C8A"
+    cloth: "#DDF6FB"
+  price_gems: 80
+  palette:
+    wall: "#2B3A67"
+    floor: "#5AD1E8"
+  rarity: common
+  signature_prop: t211_space_station_porthole
+- id: noodle_bar
+  name: "Noodle Bar"
+  furniture:
+    wood: "#3E2E27"
+    top: "#4A3A32"
+    upholstery: "#C8372E"
+    cloth: "#F2E1C8"
+  price_gems: 80
+  palette:
+    wall: "#D9473B"
+    floor: "#3A2F2A"
+  rarity: common
+  signature_prop: t212_noodle_bar_lantern_pair
+- id: midnight_jazz
+  welcome_mat:
+    shape: arch
+    texture: "ui/world/mat_common_royal.png"
+  name: "Midnight Jazz"
+  furniture:
+    wood: "#3B2320"
+    top: "#4A3530"
+    upholstery: "#C29A45"
+    cloth: "#F0E2C4"
+  price_gems: 80
+  palette:
+    wall: "#C8A24A"
+    floor: "#7A2C3A"
+  rarity: common
+  signature_prop: t213_midnight_jazz_saxophone_mount
+- id: traditional_chinese
+  door: none
+  welcome_mat:
+    shape: rect
+    texture: "ui/world/mat_super_traditional_chinese.png"
+  name: "Traditional Chinese"
+  furniture:
+    wood: "#70221E"
+    top: "#E4A9A4"
+    upholstery: "#E8B648"
+    cloth: "#F3D9D6"
+  price_gems: 250
+  rarity: super
+  kit: super_traditional_chinese
+  palette:
+    kitchen_wall: "#B3261E"
+    kitchen_floor: "#8E5A3C"
+    dining_wall: "#C9302C"
+    dining_floor: "#A0522D"
+  floor_pattern: "ui/world/floor_super_traditional_chinese.png"
+  colour_roles:
+    wall: "#C44034"
+    wood: "#70221E"
+    trim: "#962822"
+    accent: "#E8B648"
+  variants:
+    - id: original
+      name: "Original"
+      colours:
+        wall: "#C44034"
+        wood: "#70221E"
+        trim: "#962822"
+        accent: "#E8B648"
+      price_gems: 250
+    - id: jade
+      name: "Jade"
+      furniture:
+        wood: "#22463A"
+        top: "#A6CABF"
+        cloth: "#D8E8E2"
+      colours:
+        wall: "#3A8A70"
+        wood: "#22463A"
+        trim: "#286454"
+      price_gems: 250
+    - id: imperial
+      name: "Imperial"
+      furniture:
+        wood: "#78221E"
+        top: "#F8E3AF"
+        cloth: "#FCF2DC"
+      colours:
+        wall: "#F0C04E"
+        wood: "#78221E"
+        trim: "#AA2C24"
+      price_gems: 250
+    - id: midnight
+      name: "Midnight"
+      furniture:
+        wood: "#1E223E"
+        top: "#A4A9C1"
+        cloth: "#D6D9E4"
+      colours:
+        wall: "#344076"
+        wood: "#1E223E"
+        trim: "#46508C"
+      price_gems: 250
+  wall_spans:
+    - size: [7, 5]
+      back:
+        - [1.19, 3.81]
+        - [5.12, 5.39]
+      left:
+        - [2.2, 2.8]
+      right:
+        - [2.02, 2.98]
+    - size: [10, 6]
+      back:
+        - [1.19, 3.81]
+        - [4.73, 5.0]
+        - [5.98, 7.21]
+        - [8.19, 8.79]
+      left:
+        - [0.83, 1.79]
+        - [2.38, 3.62]
+        - [4.55, 4.82]
+      right:
+        - [1.01, 1.61]
+        - [2.38, 3.62]
+        - [4.21, 5.17]
+    - size: [12, 8]
+      back:
+        - [1.19, 3.81]
+        - [4.73, 5.0]
+        - [5.98, 7.21]
+        - [9.19, 9.79]
+      left:
+        - [0.83, 1.79]
+        - [2.38, 3.62]
+        - [5.55, 5.82]
+      right:
+        - [1.01, 1.61]
+        - [2.38, 3.62]
+        - [5.21, 6.17]
+    - size: [14, 9]
+      back:
+        - [1.19, 3.81]
+        - [4.73, 5.0]
+        - [5.98, 7.21]
+        - [8.1, 8.7]
+        - [9.58, 10.81]
+        - [11.81, 12.77]
+      left:
+        - [1.18, 1.45]
+        - [2.38, 3.62]
+        - [4.5, 5.1]
+        - [5.98, 7.21]
+        - [7.51, 8.47]
+      right:
+        - [1.18, 1.45]
+        - [2.38, 3.62]
+        - [4.5, 5.1]
+        - [5.98, 7.21]
+        - [7.51, 8.47]
+    - size: [16, 10]
+      back:
+        - [1.19, 3.81]
+        - [4.73, 5.0]
+        - [5.98, 7.21]
+        - [8.1, 8.7]
+        - [9.58, 10.81]
+        - [11.52, 12.48]
+        - [13.18, 14.41]
+      left:
+        - [1.18, 1.45]
+        - [2.38, 3.62]
+        - [4.5, 5.1]
+        - [5.98, 7.21]
+        - [8.01, 8.97]
+      right:
+        - [1.18, 1.45]
+        - [2.38, 3.62]
+        - [4.5, 5.1]
+        - [5.98, 7.21]
+        - [8.01, 8.97]
+    - size: [18, 10]
+      back:
+        - [1.19, 3.81]
+        - [4.73, 5.0]
+        - [5.98, 7.21]
+        - [8.1, 8.7]
+        - [9.58, 10.81]
+        - [11.52, 12.48]
+        - [13.18, 14.41]
+        - [15.95, 16.22]
+      left:
+        - [1.01, 1.61]
+        - [2.38, 3.62]
+        - [4.32, 5.28]
+        - [5.98, 7.21]
+        - [8.35, 8.62]
+      right:
+        - [1.01, 1.61]
+        - [2.38, 3.62]
+        - [4.32, 5.28]
+        - [5.98, 7.21]
+        - [8.35, 8.62]
+    - size: [20, 10]
+      back:
+        - [1.19, 3.81]
+        - [4.73, 5.0]
+        - [5.98, 7.21]
+        - [8.1, 8.7]
+        - [9.58, 10.81]
+        - [11.52, 12.48]
+        - [13.18, 14.41]
+        - [15.46, 15.73]
+        - [16.79, 18.01]
+        - [18.59, 19.19]
+      left:
+        - [0.83, 1.79]
+        - [2.38, 3.62]
+        - [4.67, 4.93]
+        - [5.98, 7.21]
+        - [8.19, 8.79]
+      right:
+        - [0.83, 1.79]
+        - [2.38, 3.62]
+        - [4.67, 4.93]
+        - [5.98, 7.21]
+        - [8.19, 8.79]
+- id: indian_mughal
+  welcome_mat:
+    shape: rect
+    texture: "ui/world/mat_super_indian_mughal.png"
+  name: "Indian Mughal"
+  furniture:
+    wood: "#8C4624"
+    top: "#F7DAB0"
+    upholstery: "#1E8084"
+    cloth: "#FCEEDC"
+  price_gems: 250
+  rarity: super
+  kit: super_indian_mughal
+  palette:
+    kitchen_wall: "#E8A33D"
+    kitchen_floor: "#7A2E2E"
+    dining_wall: "#0F7C80"
+    dining_floor: "#B5651D"
+  floor_pattern: "ui/world/floor_super_indian_mughal.png"
+  colour_roles:
+    wall: "#EEAC50"
+    trim: "#8C4624"
+    accent: "#1E8084"
+  variants:
+    - id: original
+      name: "Original"
+      colours:
+        wall: "#EEAC50"
+        trim: "#8C4624"
+        accent: "#1E8084"
+      price_gems: 250
+    - id: rose
+      name: "Rose Palace"
+      furniture:
+        top: "#F5C9CB"
+        upholstery: "#285A96"
+        cloth: "#FAE7E8"
+      colours:
+        wall: "#E8868C"
+        accent: "#285A96"
+      price_gems: 250
+    - id: ivory
+      name: "Ivory"
+      furniture:
+        top: "#FAF4E6"
+        upholstery: "#AC2834"
+        cloth: "#FDFAF4"
+      colours:
+        wall: "#F4E6C8"
+        accent: "#AC2834"
+      price_gems: 250
+    - id: peacock
+      name: "Peacock"
+      furniture:
+        wood: "#5A321E"
+        top: "#9ECBD0"
+        upholstery: "#ECAC3C"
+        cloth: "#D4E8EA"
+      colours:
+        wall: "#288C96"
+        trim: "#5A321E"
+        accent: "#ECAC3C"
+      price_gems: 250
+  wall_spans:
+    - size: [7, 5]
+      back:
+        - [0.95, 1.2]
+        - [1.88, 3.12]
+        - [4.54, 5.3]
+      left:
+        - [2.01, 2.99]
+      right:
+        - [2.38, 2.62]
+    - size: [10, 6]
+      back:
+        - [0.95, 1.2]
+        - [1.88, 3.12]
+        - [4.17, 4.93]
+        - [5.9, 7.3]
+        - [7.98, 8.96]
+      left:
+        - [1.2, 1.45]
+        - [2.3, 3.7]
+        - [4.29, 5.05]
+      right:
+        - [0.84, 1.82]
+        - [2.3, 3.7]
+        - [4.55, 4.8]
+    - size: [12, 8]
+      back:
+        - [0.95, 1.2]
+        - [1.88, 3.12]
+        - [4.17, 4.93]
+        - [5.9, 7.3]
+        - [8.98, 9.96]
+      left:
+        - [1.2, 1.45]
+        - [2.3, 3.7]
+        - [5.29, 6.05]
+      right:
+        - [0.84, 1.82]
+        - [2.3, 3.7]
+        - [5.55, 5.8]
+    - size: [14, 9]
+      back:
+        - [0.95, 1.2]
+        - [1.88, 3.12]
+        - [4.17, 4.93]
+        - [5.9, 7.3]
+        - [7.91, 8.89]
+        - [9.5, 10.9]
+        - [12.15, 12.4]
+      left:
+        - [0.95, 1.71]
+        - [2.3, 3.7]
+        - [4.31, 5.29]
+        - [5.9, 7.3]
+        - [7.85, 8.1]
+      right:
+        - [0.95, 1.71]
+        - [2.3, 3.7]
+        - [4.31, 5.29]
+        - [5.9, 7.3]
+        - [7.85, 8.1]
+    - size: [16, 10]
+      back:
+        - [0.95, 1.2]
+        - [1.88, 3.12]
+        - [4.17, 4.93]
+        - [5.9, 7.3]
+        - [7.91, 8.89]
+        - [9.5, 10.9]
+        - [11.88, 12.12]
+        - [13.1, 14.5]
+      left:
+        - [0.95, 1.71]
+        - [2.3, 3.7]
+        - [4.31, 5.29]
+        - [5.9, 7.3]
+        - [8.35, 8.6]
+      right:
+        - [0.95, 1.71]
+        - [2.3, 3.7]
+        - [4.31, 5.29]
+        - [5.9, 7.3]
+        - [8.35, 8.6]
+    - size: [18, 10]
+      back:
+        - [0.95, 1.2]
+        - [1.88, 3.12]
+        - [4.17, 4.93]
+        - [5.9, 7.3]
+        - [7.91, 8.89]
+        - [9.5, 10.9]
+        - [11.88, 12.12]
+        - [13.1, 14.5]
+        - [15.69, 16.45]
+      left:
+        - [0.84, 1.82]
+        - [2.3, 3.7]
+        - [4.67, 4.92]
+        - [5.9, 7.3]
+        - [8.09, 8.86]
+      right:
+        - [0.84, 1.82]
+        - [2.3, 3.7]
+        - [4.67, 4.92]
+        - [5.9, 7.3]
+        - [8.09, 8.86]
+    - size: [20, 10]
+      back:
+        - [0.95, 1.2]
+        - [1.88, 3.12]
+        - [4.17, 4.93]
+        - [5.9, 7.3]
+        - [7.91, 8.89]
+        - [9.5, 10.9]
+        - [11.88, 12.12]
+        - [13.1, 14.5]
+        - [15.22, 15.98]
+        - [16.7, 18.1]
+        - [18.38, 19.37]
+      left:
+        - [1.2, 1.45]
+        - [2.3, 3.7]
+        - [4.42, 5.18]
+        - [5.9, 7.3]
+        - [7.98, 8.96]
+      right:
+        - [1.2, 1.45]
+        - [2.3, 3.7]
+        - [4.42, 5.18]
+        - [5.9, 7.3]
+        - [7.98, 8.96]
+- id: japanese_ryokan
+  door: slide
+  welcome_mat:
+    shape: rect
+    texture: "ui/world/mat_super_japanese_ryokan.png"
+  name: "Japanese Ryokan"
+  furniture:
+    wood: "#B2865A"
+    top: "#F5EEE0"
+    upholstery: "#283E70"
+    cloth: "#FAF8F1"
+  price_gems: 250
+  rarity: super
+  kit: super_japanese_ryokan
+  palette:
+    kitchen_wall: "#EFE3C8"
+    kitchen_floor: "#C9C38A"
+    dining_wall: "#D8C9A3"
+    dining_floor: "#B7B07A"
+  floor_pattern: "ui/world/floor_super_japanese_ryokan.png"
+  colour_roles:
+    wall: "#E8DABA"
+    wood: "#B2865A"
+    trim: "#785434"
+    accent: "#283E70"
+  variants:
+    - id: original
+      name: "Original"
+      colours:
+        wall: "#E8DABA"
+        wood: "#B2865A"
+        trim: "#785434"
+        accent: "#283E70"
+      price_gems: 250
+    - id: sakura
+      name: "Sakura"
+      furniture:
+        wood: "#CAA37C"
+        upholstery: "#CC5674"
+      colours:
+        wood: "#CEA67E"
+        accent: "#CC5674"
+      price_gems: 250
+    - id: sumi
+      name: "Sumi Ink"
+      furniture:
+        wood: "#70523A"
+        upholstery: "#84222A"
+      colours:
+        wood: "#70523A"
+        trim: "#3A2A20"
+        accent: "#84222A"
+      price_gems: 250
+    - id: matcha
+      name: "Matcha"
+      furniture:
+        wood: "#AA8C60"
+        upholstery: "#5C803C"
+      colours:
+        wood: "#AA8C60"
+        accent: "#5C803C"
+      price_gems: 250
+  wall_spans:
+    - size: [7, 5]
+      back:
+        - [0.55, 1.59]
+        - [1.9, 3.1]
+        - [4.62, 5.22]
+      left:
+        - [1.98, 3.02]
+      right:
+        - [2.2, 2.8]
+    - size: [10, 6]
+      back:
+        - [0.55, 1.59]
+        - [1.9, 3.1]
+        - [4.05, 4.65]
+        - [5.58, 7.62]
+        - [8.16, 9.2]
+      left:
+        - [0.82, 1.43]
+        - [1.98, 4.02]
+        - [4.36, 5.39]
+      right:
+        - [0.82, 1.43]
+        - [1.98, 4.02]
+        - [4.36, 5.39]
+    - size: [12, 8]
+      back:
+        - [0.55, 1.59]
+        - [1.9, 3.1]
+        - [4.05, 4.65]
+        - [5.58, 7.62]
+        - [9.16, 10.2]
+      left:
+        - [0.82, 1.43]
+        - [1.98, 4.02]
+        - [5.36, 6.39]
+      right:
+        - [0.82, 1.43]
+        - [1.98, 4.02]
+        - [5.36, 6.39]
+    - size: [14, 9]
+      back:
+        - [0.55, 1.59]
+        - [1.9, 3.1]
+        - [4.05, 4.65]
+        - [5.58, 7.62]
+        - [7.88, 8.92]
+        - [9.18, 11.22]
+        - [12.18, 12.78]
+      left:
+        - [0.6, 1.65]
+        - [1.98, 4.02]
+        - [4.5, 5.1]
+        - [5.58, 7.62]
+      right:
+        - [0.6, 1.65]
+        - [1.98, 4.02]
+        - [4.5, 5.1]
+        - [5.58, 7.62]
+    - size: [16, 10]
+      back:
+        - [0.55, 1.59]
+        - [1.9, 3.1]
+        - [4.05, 4.65]
+        - [5.58, 7.62]
+        - [7.88, 8.92]
+        - [9.18, 11.22]
+        - [11.7, 12.3]
+        - [12.78, 14.82]
+      left:
+        - [0.6, 1.65]
+        - [1.98, 4.02]
+        - [4.5, 5.1]
+        - [5.58, 7.62]
+        - [8.16, 9.2]
+      right:
+        - [0.82, 1.43]
+        - [1.98, 4.02]
+        - [4.28, 5.32]
+        - [5.58, 7.62]
+        - [8.38, 8.98]
+    - size: [18, 10]
+      back:
+        - [0.55, 1.59]
+        - [1.9, 3.1]
+        - [4.05, 4.65]
+        - [5.58, 7.62]
+        - [7.88, 8.92]
+        - [9.18, 11.22]
+        - [11.7, 12.3]
+        - [12.78, 14.82]
+        - [15.75, 16.79]
+      left:
+        - [0.82, 1.43]
+        - [1.98, 4.02]
+        - [4.28, 5.32]
+        - [5.58, 7.62]
+        - [8.38, 8.98]
+      right:
+        - [0.6, 1.65]
+        - [1.98, 4.02]
+        - [4.5, 5.1]
+        - [5.58, 7.62]
+        - [8.16, 9.2]
+    - size: [20, 10]
+      back:
+        - [0.55, 1.59]
+        - [1.9, 3.1]
+        - [4.05, 4.65]
+        - [5.58, 7.62]
+        - [7.88, 8.92]
+        - [9.18, 11.22]
+        - [11.7, 12.3]
+        - [12.78, 14.82]
+        - [15.08, 16.12]
+        - [16.38, 18.42]
+      left:
+        - [0.82, 1.43]
+        - [1.98, 4.02]
+        - [4.28, 5.32]
+        - [5.58, 7.62]
+        - [8.38, 8.98]
+      right:
+        - [0.6, 1.65]
+        - [1.98, 4.02]
+        - [4.5, 5.1]
+        - [5.58, 7.62]
+        - [8.16, 9.2]
+- id: rustic_trattoria
+  welcome_mat:
+    shape: rect
+    texture: "ui/world/mat_super_rustic_trattoria.png"
+  name: "Rustic Trattoria"
+  furniture:
+    wood: "#BE603E"
+    top: "#F7F2EB"
+    upholstery: "#AA3C2C"
+    cloth: "#FBF9F6"
+  price_gems: 250
+  rarity: super
+  kit: super_rustic_trattoria
+  palette:
+    kitchen_wall: "#B5583A"
+    kitchen_floor: "#C8643C"
+    dining_wall: "#A84B2F"
+    dining_floor: "#BF6A44"
+  floor_pattern: "ui/world/floor_super_rustic_trattoria.png"
+  colour_roles:
+    wood: "#BE603E"
+    trim: "#6E4628"
+    accent: "#AA3C2C"
+  variants:
+    - id: original
+      name: "Original"
+      colours:
+        wood: "#BE603E"
+        trim: "#6E4628"
+        accent: "#AA3C2C"
+      price_gems: 250
+    - id: limewash
+      name: "Limewash"
+      furniture:
+        wood: "#B5A897"
+      colours:
+        wood: "#E6D6C0"
+        trim: "#786046"
+      price_gems: 250
+    - id: cantina
+      name: "Old Cellar"
+      furniture:
+        wood: "#7C4638"
+      colours:
+        wood: "#7C4638"
+        trim: "#422A1C"
+      price_gems: 250
+    - id: tuscan
+      name: "Tuscan Sun"
+      furniture:
+        wood: "#DE9650"
+        upholstery: "#5A783C"
+      colours:
+        wood: "#DE9650"
+        accent: "#5A783C"
+      price_gems: 250
+  wall_spans:
+    - size: [7, 5]
+      back:
+        - [0.52, 1.62]
+        - [1.9, 3.1]
+        - [4.43, 5.42]
+      left:
+        - [1.95, 3.05]
+      right:
+        - [1.95, 3.05]
+    - size: [10, 6]
+      back:
+        - [0.52, 1.62]
+        - [1.9, 3.1]
+        - [4.04, 5.02]
+        - [5.93, 7.27]
+        - [7.95, 9.05]
+      left:
+        - [0.75, 1.85]
+        - [2.33, 3.67]
+        - [4.21, 5.19]
+      right:
+        - [0.75, 1.85]
+        - [2.33, 3.67]
+        - [4.15, 5.25]
+    - size: [12, 8]
+      back:
+        - [0.52, 1.62]
+        - [1.9, 3.1]
+        - [4.04, 5.02]
+        - [5.93, 7.27]
+        - [8.95, 10.05]
+      left:
+        - [0.75, 1.85]
+        - [2.33, 3.67]
+        - [5.21, 6.19]
+      right:
+        - [0.75, 1.85]
+        - [2.33, 3.67]
+        - [5.15, 6.25]
+    - size: [14, 9]
+      back:
+        - [0.52, 1.62]
+        - [1.9, 3.1]
+        - [4.04, 5.02]
+        - [5.93, 7.27]
+        - [7.85, 8.95]
+        - [9.53, 10.87]
+        - [11.75, 12.85]
+      left:
+        - [0.81, 1.79]
+        - [2.33, 3.67]
+        - [4.25, 5.35]
+        - [5.93, 7.27]
+        - [7.45, 8.55]
+      right:
+        - [0.81, 1.79]
+        - [2.33, 3.67]
+        - [4.25, 5.35]
+        - [5.93, 7.27]
+        - [7.45, 8.55]
+    - size: [16, 10]
+      back:
+        - [0.52, 1.62]
+        - [1.9, 3.1]
+        - [4.04, 5.02]
+        - [5.93, 7.27]
+        - [7.85, 8.95]
+        - [9.53, 10.87]
+        - [11.45, 12.55]
+        - [13.13, 14.47]
+      left:
+        - [0.81, 1.79]
+        - [2.33, 3.67]
+        - [4.25, 5.35]
+        - [5.93, 7.27]
+        - [7.95, 9.05]
+      right:
+        - [0.81, 1.79]
+        - [2.33, 3.67]
+        - [4.25, 5.35]
+        - [5.93, 7.27]
+        - [7.95, 9.05]
+    - size: [18, 10]
+      back:
+        - [0.52, 1.62]
+        - [1.9, 3.1]
+        - [4.04, 5.02]
+        - [5.93, 7.27]
+        - [7.85, 8.95]
+        - [9.53, 10.87]
+        - [11.45, 12.55]
+        - [13.13, 14.47]
+        - [15.61, 16.59]
+      left:
+        - [0.75, 1.85]
+        - [2.33, 3.67]
+        - [4.25, 5.35]
+        - [5.93, 7.27]
+        - [8.01, 8.99]
+      right:
+        - [0.75, 1.85]
+        - [2.33, 3.67]
+        - [4.25, 5.35]
+        - [5.93, 7.27]
+        - [8.01, 8.99]
+    - size: [20, 10]
+      back:
+        - [0.52, 1.62]
+        - [1.9, 3.1]
+        - [4.04, 5.02]
+        - [5.93, 7.27]
+        - [7.85, 8.95]
+        - [9.53, 10.87]
+        - [11.45, 12.55]
+        - [13.13, 14.47]
+        - [15.11, 16.09]
+        - [16.73, 18.07]
+        - [18.35, 19.45]
+      left:
+        - [0.75, 1.85]
+        - [2.33, 3.67]
+        - [4.31, 5.29]
+        - [5.93, 7.27]
+        - [7.95, 9.05]
+      right:
+        - [0.75, 1.85]
+        - [2.33, 3.67]
+        - [4.31, 5.29]
+        - [5.93, 7.27]
+        - [7.95, 9.05]
+- id: mexican_hacienda
+  welcome_mat:
+    shape: rect
+    texture: "ui/world/mat_super_mexican_hacienda.png"
+  name: "Mexican Hacienda"
+  furniture:
+    wood: "#B0542C"
+    top: "#F9E1B2"
+    upholstery: "#3C965A"
+    cloth: "#FCF2DD"
+  price_gems: 250
+  rarity: super
+  kit: super_mexican_hacienda
+  palette:
+    kitchen_wall: "#F2B33D"
+    kitchen_floor: "#C8643C"
+    dining_wall: "#D9603B"
+    dining_floor: "#B8562F"
+  floor_pattern: "ui/world/floor_super_mexican_hacienda.png"
+  colour_roles:
+    wall: "#F2BC54"
+    trim: "#B0542C"
+    accent: "#3C965A"
+  variants:
+    - id: original
+      name: "Original"
+      colours:
+        wall: "#F2BC54"
+        trim: "#B0542C"
+        accent: "#3C965A"
+      price_gems: 250
+    - id: rosa
+      name: "Rosa Mexicano"
+      furniture:
+        top: "#F6B7CE"
+        upholstery: "#F4C43C"
+        cloth: "#FBDFE9"
+      colours:
+        wall: "#EA6092"
+        accent: "#F4C43C"
+      price_gems: 250
+    - id: cobalt
+      name: "Cobalt"
+      furniture:
+        wood: "#E8A03C"
+        top: "#ACC6E6"
+        cloth: "#DAE6F4"
+      colours:
+        wall: "#4680C8"
+        trim: "#E8A03C"
+      price_gems: 250
+    - id: adobe
+      name: "Adobe"
+      furniture:
+        wood: "#784628"
+        top: "#F0D0BE"
+        cloth: "#F8EAE2"
+      colours:
+        wall: "#DE966E"
+        trim: "#784628"
+      price_gems: 250
+  wall_spans:
+    - size: [7, 5]
+      back:
+        - [0.96, 1.18]
+        - [1.9, 3.1]
+        - [4.51, 5.33]
+      left:
+        - [2.39, 2.6]
+      right:
+        - [2.09, 2.91]
+    - size: [10, 6]
+      back:
+        - [0.96, 1.18]
+        - [1.9, 3.1]
+        - [4.13, 4.95]
+        - [5.96, 7.24]
+        - [8.37, 8.59]
+      left:
+        - [0.9, 1.72]
+        - [2.35, 3.65]
+        - [4.57, 4.79]
+      right:
+        - [0.9, 1.72]
+        - [2.35, 3.65]
+        - [4.57, 4.79]
+    - size: [12, 8]
+      back:
+        - [0.96, 1.18]
+        - [1.9, 3.1]
+        - [4.13, 4.95]
+        - [5.96, 7.24]
+        - [9.37, 9.59]
+      left:
+        - [0.9, 1.72]
+        - [2.35, 3.65]
+        - [5.57, 5.79]
+      right:
+        - [0.9, 1.72]
+        - [2.35, 3.65]
+        - [5.57, 5.79]
+    - size: [14, 9]
+      back:
+        - [0.96, 1.18]
+        - [1.9, 3.1]
+        - [4.13, 4.95]
+        - [5.96, 7.24]
+        - [8.28, 8.5]
+        - [9.55, 10.84]
+        - [11.88, 12.7]
+      left:
+        - [1.2, 1.41]
+        - [2.35, 3.65]
+        - [4.39, 5.21]
+        - [5.96, 7.24]
+        - [7.87, 8.09]
+      right:
+        - [0.9, 1.72]
+        - [2.35, 3.65]
+        - [4.68, 4.9]
+        - [5.96, 7.24]
+        - [7.58, 8.4]
+    - size: [16, 10]
+      back:
+        - [0.96, 1.18]
+        - [1.9, 3.1]
+        - [4.13, 4.95]
+        - [5.96, 7.24]
+        - [8.28, 8.5]
+        - [9.55, 10.84]
+        - [11.59, 12.41]
+        - [13.15, 14.44]
+      left:
+        - [1.2, 1.41]
+        - [2.35, 3.65]
+        - [4.39, 5.21]
+        - [5.96, 7.24]
+        - [8.37, 8.59]
+      right:
+        - [0.9, 1.72]
+        - [2.35, 3.65]
+        - [4.68, 4.9]
+        - [5.96, 7.24]
+        - [8.08, 8.9]
+    - size: [18, 10]
+      back:
+        - [0.96, 1.18]
+        - [1.9, 3.1]
+        - [4.13, 4.95]
+        - [5.96, 7.24]
+        - [8.28, 8.5]
+        - [9.55, 10.84]
+        - [11.59, 12.41]
+        - [13.15, 14.44]
+        - [15.97, 16.19]
+      left:
+        - [0.9, 1.72]
+        - [2.35, 3.65]
+        - [4.68, 4.9]
+        - [5.96, 7.24]
+        - [8.08, 8.9]
+      right:
+        - [1.2, 1.41]
+        - [2.35, 3.65]
+        - [4.39, 5.21]
+        - [5.96, 7.24]
+        - [8.37, 8.59]
+    - size: [20, 10]
+      back:
+        - [0.96, 1.18]
+        - [1.9, 3.1]
+        - [4.13, 4.95]
+        - [5.96, 7.24]
+        - [8.28, 8.5]
+        - [9.55, 10.84]
+        - [11.59, 12.41]
+        - [13.15, 14.44]
+        - [15.48, 15.7]
+        - [16.75, 18.04]
+        - [18.48, 19.3]
+      left:
+        - [1.2, 1.41]
+        - [2.35, 3.65]
+        - [4.39, 5.21]
+        - [5.96, 7.24]
+        - [8.37, 8.59]
+      right:
+        - [0.9, 1.72]
+        - [2.35, 3.65]
+        - [4.68, 4.9]
+        - [5.96, 7.24]
+        - [8.08, 8.9]
+- id: moroccan
+  welcome_mat:
+    shape: rect
+    texture: "ui/world/mat_super_moroccan.png"
+  name: "Moroccan"
+  furniture:
+    wood: "#286E8C"
+    top: "#FAF5EC"
+    upholstery: "#B03C32"
+    cloth: "#FDFAF6"
+  price_gems: 250
+  rarity: super
+  kit: super_moroccan
+  palette:
+    kitchen_wall: "#F1E6D2"
+    kitchen_floor: "#2E6E8E"
+    dining_wall: "#E9DCC4"
+    dining_floor: "#3A7FA0"
+  floor_pattern: "ui/world/floor_super_moroccan.png"
+  colour_roles:
+    wall: "#F4E8D4"
+    trim: "#286E8C"
+    accent: "#B03C32"
+  variants:
+    - id: original
+      name: "Original"
+      colours:
+        wall: "#F4E8D4"
+        trim: "#286E8C"
+        accent: "#B03C32"
+      price_gems: 250
+    - id: majorelle
+      name: "Majorelle"
+      furniture:
+        wood: "#324CC8"
+        top: "#FDEDB5"
+        cloth: "#FEF7DE"
+      colours:
+        wall: "#FAD65A"
+        trim: "#324CC8"
+      price_gems: 250
+    - id: emerald
+      name: "Emerald"
+      furniture:
+        wood: "#1E7C5C"
+        upholstery: "#ECC45A"
+      colours:
+        trim: "#1E7C5C"
+        accent: "#ECC45A"
+      price_gems: 250
+    - id: saffron
+      name: "Saffron"
+      furniture:
+        wood: "#A43C32"
+        top: "#F6E4CB"
+        cloth: "#FBF3E8"
+      colours:
+        wall: "#ECC48C"
+        trim: "#A43C32"
+      price_gems: 250
+  wall_spans:
+    - size: [7, 5]
+      back:
+        - [0.92, 1.17]
+        - [1.83, 3.17]
+        - [4.52, 5.4]
+      left:
+        - [2.09, 2.91]
+      right:
+        - [2.38, 2.62]
+    - size: [10, 6]
+      back:
+        - [0.92, 1.17]
+        - [1.83, 3.17]
+        - [4.11, 4.99]
+        - [5.94, 7.26]
+        - [8.1, 8.92]
+      left:
+        - [1.17, 1.42]
+        - [2.34, 3.66]
+        - [4.27, 5.15]
+      right:
+        - [0.88, 1.7]
+        - [2.34, 3.66]
+        - [4.58, 4.83]
+    - size: [12, 8]
+      back:
+        - [0.92, 1.17]
+        - [1.83, 3.17]
+        - [4.11, 4.99]
+        - [5.94, 7.26]
+        - [9.1, 9.92]
+      left:
+        - [1.17, 1.42]
+        - [2.34, 3.66]
+        - [5.27, 6.15]
+      right:
+        - [0.88, 1.7]
+        - [2.34, 3.66]
+        - [5.58, 5.83]
+    - size: [14, 9]
+      back:
+        - [0.92, 1.17]
+        - [1.83, 3.17]
+        - [4.11, 4.99]
+        - [5.94, 7.26]
+        - [7.99, 8.81]
+        - [9.54, 10.86]
+        - [12.18, 12.43]
+      left:
+        - [0.85, 1.73]
+        - [2.34, 3.66]
+        - [4.39, 5.21]
+        - [5.94, 7.26]
+        - [7.88, 8.13]
+      right:
+        - [0.85, 1.73]
+        - [2.34, 3.66]
+        - [4.39, 5.21]
+        - [5.94, 7.26]
+        - [7.88, 8.13]
+    - size: [16, 10]
+      back:
+        - [0.92, 1.17]
+        - [1.83, 3.17]
+        - [4.11, 4.99]
+        - [5.94, 7.26]
+        - [7.99, 8.81]
+        - [9.54, 10.86]
+        - [11.88, 12.12]
+        - [13.14, 14.46]
+      left:
+        - [0.85, 1.73]
+        - [2.34, 3.66]
+        - [4.39, 5.21]
+        - [5.94, 7.26]
+        - [8.38, 8.63]
+      right:
+        - [0.85, 1.73]
+        - [2.34, 3.66]
+        - [4.39, 5.21]
+        - [5.94, 7.26]
+        - [8.38, 8.63]
+    - size: [18, 10]
+      back:
+        - [0.92, 1.17]
+        - [1.83, 3.17]
+        - [4.11, 4.99]
+        - [5.94, 7.26]
+        - [7.99, 8.81]
+        - [9.54, 10.86]
+        - [11.88, 12.12]
+        - [13.14, 14.46]
+        - [15.67, 16.55]
+      left:
+        - [0.88, 1.7]
+        - [2.34, 3.66]
+        - [4.67, 4.92]
+        - [5.94, 7.26]
+        - [8.07, 8.95]
+      right:
+        - [0.88, 1.7]
+        - [2.34, 3.66]
+        - [4.67, 4.92]
+        - [5.94, 7.26]
+        - [8.07, 8.95]
+    - size: [20, 10]
+      back:
+        - [0.92, 1.17]
+        - [1.83, 3.17]
+        - [4.11, 4.99]
+        - [5.94, 7.26]
+        - [7.99, 8.81]
+        - [9.54, 10.86]
+        - [11.88, 12.12]
+        - [13.14, 14.46]
+        - [15.16, 16.04]
+        - [16.74, 18.06]
+        - [18.5, 19.32]
+      left:
+        - [1.17, 1.42]
+        - [2.34, 3.66]
+        - [4.36, 5.24]
+        - [5.94, 7.26]
+        - [8.1, 8.92]
+      right:
+        - [1.17, 1.42]
+        - [2.34, 3.66]
+        - [4.36, 5.24]
+        - [5.94, 7.26]
+        - [8.1, 8.92]
+- id: thai_lanna
+  welcome_mat:
+    shape: rect
+    texture: "ui/world/mat_super_thai_lanna.png"
+  name: "Thai Lanna"
+  furniture:
+    wood: "#804624"
+    top: "#F7F2EB"
+    upholstery: "#823278"
+    cloth: "#FBF9F6"
+  price_gems: 250
+  rarity: super
+  kit: super_thai_lanna
+  palette:
+    kitchen_wall: "#8A4B22"
+    kitchen_floor: "#9C5B2C"
+    dining_wall: "#6E3A1A"
+    dining_floor: "#A8662F"
+  floor_pattern: "ui/world/floor_super_thai_lanna.png"
+  colour_roles:
+    wood: "#804624"
+    trim: "#E8B648"
+    accent: "#823278"
+  variants:
+    - id: original
+      name: "Original"
+      colours:
+        wood: "#804624"
+        trim: "#E8B648"
+        accent: "#823278"
+      price_gems: 250
+    - id: rosewood
+      name: "Rosewood"
+      furniture:
+        wood: "#742A28"
+        upholstery: "#286E78"
+      colours:
+        wood: "#742A28"
+        accent: "#286E78"
+      price_gems: 250
+    - id: silver
+      name: "Ebony and Silver"
+      furniture:
+        wood: "#3E2E2A"
+      colours:
+        wood: "#3E2E2A"
+        trim: "#CED2DC"
+      price_gems: 250
+    - id: lotus
+      name: "Lotus"
+      furniture:
+        wood: "#B0704C"
+        upholstery: "#DC5A8C"
+      colours:
+        wood: "#B0704C"
+        accent: "#DC5A8C"
+      price_gems: 250
+  wall_spans:
+    - size: [7, 5]
+      back:
+        - [0.61, 1.54]
+        - [1.75, 3.25]
+        - [4.79, 5.06]
+      left:
+        - [2.04, 2.96]
+      right:
+        - [2.37, 2.63]
+    - size: [10, 6]
+      back:
+        - [0.61, 1.54]
+        - [1.75, 3.25]
+        - [4.34, 4.61]
+        - [5.83, 7.37]
+        - [8.09, 9.01]
+      left:
+        - [1.11, 1.39]
+        - [2.23, 3.77]
+        - [4.29, 5.21]
+      right:
+        - [1.11, 1.39]
+        - [2.23, 3.77]
+        - [4.29, 5.21]
+    - size: [12, 8]
+      back:
+        - [0.61, 1.54]
+        - [1.75, 3.25]
+        - [4.34, 4.61]
+        - [5.83, 7.37]
+        - [9.09, 10.01]
+      left:
+        - [1.11, 1.39]
+        - [2.23, 3.77]
+        - [5.29, 6.21]
+      right:
+        - [1.11, 1.39]
+        - [2.23, 3.77]
+        - [5.29, 6.21]
+    - size: [14, 9]
+      back:
+        - [0.61, 1.54]
+        - [1.75, 3.25]
+        - [4.34, 4.61]
+        - [5.83, 7.37]
+        - [7.94, 8.86]
+        - [9.43, 10.97]
+        - [12.22, 12.49]
+      left:
+        - [0.79, 1.71]
+        - [2.23, 3.77]
+        - [4.67, 4.93]
+        - [5.83, 7.37]
+        - [7.59, 8.51]
+      right:
+        - [1.11, 1.39]
+        - [2.23, 3.77]
+        - [4.34, 5.26]
+        - [5.83, 7.37]
+        - [7.92, 8.19]
+    - size: [16, 10]
+      back:
+        - [0.61, 1.54]
+        - [1.75, 3.25]
+        - [4.34, 4.61]
+        - [5.83, 7.37]
+        - [7.94, 8.86]
+        - [9.43, 10.97]
+        - [11.87, 12.13]
+        - [13.03, 14.57]
+      left:
+        - [0.79, 1.71]
+        - [2.23, 3.77]
+        - [4.67, 4.93]
+        - [5.83, 7.37]
+        - [8.09, 9.01]
+      right:
+        - [1.11, 1.39]
+        - [2.23, 3.77]
+        - [4.34, 5.26]
+        - [5.83, 7.37]
+        - [8.42, 8.69]
+    - size: [18, 10]
+      back:
+        - [0.61, 1.54]
+        - [1.75, 3.25]
+        - [4.34, 4.61]
+        - [5.83, 7.37]
+        - [7.94, 8.86]
+        - [9.43, 10.97]
+        - [11.87, 12.13]
+        - [13.03, 14.57]
+        - [15.69, 16.61]
+      left:
+        - [1.11, 1.39]
+        - [2.23, 3.77]
+        - [4.34, 5.26]
+        - [5.83, 7.37]
+        - [8.42, 8.69]
+      right:
+        - [0.79, 1.71]
+        - [2.23, 3.77]
+        - [4.67, 4.93]
+        - [5.83, 7.37]
+        - [8.09, 9.01]
+    - size: [20, 10]
+      back:
+        - [0.61, 1.54]
+        - [1.75, 3.25]
+        - [4.34, 4.61]
+        - [5.83, 7.37]
+        - [7.94, 8.86]
+        - [9.43, 10.97]
+        - [11.87, 12.13]
+        - [13.03, 14.57]
+        - [15.14, 16.06]
+        - [16.63, 18.17]
+        - [18.81, 19.09]
+      left:
+        - [0.79, 1.71]
+        - [2.23, 3.77]
+        - [4.67, 4.93]
+        - [5.83, 7.37]
+        - [8.09, 9.01]
+      right:
+        - [1.11, 1.39]
+        - [2.23, 3.77]
+        - [4.34, 5.26]
+        - [5.83, 7.37]
+        - [8.42, 8.69]
+- id: parisian_bistro
+  welcome_mat:
+    shape: rect
+    texture: "ui/world/mat_super_parisian_bistro.png"
+  name: "Parisian Bistro"
+  furniture:
+    wood: "#56301E"
+    top: "#F6EDDC"
+    upholstery: "#CC9C48"
+    cloth: "#FBF7F0"
+  price_gems: 250
+  rarity: super
+  kit: super_parisian_bistro
+  palette:
+    kitchen_wall: "#5A3320"
+    kitchen_floor: "#F4F1EA"
+    dining_wall: "#4A2818"
+    dining_floor: "#1E1E1E"
+  floor_pattern: "ui/world/floor_super_parisian_bistro.png"
+  colour_roles:
+    wall: "#EAD6B2"
+    wood: "#56301E"
+    trim: "#3A2820"
+    accent: "#CC9C48"
+  variants:
+    - id: original
+      name: "Original"
+      colours:
+        wall: "#EAD6B2"
+        wood: "#56301E"
+        trim: "#3A2820"
+        accent: "#CC9C48"
+      price_gems: 250
+    - id: vert
+      name: "Vert Bistro"
+      furniture:
+        top: "#B2C4B8"
+        cloth: "#DDE5E0"
+      colours:
+        wall: "#547C62"
+      price_gems: 250
+    - id: bordeaux
+      name: "Bordeaux"
+      furniture:
+        wood: "#321E18"
+        top: "#C69EA4"
+        cloth: "#E6D4D6"
+      colours:
+        wall: "#802834"
+        wood: "#321E18"
+      price_gems: 250
+    - id: rose
+      name: "Belle Epoque"
+      furniture:
+        wood: "#3C4650"
+        top: "#F5DBDA"
+        cloth: "#FAEFEE"
+      colours:
+        wall: "#E8B0AC"
+        wood: "#3C4650"
+      price_gems: 250
+  wall_spans:
+    - size: [7, 5]
+      back:
+        - [0.59, 1.55]
+        - [1.9, 3.1]
+        - [4.84, 5.01]
+      left:
+        - [2.04, 2.96]
+      right:
+        - [2.02, 2.98]
+    - size: [10, 6]
+      back:
+        - [0.59, 1.55]
+        - [1.9, 3.1]
+        - [4.43, 4.6]
+        - [5.9, 7.29]
+        - [8.05, 8.97]
+      left:
+        - [0.81, 1.77]
+        - [2.31, 3.69]
+        - [4.63, 4.8]
+      right:
+        - [0.83, 1.75]
+        - [2.31, 3.69]
+        - [4.23, 5.19]
+    - size: [12, 8]
+      back:
+        - [0.59, 1.55]
+        - [1.9, 3.1]
+        - [4.43, 4.6]
+        - [5.9, 7.29]
+        - [9.05, 9.97]
+      left:
+        - [0.81, 1.77]
+        - [2.31, 3.69]
+        - [5.63, 5.8]
+      right:
+        - [0.83, 1.75]
+        - [2.31, 3.69]
+        - [5.23, 6.19]
+    - size: [14, 9]
+      back:
+        - [0.59, 1.55]
+        - [1.9, 3.1]
+        - [4.43, 4.6]
+        - [5.9, 7.29]
+        - [7.94, 8.86]
+        - [9.5, 10.89]
+        - [11.83, 12.79]
+      left:
+        - [1.2, 1.37]
+        - [2.31, 3.69]
+        - [4.34, 5.26]
+        - [5.9, 7.29]
+        - [7.53, 8.49]
+      right:
+        - [1.2, 1.37]
+        - [2.31, 3.69]
+        - [4.34, 5.26]
+        - [5.9, 7.29]
+        - [7.53, 8.49]
+    - size: [16, 10]
+      back:
+        - [0.59, 1.55]
+        - [1.9, 3.1]
+        - [4.43, 4.6]
+        - [5.9, 7.29]
+        - [7.94, 8.86]
+        - [9.5, 10.89]
+        - [11.52, 12.48]
+        - [13.1, 14.49]
+      left:
+        - [1.2, 1.37]
+        - [2.31, 3.69]
+        - [4.34, 5.26]
+        - [5.9, 7.29]
+        - [8.03, 8.99]
+      right:
+        - [1.2, 1.37]
+        - [2.31, 3.69]
+        - [4.34, 5.26]
+        - [5.9, 7.29]
+        - [8.03, 8.99]
+    - size: [18, 10]
+      back:
+        - [0.59, 1.55]
+        - [1.9, 3.1]
+        - [4.43, 4.6]
+        - [5.9, 7.29]
+        - [7.94, 8.86]
+        - [9.5, 10.89]
+        - [11.52, 12.48]
+        - [13.1, 14.49]
+        - [16.03, 16.2]
+      left:
+        - [0.83, 1.75]
+        - [2.31, 3.69]
+        - [4.32, 5.28]
+        - [5.9, 7.29]
+        - [8.43, 8.6]
+      right:
+        - [0.83, 1.75]
+        - [2.31, 3.69]
+        - [4.32, 5.28]
+        - [5.9, 7.29]
+        - [8.43, 8.6]
+    - size: [20, 10]
+      back:
+        - [0.59, 1.55]
+        - [1.9, 3.1]
+        - [4.43, 4.6]
+        - [5.9, 7.29]
+        - [7.94, 8.86]
+        - [9.5, 10.89]
+        - [11.52, 12.48]
+        - [13.1, 14.49]
+        - [15.51, 15.68]
+        - [16.7, 18.09]
+        - [18.45, 19.37]
+      left:
+        - [0.81, 1.77]
+        - [2.31, 3.69]
+        - [4.71, 4.88]
+        - [5.9, 7.29]
+        - [8.05, 8.97]
+      right:
+        - [0.81, 1.77]
+        - [2.31, 3.69]
+        - [4.71, 4.88]
+        - [5.9, 7.29]
+        - [8.05, 8.97]
+- id: diner_1950s
+  welcome_mat:
+    shape: rect
+    texture: "ui/world/mat_super_diner_1950s.png"
+  name: "1950s Diner"
+  furniture:
+    wood: "#3C6662"
+    top: "#B3E6E4"
+    upholstery: "#DE303C"
+    cloth: "#DDF4F3"
+  price_gems: 250
+  rarity: super
+  kit: super_diner_1950s
+  palette:
+    kitchen_wall: "#D9283A"
+    kitchen_floor: "#F4F1EA"
+    dining_wall: "#2FB7B0"
+    dining_floor: "#1E1E1E"
+  floor_pattern: "ui/world/floor_super_diner_1950s.png"
+  colour_roles:
+    wall: "#56C8C4"
+    accent: "#DE303C"
+  variants:
+    - id: original
+      name: "Original"
+      colours:
+        wall: "#56C8C4"
+        accent: "#DE303C"
+      price_gems: 250
+    - id: bubblegum
+      name: "Bubblegum"
+      furniture:
+        wood: "#7D5662"
+        top: "#FDD4E4"
+        upholstery: "#3CB4C8"
+        cloth: "#FEECF3"
+      colours:
+        wall: "#FAA0C4"
+        accent: "#3CB4C8"
+      price_gems: 250
+    - id: sunshine
+      name: "Sunshine"
+      furniture:
+        wood: "#7E6A36"
+        top: "#FEECB3"
+        upholstery: "#286EC8"
+        cloth: "#FEF6DD"
+      colours:
+        wall: "#FCD456"
+        accent: "#286EC8"
+      price_gems: 250
+    - id: mint
+      name: "Mint Shake"
+      furniture:
+        wood: "#59705F"
+        top: "#D4F2E2"
+        upholstery: "#EC5A78"
+        cloth: "#ECF9F2"
+      colours:
+        wall: "#A0E2BE"
+        accent: "#EC5A78"
+      price_gems: 250
+  wall_spans:
+    - size: [7, 5]
+      back:
+        - [0.65, 1.5]
+        - [1.9, 3.1]
+        - [4.47, 5.38]
+      left:
+        - [2.25, 2.75]
+      right:
+        - [2.1, 2.9]
+    - size: [10, 6]
+      back:
+        - [0.65, 1.5]
+        - [1.9, 3.1]
+        - [3.93, 4.83]
+        - [5.63, 7.57]
+        - [8.4, 8.9]
+      left:
+        - [0.75, 1.55]
+        - [2.03, 3.97]
+        - [4.42, 5.28]
+      right:
+        - [0.7, 1.6]
+        - [2.03, 3.97]
+        - [4.6, 5.1]
+    - size: [12, 8]
+      back:
+        - [0.65, 1.5]
+        - [1.9, 3.1]
+        - [3.93, 4.83]
+        - [5.63, 7.57]
+        - [9.4, 9.9]
+      left:
+        - [0.75, 1.55]
+        - [2.03, 3.97]
+        - [5.42, 6.28]
+      right:
+        - [0.7, 1.6]
+        - [2.03, 3.97]
+        - [5.6, 6.1]
+    - size: [14, 9]
+      back:
+        - [0.65, 1.5]
+        - [1.9, 3.1]
+        - [3.93, 4.83]
+        - [5.63, 7.57]
+        - [8.15, 8.65]
+        - [9.23, 11.17]
+        - [12.05, 12.85]
+      left:
+        - [0.72, 1.58]
+        - [2.03, 3.97]
+        - [4.35, 5.25]
+        - [5.63, 7.57]
+      right:
+        - [0.9, 1.4]
+        - [2.03, 3.97]
+        - [4.4, 5.2]
+        - [5.63, 7.57]
+    - size: [16, 10]
+      back:
+        - [0.65, 1.5]
+        - [1.9, 3.1]
+        - [3.93, 4.83]
+        - [5.63, 7.57]
+        - [8.15, 8.65]
+        - [9.23, 11.17]
+        - [11.6, 12.4]
+        - [12.83, 14.77]
+      left:
+        - [0.72, 1.58]
+        - [2.03, 3.97]
+        - [4.35, 5.25]
+        - [5.63, 7.57]
+        - [8.4, 8.9]
+      right:
+        - [0.75, 1.55]
+        - [2.03, 3.97]
+        - [4.37, 5.23]
+        - [5.63, 7.57]
+        - [8.2, 9.1]
+    - size: [18, 10]
+      back:
+        - [0.65, 1.5]
+        - [1.9, 3.1]
+        - [3.93, 4.83]
+        - [5.63, 7.57]
+        - [8.15, 8.65]
+        - [9.23, 11.17]
+        - [11.6, 12.4]
+        - [12.83, 14.77]
+        - [15.82, 16.68]
+      left:
+        - [0.7, 1.6]
+        - [2.03, 3.97]
+        - [4.55, 5.05]
+        - [5.63, 7.57]
+        - [8.25, 9.05]
+      right:
+        - [0.72, 1.58]
+        - [2.03, 3.97]
+        - [4.35, 5.25]
+        - [5.63, 7.57]
+        - [8.4, 8.9]
+    - size: [20, 10]
+      back:
+        - [0.65, 1.5]
+        - [1.9, 3.1]
+        - [3.93, 4.83]
+        - [5.63, 7.57]
+        - [8.15, 8.65]
+        - [9.23, 11.17]
+        - [11.6, 12.4]
+        - [12.83, 14.77]
+        - [15.17, 16.03]
+        - [16.43, 18.37]
+        - [18.6, 19.5]
+      left:
+        - [0.9, 1.4]
+        - [2.03, 3.97]
+        - [4.4, 5.2]
+        - [5.63, 7.57]
+        - [8.22, 9.08]
+      right:
+        - [0.7, 1.6]
+        - [2.03, 3.97]
+        - [4.55, 5.05]
+        - [5.63, 7.57]
+        - [8.25, 9.05]
+- id: andalusian_tapas
+  welcome_mat:
+    shape: rect
+    texture: "ui/world/mat_super_andalusian_tapas.png"
+  name: "Andalusian Tapas"
+  furniture:
+    wood: "#503220"
+    top: "#FDFBF7"
+    upholstery: "#244CA0"
+    cloth: "#FEFDFC"
+  price_gems: 250
+  rarity: super
+  kit: super_andalusian_tapas
+  palette:
+    kitchen_wall: "#F6F2EA"
+    kitchen_floor: "#C8643C"
+    dining_wall: "#F6F2EA"
+    dining_floor: "#B8562F"
+  floor_pattern: "ui/world/floor_super_andalusian_tapas.png"
+  colour_roles:
+    wall: "#FAF6EE"
+    trim: "#503220"
+    accent: "#244CA0"
+  variants:
+    - id: original
+      name: "Original"
+      colours:
+        wall: "#FAF6EE"
+        trim: "#503220"
+        accent: "#244CA0"
+      price_gems: 250
+    - id: sevilla
+      name: "Sevilla"
+      furniture:
+        upholstery: "#24845C"
+      colours:
+        accent: "#24845C"
+      price_gems: 250
+    - id: albero
+      name: "Albero"
+      furniture:
+        wood: "#782824"
+        top: "#FAEDD0"
+        cloth: "#FDF7EA"
+      colours:
+        wall: "#F4D696"
+        trim: "#782824"
+      price_gems: 250
+    - id: cordoba
+      name: "Cordoba"
+      furniture:
+        wood: "#28282E"
+        upholstery: "#96283C"
+      colours:
+        accent: "#96283C"
+        trim: "#28282E"
+      price_gems: 250
+  wall_spans:
+    - size: [7, 5]
+      back:
+        - [0.62, 1.52]
+        - [1.9, 3.1]
+        - [4.54, 5.31]
+      left:
+        - [2.39, 2.6]
+      right:
+        - [2.09, 2.91]
+    - size: [10, 6]
+      back:
+        - [0.62, 1.52]
+        - [1.9, 3.1]
+        - [4.16, 4.94]
+        - [5.98, 7.22]
+        - [8.36, 8.57]
+      left:
+        - [0.92, 1.74]
+        - [2.38, 3.62]
+        - [4.22, 5.12]
+      right:
+        - [0.94, 1.72]
+        - [2.38, 3.62]
+        - [4.56, 4.77]
+    - size: [12, 8]
+      back:
+        - [0.62, 1.52]
+        - [1.9, 3.1]
+        - [4.16, 4.94]
+        - [5.98, 7.22]
+        - [9.36, 9.57]
+      left:
+        - [0.92, 1.74]
+        - [2.38, 3.62]
+        - [5.22, 6.12]
+      right:
+        - [0.94, 1.72]
+        - [2.38, 3.62]
+        - [5.56, 5.77]
+    - size: [14, 9]
+      back:
+        - [0.62, 1.52]
+        - [1.9, 3.1]
+        - [4.16, 4.94]
+        - [5.98, 7.22]
+        - [8.28, 8.5]
+        - [9.58, 10.82]
+        - [11.87, 12.69]
+      left:
+        - [0.88, 1.78]
+        - [2.38, 3.62]
+        - [4.41, 5.19]
+        - [5.98, 7.22]
+        - [7.86, 8.07]
+      right:
+        - [0.92, 1.74]
+        - [2.38, 3.62]
+        - [4.35, 5.25]
+        - [5.98, 7.22]
+        - [7.58, 8.37]
+    - size: [16, 10]
+      back:
+        - [0.62, 1.52]
+        - [1.9, 3.1]
+        - [4.16, 4.94]
+        - [5.98, 7.22]
+        - [8.28, 8.5]
+        - [9.58, 10.82]
+        - [11.59, 12.41]
+        - [13.18, 14.42]
+      left:
+        - [0.88, 1.78]
+        - [2.38, 3.62]
+        - [4.41, 5.19]
+        - [5.98, 7.22]
+        - [8.36, 8.57]
+      right:
+        - [0.92, 1.74]
+        - [2.38, 3.62]
+        - [4.35, 5.25]
+        - [5.98, 7.22]
+        - [8.08, 8.87]
+    - size: [18, 10]
+      back:
+        - [0.62, 1.52]
+        - [1.9, 3.1]
+        - [4.16, 4.94]
+        - [5.98, 7.22]
+        - [8.28, 8.5]
+        - [9.58, 10.82]
+        - [11.59, 12.41]
+        - [13.18, 14.42]
+        - [15.62, 16.52]
+      left:
+        - [0.94, 1.72]
+        - [2.38, 3.62]
+        - [4.68, 4.9]
+        - [5.98, 7.22]
+        - [8.06, 8.88]
+      right:
+        - [0.88, 1.78]
+        - [2.38, 3.62]
+        - [4.41, 5.19]
+        - [5.98, 7.22]
+        - [8.36, 8.57]
+    - size: [20, 10]
+      back:
+        - [0.62, 1.52]
+        - [1.9, 3.1]
+        - [4.16, 4.94]
+        - [5.98, 7.22]
+        - [8.28, 8.5]
+        - [9.58, 10.82]
+        - [11.59, 12.41]
+        - [13.18, 14.42]
+        - [15.15, 16.05]
+        - [16.78, 18.02]
+        - [18.48, 19.27]
+      left:
+        - [1.21, 1.43]
+        - [2.38, 3.62]
+        - [4.39, 5.21]
+        - [5.98, 7.22]
+        - [8.03, 8.92]
+      right:
+        - [0.94, 1.72]
+        - [2.38, 3.62]
+        - [4.68, 4.9]
+        - [5.98, 7.22]
+        - [8.06, 8.88]
+- id: opening_night
+  name: "Opening Night"
+  furniture:
+    wood: "#2A2F45"
+    top: "#E9E2CF"
+    upholstery: "#1B2C52"
+    cloth: "#F6EDD5"
+  season: 1
+  wall: "#1B2C52"
+  floor: "#D9B15A"
+- id: ribbon_cutting
+  name: "Ribbon Cutting"
+  furniture:
+    wood: "#8A5A3A"
+    top: "#F4E9D8"
+    upholstery: "#D9443A"
+    cloth: "#FBF3E6"
+  season: 1
+  wall: "#D9443A"
+  floor: "#F0D9B5"

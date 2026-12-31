@@ -1,0 +1,60 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "definitions": {
+    "entry": {
+      "additionalProperties": false,
+      "properties": {
+        "days": {
+          "maximum": 366.0,
+          "minimum": 1.0,
+          "type": "integer"
+        },
+        "id": {
+          "description": "This entry's own id.",
+          "pattern": "^[a-z0-9_]{1,64}$",
+          "type": "string"
+        },
+        "name": {
+          "description": "Plain text, or @key for a string in lang/.",
+          "type": "string"
+        },
+        "price_usd": {
+          "maximum": 1000.0,
+          "minimum": 0.0,
+          "type": "number"
+        },
+        "season": {
+          "maximum": 1000.0,
+          "minimum": 1.0,
+          "type": "integer"
+        },
+        "stamps_per_tier": {
+          "maximum": 10000.0,
+          "minimum": 1.0,
+          "type": "integer"
+        },
+        "tiers": {
+          "items": {},
+          "type": "array"
+        }
+      },
+      "required": [
+        "id",
+        "name"
+      ],
+      "type": "object"
+    }
+  },
+  "description": "Franchise Pass seasons and tiers.",
+  "oneOf": [
+    {
+      "$ref": "#/definitions/entry"
+    },
+    {
+      "items": {
+        "$ref": "#/definitions/entry"
+      },
+      "type": "array"
+    }
+  ]
+}

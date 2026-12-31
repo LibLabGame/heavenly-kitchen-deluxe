@@ -1,0 +1,54 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "definitions": {
+    "entry": {
+      "additionalProperties": false,
+      "properties": {
+        "icon": {
+          "description": "A PNG under icons/.",
+          "pattern": "^([a-z0-9_]+:)?icons/[a-z0-9_/.-]+\\.png$",
+          "type": "string"
+        },
+        "id": {
+          "description": "This entry's own id.",
+          "pattern": "^[a-z0-9_]{1,64}$",
+          "type": "string"
+        },
+        "kind": {
+          "enum": [
+            "name_plate",
+            "licence",
+            "stamp",
+            "card_back"
+          ]
+        },
+        "name": {
+          "description": "Plain text, or @key for a string in lang/.",
+          "type": "string"
+        },
+        "texture": {
+          "pattern": "^([a-z0-9_]+:)?textures/[a-z0-9_/.-]+\\.png$",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "kind"
+      ],
+      "type": "object"
+    }
+  },
+  "description": "Profile styles: name plates, licences, stamps, card backs.",
+  "oneOf": [
+    {
+      "$ref": "#/definitions/entry"
+    },
+    {
+      "items": {
+        "$ref": "#/definitions/entry"
+      },
+      "type": "array"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "definitions": {
+    "entry": {
+      "additionalProperties": false,
+      "properties": {
+        "icon": {
+          "description": "A PNG under icons/.",
+          "pattern": "^([a-z0-9_]+:)?icons/[a-z0-9_/.-]+\\.png$",
+          "type": "string"
+        },
+        "id": {
+          "description": "This entry's own id.",
+          "pattern": "^[a-z0-9_]{1,64}$",
+          "type": "string"
+        },
+        "name": {
+          "description": "Plain text, or @key for a string in lang/.",
+          "type": "string"
+        },
+        "rig": {
+          "enum": [
+            "bear",
+            "bunny",
+            "shiba",
+            "cat",
+            "dog",
+            "elephant",
+            "lion",
+            "tiger",
+            "wolf",
+            "zebra",
+            "sheep",
+            "red_panda",
+            "panda",
+            "monkey",
+            "koala",
+            "raccoon",
+            "deer",
+            "cow",
+            "fox",
+            "unicorn",
+            "pig",
+            "horse"
+          ]
+        },
+        "texture": {
+          "pattern": "^([a-z0-9_]+:)?textures/[a-z0-9_/.-]+\\.png$",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "rig"
+      ],
+      "type": "object"
+    }
+  },
+  "description": "Animal types: a rig from the game and a look.",
+  "oneOf": [
+    {
+      "$ref": "#/definitions/entry"
+    },
+    {
+      "items": {
+        "$ref": "#/definitions/entry"
+      },
+      "type": "array"
+    }
+  ]
+}

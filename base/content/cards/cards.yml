@@ -1,0 +1,1563 @@
+# Heavenly Kitchen base content 1.0.0, generated for modders. Do not edit: see README.md.
+- id: stove_booster
+  type: daily
+  name: "Stove Booster"
+  bonus:
+    station: stove
+    count: 1
+  debuff:
+    stat: patience_base_pct
+    delta: -15
+  mode: both
+  stamps: 10
+- id: plating_expansion
+  type: daily
+  name: "Plating Expansion"
+  bonus:
+    station: plate_depot
+    count: 1
+  debuff:
+    stat: spawn_group_size_pct
+    delta: 20
+  mode: dine_in
+- id: griddle_overdrive
+  type: daily
+  name: "Griddle Overdrive"
+  bonus:
+    station: griddle
+    count: 1
+  debuff:
+    stat: oil_spill_rate_pct
+    delta: 25
+  mode: both
+- id: deep_fry_express
+  type: daily
+  name: "Deep Fry Express"
+  bonus:
+    station: fryer
+    count: 1
+  debuff:
+    stat: cook_time_pct
+    delta: 15
+    scope: fryer
+  mode: both
+- id: prep_storage_pass
+  type: daily
+  name: "Pantry Pass"
+  bonus:
+    station: pantry
+    count: 1
+  debuff:
+    stat: tip_payout_pct
+    delta: -15
+  mode: both
+  stamps: 10
+- id: counter_surplus
+  type: daily
+  name: "Counter Surplus"
+  bonus:
+    station: kitchen_counter
+    count: 2
+  debuff:
+    stat: decision_time_pct
+    delta: 20
+  mode: both
+- id: service_surge
+  type: daily
+  name: "Service Surge"
+  bonus:
+    station: service_counter
+    count: 1
+  debuff:
+    stat: wave_frequency_pct
+    delta: 25
+  mode: takeaway
+- id: table_bundle
+  type: daily
+  name: "Table Bundle"
+  bonus:
+    station: dining_table
+    count: 1
+  debuff:
+    stat: dish_clean_time_pct
+    delta: 15
+  mode: dine_in
+- id: table_service
+  type: daily
+  name: "Table Service"
+  bonus:
+    station: dining_table
+    count: 1
+  debuff:
+    stat: order_on_tap
+    delta: 1
+  mode: dine_in
+- id: self_checkout
+  type: daily
+  name: "Self Checkout"
+  effect:
+    stat: auto_checkout
+    value: 1
+  debuff:
+    stat: tip_multiplier_pct
+    delta: -10
+  mode: dine_in
+- id: auto_seating
+  type: daily
+  name: "Auto Seating"
+  effect:
+    stat: auto_seat
+    value: 1
+  debuff:
+    stat: decision_time_pct
+    delta: 20
+  mode: dine_in
+- id: palate_cleanser
+  type: daily
+  name: "Palate Cleanser"
+  effect:
+    stat: side_patience_reset
+    value: 1
+  debuff:
+    stat: side_dish_tip_pct
+    delta: -20
+  mode: both
+- id: mixer_supply
+  type: daily
+  name: "Mixer Supply"
+  bonus:
+    station: mixer
+    count: 1
+  debuff:
+    stat: chef_move_speed_pct
+    delta: -10
+  mode: both
+- id: cutlery_upgrade_card
+  type: daily
+  name: "Cutlery Upgrade Card"
+  bonus:
+    station: cutlery_station
+    count: 1
+  debuff:
+    stat: side_dish_tip_pct
+    delta: -20
+  mode: both
+- id: oven_deck_expansion
+  type: daily
+  name: "Oven Deck Expansion"
+  bonus:
+    station: oven
+    count: 1
+  debuff:
+    stat: burn_window_pct
+    delta: -20
+  mode: both
+- id: dishwasher_grant
+  type: daily
+  name: "Dishwasher Grant"
+  bonus:
+    station: dishwasher
+    count: 1
+  debuff:
+    stat: loan_target_pct
+    delta: 10
+  mode: dine_in
+  stamps: 20
+- id: blender_station
+  type: daily
+  name: "Blender Station"
+  bonus:
+    station: blender
+    count: 1
+  debuff:
+    stat: oil_spill_rate_pct
+    delta: 20
+  mode: both
+- id: scent_station_card
+  type: daily
+  name: "Scent Station Card"
+  bonus:
+    station: scent_diffuser
+    count: 1
+  debuff:
+    stat: chef_move_speed_pct
+    delta: -10
+  mode: both
+  stamps: 10
+- id: trash_unit_pass
+  type: daily
+  name: "Trash Unit Pass"
+  bonus:
+    station: trash_can
+    count: 1
+  debuff:
+    stat: tip_multiplier_pct
+    delta: -15
+  mode: both
+  stamps: 10
+- id: heavy_stove_rig
+  type: daily
+  name: "Heavy Stove Rig"
+  bonus:
+    station: stove
+    count: 1
+  debuff:
+    stat: oil_spill_rate_pct
+    delta: 20
+  mode: both
+- id: rapid_oven_vault
+  type: daily
+  name: "Rapid Oven Vault"
+  bonus:
+    station: oven
+    count: 1
+  debuff:
+    stat: patience_base_pct
+    delta: -15
+  mode: both
+  stamps: 10
+- id: twin_griddle_pack
+  type: daily
+  name: "Twin Griddle Pack"
+  bonus:
+    station: griddle
+    count: 1
+  debuff:
+    stat: tip_multiplier_pct
+    delta: -15
+  mode: both
+- id: mega_fryer_station
+  type: daily
+  name: "Mega Fryer Station"
+  bonus:
+    station: fryer
+    count: 1
+  debuff:
+    stat: oil_spill_rate_pct
+    delta: 20
+  mode: both
+- id: pro_mixer_suite
+  type: daily
+  name: "Pro Mixer Suite"
+  bonus:
+    station: mixer
+    count: 1
+  debuff:
+    stat: decision_time_pct
+    delta: 20
+  mode: both
+- id: express_counter_pair
+  type: daily
+  name: "Express Counter Pair"
+  bonus:
+    station: kitchen_counter
+    count: 2
+  debuff:
+    stat: chef_work_speed_pct
+    delta: -15
+  mode: both
+  stamps: 10
+- id: dual_service_counter
+  type: daily
+  name: "Dual Service Counter"
+  bonus:
+    station: service_counter
+    count: 1
+  debuff:
+    stat: wave_frequency_pct
+    delta: 20
+  mode: takeaway
+- id: banquet_table_set
+  type: daily
+  name: "Banquet Table Set"
+  bonus:
+    station: dining_table
+    count: 1
+  debuff:
+    stat: tip_payout_pct
+    delta: -15
+  mode: dine_in
+- id: turbo_blender_rig
+  type: daily
+  name: "Turbo Blender Rig"
+  bonus:
+    station: blender
+    count: 1
+  debuff:
+    stat: oil_spill_rate_pct
+    delta: 25
+  mode: both
+- id: laser_cutlery_block
+  type: daily
+  name: "Laser Cutlery Block"
+  bonus:
+    station: cutlery_station
+    count: 1
+  debuff:
+    stat: cook_time_pct
+    delta: 10
+  mode: both
+- id: storage_vault_pass
+  type: daily
+  name: "Storage Vault Pass"
+  bonus:
+    station: pantry
+    count: 1
+  debuff:
+    stat: loan_target_pct
+    delta: 10
+  mode: both
+  stamps: 20
+- id: deluxe_dishwasher
+  type: daily
+  name: "Deluxe Dishwasher"
+  bonus:
+    station: dishwasher
+    count: 1
+  debuff:
+    stat: patience_base_pct
+    delta: -15
+  mode: dine_in
+  stamps: 20
+- id: scent_diffuser_pair
+  type: daily
+  name: "Scent Diffuser Pair"
+  bonus:
+    station: scent_diffuser
+    count: 1
+  debuff:
+    stat: decision_time_pct
+    delta: 20
+  mode: both
+- id: sanitizing_sink_unit
+  type: daily
+  name: "Sanitizing Sink Unit"
+  bonus:
+    station: sink
+    count: 1
+  debuff:
+    stat: chef_move_speed_pct
+    delta: -10
+  mode: dine_in
+  stamps: 10
+- id: plate_depot_extra
+  type: daily
+  name: "Plate Depot Extra"
+  bonus:
+    station: plate_depot
+    count: 1
+  debuff:
+    stat: messy_eater_chance_pp
+    delta: 20
+  mode: dine_in
+- id: toaster_unit_grant
+  type: daily
+  name: "Toaster Unit Grant"
+  bonus:
+    station: toaster
+    count: 1
+  debuff:
+    stat: burn_window_pct
+    delta: -20
+  mode: both
+- id: microwave_station
+  type: daily
+  name: "Microwave Station"
+  bonus:
+    station: microwave
+    count: 1
+  debuff:
+    stat: tip_payout_pct
+    delta: -15
+  mode: both
+  stamps: 10
+- id: ice_cream_machine
+  type: daily
+  name: "Ice Cream Machine"
+  bonus:
+    station: soft_serve_dispenser
+    count: 1
+  debuff:
+    stat: wave_frequency_pct
+    delta: 25
+  mode: both
+  stamps: 10
+- id: soda_fountain_pass
+  type: daily
+  name: "Soda Fountain Pass"
+  bonus:
+    station: soda_fountain
+    count: 1
+  debuff:
+    stat: tip_multiplier_pct
+    delta: -15
+  mode: both
+  stamps: 10
+- id: scraper_trash_pass
+  type: daily
+  name: "Scraper Trash Pass"
+  bonus:
+    station: scraper_trash_tile
+    count: 1
+  debuff:
+    stat: chef_work_speed_pct
+    delta: -15
+  mode: both
+  stamps: 20
+- id: free_sample_stand
+  type: daily
+  name: "Free Sample Stand"
+  bonus:
+    station: free_sample_stand
+    count: 1
+  debuff:
+    stat: patience_base_pct
+    delta: -15
+  mode: both
+  stamps: 20
+- id: digital_menu_board
+  type: daily
+  name: "Digital Menu Board"
+  bonus:
+    station: digital_menu_board
+    count: 1
+  debuff:
+    stat: loan_target_pct
+    delta: 10
+  mode: both
+  stamps: 20
+- id: impulse_candy_desk
+  type: daily
+  name: "Impulse Candy Desk"
+  bonus:
+    station: impulse_candy_counter
+    count: 1
+  debuff:
+    stat: oil_spill_rate_pct
+    delta: 20
+  mode: both
+- id: double_stove_pack
+  type: daily
+  name: "Double Stove Pack"
+  bonus:
+    station: stove
+    count: 1
+  debuff:
+    stat: cook_time_pct
+    delta: 10
+  mode: both
+- id: master_prep_counter
+  type: daily
+  name: "Master Prep Counter"
+  bonus:
+    station: kitchen_counter
+    count: 2
+  debuff:
+    stat: burn_window_pct
+    delta: -20
+  mode: both
+- id: star_chicken_parmigiana
+  type: star
+  name: "Star Card: Chicken Parmigiana"
+  dish: chicken_parmigiana
+  shared_core_options: [fryer, oven]
+  demand_pct: 25
+- id: star_beef_burrito
+  type: star
+  name: "Star Card: Beef Burrito"
+  dish: beef_burrito
+  shared_core_options: [griddle]
+  demand_pct: 20
+- id: star_steak_and_fries
+  type: star
+  name: "Star Card: Steak & Fries"
+  dish: steak_and_fries
+  shared_core_options: [cutlery_station, fryer, griddle]
+  demand_pct: 25
+- id: star_teriyaki_chicken_bowl
+  type: star
+  name: "Star Card: Teriyaki Chicken Bowl"
+  dish: teriyaki_chicken_bowl
+  shared_core_options: [cutlery_station, griddle, stove]
+  demand_pct: 15
+- id: star_chicken_nuggets_platter
+  type: star
+  name: "Star Card: Chicken Nuggets Platter"
+  dish: chicken_nuggets_platter
+  shared_core_options: [cutlery_station, fryer]
+  demand_pct: 30
+- id: star_pork_chop
+  type: star
+  name: "Star Card: Pork Chop"
+  dish: pork_chop
+  shared_core_options: [griddle, oven]
+  demand_pct: 20
+- id: star_beef_stew
+  type: star
+  name: "Star Card: Beef Stew"
+  dish: beef_stew
+  shared_core_options: [cutlery_station, stove]
+  demand_pct: 15
+- id: star_shepherds_pie
+  type: star
+  name: "Star Card: Shepherd's Pie"
+  dish: shepherds_pie
+  shared_core_options: [oven, stove]
+  demand_pct: 20
+- id: star_chow_mein
+  type: star
+  name: "Star Card: Chow Mein"
+  dish: chow_mein
+  shared_core_options: [cutlery_station, stove]
+  demand_pct: 20
+- id: star_loaded_nachos
+  type: star
+  name: "Star Card: Loaded Nachos"
+  dish: loaded_nachos
+  shared_core_options: [oven]
+  demand_pct: 25
+- id: star_french_onion_soup
+  type: star
+  name: "Star Card: French Onion Soup"
+  dish: french_onion_soup
+  shared_core_options: [cutlery_station, oven, stove]
+  demand_pct: 15
+- id: star_clam_chowder
+  type: star
+  name: "Star Card: Clam Chowder"
+  dish: clam_chowder
+  shared_core_options: [blender, cutlery_station, stove]
+  demand_pct: 15
+- id: star_eggs_benedict
+  type: star
+  name: "Star Card: Eggs Benedict"
+  dish: eggs_benedict
+  shared_core_options: [cutlery_station, stove]
+  demand_pct: 30
+- id: star_sausage_and_mash
+  type: star
+  name: "Star Card: Sausage & Mash"
+  dish: sausage_and_mash
+  shared_core_options: [griddle, stove]
+  demand_pct: 20
+- id: star_fettuccine_alfredo
+  type: star
+  name: "Star Card: Fettuccine Alfredo"
+  dish: fettuccine_alfredo
+  shared_core_options: [mixer, stove]
+  demand_pct: 20
+- id: star_pulled_pork_sandwich
+  type: star
+  name: "Star Card: Pulled Pork Sandwich"
+  dish: pulled_pork_sandwich
+  shared_core_options: [oven]
+  demand_pct: 25
+- id: star_fish_taco_platter
+  type: star
+  name: "Star Card: Fish Taco Platter"
+  dish: fish_taco_platter
+  shared_core_options: [cutlery_station, griddle]
+  demand_pct: 20
+- id: star_pepperoni_pizza
+  type: star
+  name: "Star Card: Pepperoni Pizza"
+  dish: pepperoni_pizza
+  shared_core_options: [cutlery_station, mixer, oven]
+  demand_pct: 25
+- id: star_dining_set
+  type: star
+  name: "Dining Set"
+  adds_service: dine_in
+  min_room_tier: 4
+  mode: takeaway
+  grants: [service_counter_dine_in, dining_table, plate_depot, sink]
+- id: star_takeout_counter
+  type: star
+  name: "Takeout Counter"
+  adds_service: takeaway
+  min_room_tier: 4
+  mode: dine_in
+  grants: [service_counter_takeaway]
+- id: star_frosted_cupcake
+  type: star
+  name: "Star Card: Frosted Cupcake"
+  dish: frosted_cupcake
+  shared_core_options: [oven]
+  demand_pct: 20
+- id: star_gourmet_bacon_burger
+  type: star
+  name: "Star Card: Gourmet Bacon Burger"
+  dish: gourmet_bacon_burger
+  shared_core_options: [cutlery_station, griddle]
+  demand_pct: 20
+- id: "86ed_classic_cheeseburger"
+  type: "86ed"
+  name: "86ed Classic Cheeseburger"
+  dish: classic_cheeseburger
+  appears_when_active_mains_at_least: 3
+  keeps_appliances: true
+- id: "86ed_tomato_soup"
+  type: "86ed"
+  name: "86ed Tomato Soup"
+  dish: tomato_soup
+  appears_when_active_mains_at_least: 3
+  keeps_appliances: true
+- id: "86ed_spaghetti_bolognese"
+  type: "86ed"
+  name: "86ed Spaghetti Bolognese"
+  dish: spaghetti_bolognese
+  appears_when_active_mains_at_least: 3
+  keeps_appliances: true
+- id: "86ed_plain_sponge_cake"
+  type: "86ed"
+  name: "86ed Plain Sponge Cake"
+  dish: plain_sponge_cake
+  appears_when_active_mains_at_least: 3
+  keeps_appliances: true
+- id: "86ed_margherita_pizza"
+  type: "86ed"
+  name: "86ed Margherita Pizza"
+  dish: margherita_pizza
+  appears_when_active_mains_at_least: 3
+  keeps_appliances: true
+- id: "86ed_grilled_cheese"
+  type: "86ed"
+  name: "86ed Grilled Cheese"
+  dish: grilled_cheese
+  appears_when_active_mains_at_least: 3
+  keeps_appliances: true
+- id: "86ed_hot_dog"
+  type: "86ed"
+  name: "86ed Hot Dog"
+  dish: hot_dog
+  appears_when_active_mains_at_least: 3
+  keeps_appliances: true
+- id: "86ed_baked_salmon"
+  type: "86ed"
+  name: "86ed Baked Salmon"
+  dish: baked_salmon
+  appears_when_active_mains_at_least: 3
+  keeps_appliances: true
+- id: "86ed_pancakes"
+  type: "86ed"
+  name: "86ed Pancakes"
+  dish: pancakes
+  appears_when_active_mains_at_least: 3
+  keeps_appliances: true
+- id: "86ed_fried_chicken"
+  type: "86ed"
+  name: "86ed Fried Chicken"
+  dish: fried_chicken
+  appears_when_active_mains_at_least: 3
+  keeps_appliances: true
+- id: "86ed_beef_tacos"
+  type: "86ed"
+  name: "86ed Beef Tacos"
+  dish: beef_tacos
+  appears_when_active_mains_at_least: 3
+  keeps_appliances: true
+- id: "86ed_fish_and_chips"
+  type: "86ed"
+  name: "86ed Fish and Chips"
+  dish: fish_and_chips
+  appears_when_active_mains_at_least: 3
+  keeps_appliances: true
+- id: "86ed_mac_and_cheese"
+  type: "86ed"
+  name: "86ed Macaroni & Cheese"
+  dish: mac_and_cheese
+  appears_when_active_mains_at_least: 3
+  keeps_appliances: true
+- id: "86ed_meatball_sub"
+  type: "86ed"
+  name: "86ed Meatball Sub"
+  dish: meatball_sub
+  appears_when_active_mains_at_least: 3
+  keeps_appliances: true
+- id: "86ed_classic_omelette"
+  type: "86ed"
+  name: "86ed Classic Omelette"
+  dish: classic_omelette
+  appears_when_active_mains_at_least: 3
+  keeps_appliances: true
+- id: "86ed_club_sandwich"
+  type: "86ed"
+  name: "86ed Club Sandwich"
+  dish: club_sandwich
+  appears_when_active_mains_at_least: 3
+  keeps_appliances: true
+- id: "86ed_chicken_quesadilla"
+  type: "86ed"
+  name: "86ed Chicken Quesadilla"
+  dish: chicken_quesadilla
+  appears_when_active_mains_at_least: 3
+  keeps_appliances: true
+- id: "86ed_beef_stir_fry"
+  type: "86ed"
+  name: "86ed Beef Stir Fry"
+  dish: beef_stir_fry
+  appears_when_active_mains_at_least: 3
+  keeps_appliances: true
+- id: "86ed_belgian_waffles"
+  type: "86ed"
+  name: "86ed Belgian Waffles"
+  dish: belgian_waffles
+  appears_when_active_mains_at_least: 3
+  keeps_appliances: true
+- id: "86ed_ramen_bowl"
+  type: "86ed"
+  name: "86ed Ramen Bowl"
+  dish: ramen_bowl
+  appears_when_active_mains_at_least: 3
+  keeps_appliances: true
+- id: "86ed_royal_wedding_cake"
+  type: "86ed"
+  name: "86ed Royal Wedding Cake"
+  dish: royal_wedding_cake
+  appears_when_active_mains_at_least: 3
+  keeps_appliances: true
+- id: "86ed_triple_stack_burger_platter"
+  type: "86ed"
+  name: "86ed Triple Stack Burger Platter"
+  dish: triple_stack_burger_platter
+  appears_when_active_mains_at_least: 3
+  keeps_appliances: true
+- id: "86ed_artisan_calzone_supreme"
+  type: "86ed"
+  name: "86ed Artisan Calzone Supreme"
+  dish: artisan_calzone_supreme
+  appears_when_active_mains_at_least: 3
+  keeps_appliances: true
+- id: "86ed_grand_lasagna_bolognese"
+  type: "86ed"
+  name: "86ed Grand Lasagna Bolognese"
+  dish: grand_lasagna_bolognese
+  appears_when_active_mains_at_least: 3
+  keeps_appliances: true
+- id: "86ed_ultimate_breakfast_feast"
+  type: "86ed"
+  name: "86ed Ultimate Breakfast Feast"
+  dish: ultimate_breakfast_feast
+  appears_when_active_mains_at_least: 3
+  keeps_appliances: true
+- id: "86ed_full_smoked_bbq_ribs"
+  type: "86ed"
+  name: "86ed Full Smoked BBQ Ribs"
+  dish: full_smoked_bbq_ribs
+  appears_when_active_mains_at_least: 3
+  keeps_appliances: true
+- id: "86ed_seafood_paella_fiesta"
+  type: "86ed"
+  name: "86ed Seafood Paella Fiesta"
+  dish: seafood_paella_fiesta
+  appears_when_active_mains_at_least: 3
+  keeps_appliances: true
+- id: "86ed_gourmet_beef_wellington"
+  type: "86ed"
+  name: "86ed Gourmet Beef Wellington"
+  dish: gourmet_beef_wellington
+  appears_when_active_mains_at_least: 3
+  keeps_appliances: true
+- id: "86ed_multi_tier_bento_box"
+  type: "86ed"
+  name: "86ed Multi-Tier Bento Box"
+  dish: multi_tier_bento_box
+  appears_when_active_mains_at_least: 3
+  keeps_appliances: true
+- id: "86ed_master_charcuterie_board"
+  type: "86ed"
+  name: "86ed Master Charcuterie Board"
+  dish: master_charcuterie_board
+  appears_when_active_mains_at_least: 3
+  keeps_appliances: true
+- id: "86ed_lobster_thermidor_feast"
+  type: "86ed"
+  name: "86ed Lobster Thermidor Feast"
+  dish: lobster_thermidor_feast
+  appears_when_active_mains_at_least: 3
+  keeps_appliances: true
+- id: "86ed_peking_duck_banquet"
+  type: "86ed"
+  name: "86ed Peking Duck Banquet"
+  dish: peking_duck_banquet
+  appears_when_active_mains_at_least: 3
+  keeps_appliances: true
+- id: "86ed_supreme_seafood_tower"
+  type: "86ed"
+  name: "86ed Supreme Seafood Tower"
+  dish: supreme_seafood_tower
+  appears_when_active_mains_at_least: 3
+  keeps_appliances: true
+- id: "86ed_roasted_turkey_banquet"
+  type: "86ed"
+  name: "86ed Roasted Turkey Banquet"
+  dish: roasted_turkey_banquet
+  appears_when_active_mains_at_least: 3
+  keeps_appliances: true
+- id: "86ed_grand_dim_sum_platter"
+  type: "86ed"
+  name: "86ed Grand Dim Sum Platter"
+  dish: grand_dim_sum_platter
+  appears_when_active_mains_at_least: 3
+  keeps_appliances: true
+- id: "86ed_chicken_parmigiana"
+  type: "86ed"
+  name: "86ed Chicken Parmigiana"
+  dish: chicken_parmigiana
+  appears_when_active_mains_at_least: 3
+  keeps_appliances: true
+- id: "86ed_beef_burrito"
+  type: "86ed"
+  name: "86ed Beef Burrito"
+  dish: beef_burrito
+  appears_when_active_mains_at_least: 3
+  keeps_appliances: true
+- id: "86ed_steak_and_fries"
+  type: "86ed"
+  name: "86ed Steak & Fries"
+  dish: steak_and_fries
+  appears_when_active_mains_at_least: 3
+  keeps_appliances: true
+- id: "86ed_teriyaki_chicken_bowl"
+  type: "86ed"
+  name: "86ed Teriyaki Chicken Bowl"
+  dish: teriyaki_chicken_bowl
+  appears_when_active_mains_at_least: 3
+  keeps_appliances: true
+- id: "86ed_chicken_nuggets_platter"
+  type: "86ed"
+  name: "86ed Chicken Nuggets Platter"
+  dish: chicken_nuggets_platter
+  appears_when_active_mains_at_least: 3
+  keeps_appliances: true
+- id: "86ed_pork_chop"
+  type: "86ed"
+  name: "86ed Pork Chop"
+  dish: pork_chop
+  appears_when_active_mains_at_least: 3
+  keeps_appliances: true
+- id: "86ed_beef_stew"
+  type: "86ed"
+  name: "86ed Beef Stew"
+  dish: beef_stew
+  appears_when_active_mains_at_least: 3
+  keeps_appliances: true
+- id: "86ed_shepherds_pie"
+  type: "86ed"
+  name: "86ed Shepherd's Pie"
+  dish: shepherds_pie
+  appears_when_active_mains_at_least: 3
+  keeps_appliances: true
+- id: "86ed_chow_mein"
+  type: "86ed"
+  name: "86ed Chow Mein"
+  dish: chow_mein
+  appears_when_active_mains_at_least: 3
+  keeps_appliances: true
+- id: "86ed_loaded_nachos"
+  type: "86ed"
+  name: "86ed Loaded Nachos"
+  dish: loaded_nachos
+  appears_when_active_mains_at_least: 3
+  keeps_appliances: true
+- id: "86ed_french_onion_soup"
+  type: "86ed"
+  name: "86ed French Onion Soup"
+  dish: french_onion_soup
+  appears_when_active_mains_at_least: 3
+  keeps_appliances: true
+- id: "86ed_clam_chowder"
+  type: "86ed"
+  name: "86ed Clam Chowder"
+  dish: clam_chowder
+  appears_when_active_mains_at_least: 3
+  keeps_appliances: true
+- id: "86ed_eggs_benedict"
+  type: "86ed"
+  name: "86ed Eggs Benedict"
+  dish: eggs_benedict
+  appears_when_active_mains_at_least: 3
+  keeps_appliances: true
+- id: "86ed_sausage_and_mash"
+  type: "86ed"
+  name: "86ed Sausage & Mash"
+  dish: sausage_and_mash
+  appears_when_active_mains_at_least: 3
+  keeps_appliances: true
+- id: "86ed_fettuccine_alfredo"
+  type: "86ed"
+  name: "86ed Fettuccine Alfredo"
+  dish: fettuccine_alfredo
+  appears_when_active_mains_at_least: 3
+  keeps_appliances: true
+- id: "86ed_pulled_pork_sandwich"
+  type: "86ed"
+  name: "86ed Pulled Pork Sandwich"
+  dish: pulled_pork_sandwich
+  appears_when_active_mains_at_least: 3
+  keeps_appliances: true
+- id: "86ed_fish_taco_platter"
+  type: "86ed"
+  name: "86ed Fish Taco Platter"
+  dish: fish_taco_platter
+  appears_when_active_mains_at_least: 3
+  keeps_appliances: true
+- id: "86ed_pepperoni_pizza"
+  type: "86ed"
+  name: "86ed Pepperoni Pizza"
+  dish: pepperoni_pizza
+  appears_when_active_mains_at_least: 3
+  keeps_appliances: true
+- id: "86ed_frosted_cupcake"
+  type: "86ed"
+  name: "86ed Frosted Cupcake"
+  dish: frosted_cupcake
+  appears_when_active_mains_at_least: 3
+  keeps_appliances: true
+- id: "86ed_gourmet_bacon_burger"
+  type: "86ed"
+  name: "86ed Gourmet Bacon Burger"
+  dish: gourmet_bacon_burger
+  appears_when_active_mains_at_least: 3
+  keeps_appliances: true
+- id: perk_fast_walkers
+  type: perk
+  name: "Fast Walkers"
+  category: chef_stat
+  effect:
+    stat: chef_move_speed_pct
+    value: 20
+  text: "+20% chef movement speed"
+  unique_per_run: true
+  debuff:
+    stat: chef_work_speed_pct
+    delta: -10
+  downside_text: "-10% chef work speed"
+- id: perk_master_chopper
+  type: perk
+  name: "Master Chopper"
+  category: chef_stat
+  effect:
+    stat: chef_work_speed_cutting_pct
+    value: 35
+  text: "+35% manual cutting speed (Counter and Cutlery Station)"
+  unique_per_run: true
+  debuff:
+    stat: chef_move_speed_pct
+    delta: -10
+  downside_text: "-10% chef movement speed"
+- id: perk_tray_carrier
+  type: perk
+  name: "Tray Carrier"
+  disabled: true
+  category: chef_stat
+  effect:
+    stat: carry_capacity
+    value: 1
+  text: "+1 carry capacity, max 3; not offered at 3"
+  unique_per_run: true
+  debuff:
+    stat: chef_move_speed_pct
+    delta: -10
+  downside_text: "-10% chef movement speed"
+- id: perk_charming_smile
+  type: perk
+  name: "Charming Smile"
+  category: chef_stat
+  effect:
+    stat: extra_tip_chance_pp
+    value: 25
+  text: "+25 percentage points extra-tip chance"
+  unique_per_run: true
+  debuff:
+    stat: decision_time_pct
+    delta: 20
+  downside_text: "+20% customer decision time (*Hesitant*)"
+- id: perk_slick_shoes
+  type: perk
+  name: "Slick Shoes"
+  category: chef_stat
+  effect:
+    stat: agile_pct
+    value: 50
+  text: "+50% resistance to oil slowdown"
+  unique_per_run: true
+  debuff:
+    stat: oil_spill_rate_pct
+    delta: 20
+  downside_text: "+20% oil spill generation"
+- id: perk_overtime_pay
+  type: perk
+  name: "Overtime Pay"
+  category: finance
+  effect:
+    stat: tip_payout_pct
+    value: 15
+  text: "+15% tip payout"
+  unique_per_run: true
+  debuff:
+    stat: patience_base_pct
+    delta: -10
+  downside_text: "-10% base customer patience"
+- id: perk_patience_shield
+  type: perk
+  name: "Patience Shield"
+  category: customers
+  effect:
+    stat: patience_base_pct
+    value: 20
+  text: "+20% base customer patience"
+  unique_per_run: true
+  debuff:
+    stat: tip_payout_pct
+    delta: -15
+  downside_text: "-15% tip payout"
+- id: perk_quick_mop
+  type: perk
+  name: "Quick Mop"
+  category: utility
+  effect:
+    stat: mop_time_pct
+    value: -30
+  text: "-30% mopping time (replaces Auto-Scraper, which duplicated the Scraper Trash Tile)"
+  unique_per_run: true
+  debuff:
+    stat: oil_spill_rate_pct
+    delta: 20
+  downside_text: "+20% oil spill generation"
+- id: perk_bulk_buy_discount
+  type: perk
+  name: "Bulk Buy Discount"
+  category: economy
+  effect:
+    stat: upgrade_cost_pct
+    value: -20
+  text: "-20% appliance upgrade cost"
+  unique_per_run: true
+  debuff:
+    stat: loan_target_pct
+    delta: 10
+  downside_text: "+10% loan target"
+- id: perk_tip_surge
+  type: perk
+  name: "Tip Surge"
+  category: customers
+  effect:
+    stat: fast_handoff_tip_pct
+    value: 30
+  text: "+30% tip on fast handoffs"
+  unique_per_run: true
+  debuff:
+    stat: patience_base_pct
+    delta: -15
+  downside_text: "-15% base customer patience"
+- id: perk_clean_kitchen
+  type: perk
+  name: "Clean Kitchen"
+  category: hazard
+  effect:
+    stat: oil_spill_rate_pct
+    value: -50
+  text: "-50% oil spill generation"
+  unique_per_run: true
+  debuff:
+    stat: cook_time_pct
+    delta: 15
+  downside_text: "+15% appliance cook time"
+- id: perk_rush_manager
+  type: perk
+  name: "Rush Manager"
+  category: service
+  effect:
+    stat: surge_group_size_cap
+    value: 6
+  text: "Lunch Rush surge groups capped at 6 customers"
+  unique_per_run: true
+  debuff:
+    stat: rush_wave_frequency_pct
+    delta: 15
+  downside_text: "+15% rush wave frequency"
+- id: perk_tidy_tables
+  type: perk
+  name: "Tidy Tables"
+  mode: dine_in
+  category: dine_in
+  effect:
+    stat: tip_clean_table_pct
+    value: 20
+  text: "+20% tip at tables with no adjacent oil spill (Dine-In; replaces Plated Perfection, which needed plates)"
+  unique_per_run: true
+  debuff:
+    stat: dish_clean_duration_pct
+    delta: 15
+  downside_text: "+15% dish clean duration"
+- id: perk_snack_bar_buff
+  type: perk
+  name: "Snack Bar Buff"
+  category: snacks
+  effect:
+    stat: snack_restore_mult
+    value: 1.6
+  text: "snack patience restore x1.6 (25% becomes 40%)"
+  unique_per_run: true
+  debuff:
+    stat: patience_base_pct
+    delta: -10
+  downside_text: "-10% base customer patience"
+- id: perk_debt_extension
+  type: perk
+  name: "Debt Extension"
+  category: finance
+  effect:
+    stat: loan_target_pct
+    value: -15
+  text: "-15% loan target"
+  unique_per_run: true
+  debuff:
+    stat: patience_base_pct
+    delta: -20
+  downside_text: "-20% base customer patience"
+- id: menu_crispy_fries
+  type: side_dish
+  name: "Side Dish Card: Crispy Fries"
+  dish: crispy_fries
+  grants: [side_dispenser, fryer]
+- id: menu_onion_rings
+  type: side_dish
+  name: "Side Dish Card: Onion Rings"
+  dish: onion_rings
+  grants: [onion_ring_dispenser, fryer]
+- id: menu_garlic_knots
+  type: side_dish
+  name: "Side Dish Card: Garlic Knots"
+  dish: garlic_knots
+  grants: [garlic_knot_dispenser, garlic_knot_warmer]
+- id: menu_side_salad
+  type: side_dish
+  name: "Side Dish Card: Side Salad"
+  dish: side_salad
+  grants: [salad_basket_dispenser, cutlery_station]
+- id: menu_mashed_potato_side
+  type: side_dish
+  name: "Side Dish Card: Mashed Potatoes"
+  dish: mashed_potato_side
+  grants: [potato_basket_dispenser, stove]
+- id: menu_coleslaw
+  type: side_dish
+  name: "Side Dish Card: Coleslaw"
+  dish: coleslaw
+  grants: [coleslaw_dispenser, cutlery_station]
+- id: menu_mozzarella_sticks
+  type: side_dish
+  name: "Side Dish Card: Mozzarella Sticks"
+  dish: mozzarella_sticks
+  grants: [mozzarella_stick_dispenser, fryer]
+- id: menu_vanilla_soft_serve
+  type: side_dish
+  name: "Side Dish Card: Vanilla Soft Serve"
+  dish: vanilla_soft_serve
+  grants: [vanilla_cone_dispenser, soft_serve_dispenser]
+- id: menu_chocolate_soft_serve
+  type: side_dish
+  name: "Side Dish Card: Chocolate Soft Serve"
+  dish: chocolate_soft_serve
+  grants: [chocolate_cone_dispenser, soft_serve_dispenser]
+- id: menu_strawberry_soft_serve
+  type: side_dish
+  name: "Side Dish Card: Strawberry Soft Serve"
+  dish: strawberry_soft_serve
+  grants: [strawberry_cone_dispenser, soft_serve_dispenser]
+- id: menu_corn_on_the_cob
+  type: side_dish
+  name: "Side Dish Card: Corn on the Cob"
+  dish: corn_on_the_cob
+  grants: [corn_crate, griddle]
+- id: menu_potato_wedges
+  type: side_dish
+  name: "Side Dish Card: Potato Wedges"
+  dish: potato_wedges
+  grants: [wedge_basket_dispenser, oven]
+- id: menu_espresso_coffee
+  type: snack
+  name: "Snack Card: Espresso Coffee"
+  dish: espresso_coffee
+  grants: [espresso_brewer]
+- id: menu_fountain_soda
+  type: snack
+  name: "Snack Card: Cola Soda"
+  dish: fountain_soda
+  grants: [soda_fountain]
+- id: menu_lime_soda
+  type: snack
+  name: "Snack Card: Lime Soda"
+  dish: lime_soda
+  grants: [soda_fountain]
+- id: menu_orange_soda
+  type: snack
+  name: "Snack Card: Orange Soda"
+  dish: orange_soda
+  grants: [soda_fountain]
+- id: menu_nacho_basket
+  type: snack
+  name: "Snack Card: Nacho Basket"
+  dish: nacho_basket
+  grants: [chip_warmer]
+- id: menu_fruit_bowl
+  type: snack
+  name: "Snack Card: Fruit Bowl"
+  dish: fruit_bowl
+  grants: [melon_crate, cutlery_station]
+- id: menu_iced_peach_tea
+  type: snack
+  name: "Snack Card: Iced Peach Tea"
+  dish: iced_peach_tea
+  grants: [tea_dispenser]
+- id: menu_iced_lemon_tea
+  type: snack
+  name: "Snack Card: Iced Lemon Tea"
+  dish: iced_lemon_tea
+  grants: [tea_dispenser]
+- id: menu_iced_raspberry_tea
+  type: snack
+  name: "Snack Card: Iced Raspberry Tea"
+  dish: iced_raspberry_tea
+  grants: [tea_dispenser]
+- id: perk_extended_hours
+  type: perk
+  name: "Extended Hours"
+  category: finance
+  effect:
+    stat: open_duration_pct
+    value: 25
+  text: "+25% open duration"
+  unique_per_run: true
+  debuff:
+    stat: patience_base_pct
+    delta: -10
+  downside_text: "-10% base customer patience"
+- id: early_closing
+  type: daily
+  name: "Early Closing"
+  bonus:
+    station: pantry
+    count: 1
+  debuff:
+    stat: open_duration_pct
+    delta: -15
+  mode: both
+  stamps: 10
+- id: conveyor_line
+  type: daily
+  name: "Transfer Belt Line"
+  bonus:
+    station: conveyor
+    count: 4
+  debuff:
+    stat: burn_window_pct
+    delta: -10
+  mode: both
+- id: dish_assembler_contract
+  type: daily
+  name: "Assembler Deal"
+  bonus:
+    station: dish_assembler
+    count: 1
+  debuff:
+    stat: patience_base_pct
+    delta: -10
+  mode: both
+- id: splitter_contract
+  type: daily
+  name: "Portion Contract"
+  bonus:
+    station: splitter
+    count: 1
+  debuff:
+    stat: tip_multiplier_pct
+    delta: -10
+  mode: both
+- id: robot_hand_contract
+  type: daily
+  name: "Robot Hand Contract"
+  bonus:
+    station: robot_hand
+    count: 1
+  debuff:
+    stat: decision_time_pct
+    delta: 20
+  mode: both
+- id: robot_butler_contract
+  type: daily
+  name: "Robot Butler Contract"
+  bonus:
+    station: robot_butler_station
+    count: 1
+  debuff:
+    stat: tip_multiplier_pct
+    delta: -10
+  mode: both
+- id: roomba_contract
+  type: daily
+  name: "Roomba Contract"
+  bonus:
+    station: roomba_station
+    count: 1
+  debuff:
+    stat: tip_multiplier_pct
+    delta: -5
+  mode: both
+- id: queue_stool_contract
+  type: daily
+  name: "Queue Stool Contract"
+  bonus:
+    station: queue_stool
+    count: 2
+  debuff:
+    stat: tip_multiplier_pct
+    delta: -5
+  mode: takeaway
+- id: no_pets_allowed
+  type: daily
+  name: "No Pets Allowed"
+  unique_per_run: true
+  bonus:
+    station: no_pets_sign
+    count: 1
+  debuff:
+    stat: tip_multiplier_pct
+    delta: -5
+  mode: both
+- id: staff_only
+  type: daily
+  name: "Staff Only"
+  bonus:
+    station: staff_gate
+    count: 1
+  debuff:
+    stat: tip_multiplier_pct
+    delta: -5
+  mode: both
+- id: coffee_break
+  type: daily
+  name: "Coffee Break"
+  bonus:
+    station: coffee_pot
+    count: 1
+  debuff:
+    stat: tip_multiplier_pct
+    delta: -5
+  mode: both
+- id: perk_family_style
+  type: perk
+  name: "Family Style"
+  category: dine_in
+  effect:
+    stat: shared_meal_chance_pp
+    value: 10
+  text: "+10% chance a table shares one meal"
+  unique_per_run: true
+  mode: dine_in
+  debuff:
+    stat: patience_base_pct
+    delta: -10
+  downside_text: "-10% base customer patience"
+- id: perk_set_menu
+  type: perk
+  name: "Set Menu"
+  category: dine_in
+  effect:
+    stat: different_meal_chance_pp
+    value: -20
+  text: "-20% chance a table orders different dishes"
+  unique_per_run: true
+  mode: dine_in
+  debuff:
+    stat: tip_payout_pct
+    delta: -10
+  downside_text: "-10% tip payout"
+- id: perk_overtime
+  type: perk
+  name: "Overtime"
+  category: finance
+  effect:
+    stat: overtime
+    value: 1
+  text: "Continue serving the current queue after closing time"
+  unique_per_run: true
+  debuff:
+    stat: tip_payout_pct
+    delta: -10
+  downside_text: "-10% tip payout"
+- id: quick_play_royal_wedding_cake
+  type: quick_play_dish
+  name: "Royal Wedding Cake"
+  dish: royal_wedding_cake
+- id: quick_play_triple_stack_burger_platter
+  type: quick_play_dish
+  name: "Triple Stack Burger Platter"
+  dish: triple_stack_burger_platter
+- id: quick_play_artisan_calzone_supreme
+  type: quick_play_dish
+  name: "Artisan Calzone Supreme"
+  dish: artisan_calzone_supreme
+- id: quick_play_grand_lasagna_bolognese
+  type: quick_play_dish
+  name: "Grand Lasagna Bolognese"
+  dish: grand_lasagna_bolognese
+- id: quick_play_ultimate_breakfast_feast
+  type: quick_play_dish
+  name: "Ultimate Breakfast Feast"
+  dish: ultimate_breakfast_feast
+- id: quick_play_full_smoked_bbq_ribs
+  type: quick_play_dish
+  name: "Full Smoked BBQ Ribs"
+  dish: full_smoked_bbq_ribs
+- id: quick_play_seafood_paella_fiesta
+  type: quick_play_dish
+  name: "Seafood Paella Fiesta"
+  dish: seafood_paella_fiesta
+- id: quick_play_gourmet_beef_wellington
+  type: quick_play_dish
+  name: "Gourmet Beef Wellington"
+  dish: gourmet_beef_wellington
+- id: quick_play_multi_tier_bento_box
+  type: quick_play_dish
+  name: "Multi-Tier Bento Box"
+  dish: multi_tier_bento_box
+- id: quick_play_master_charcuterie_board
+  type: quick_play_dish
+  name: "Master Charcuterie Board"
+  dish: master_charcuterie_board
+- id: quick_play_lobster_thermidor_feast
+  type: quick_play_dish
+  name: "Lobster Thermidor Feast"
+  dish: lobster_thermidor_feast
+- id: quick_play_peking_duck_banquet
+  type: quick_play_dish
+  name: "Peking Duck Banquet"
+  dish: peking_duck_banquet
+- id: quick_play_supreme_seafood_tower
+  type: quick_play_dish
+  name: "Supreme Seafood Tower"
+  dish: supreme_seafood_tower
+- id: quick_play_roasted_turkey_banquet
+  type: quick_play_dish
+  name: "Roasted Turkey Banquet"
+  dish: roasted_turkey_banquet
+- id: quick_play_grand_dim_sum_platter
+  type: quick_play_dish
+  name: "Grand Dim Sum Platter"
+  dish: grand_dim_sum_platter
+- id: dine_in_pickup_counter_grant
+  type: daily
+  name: "Dine-In Pickup Counter"
+  mode: dine_in
+  unique_per_run: true
+  bonus:
+    station: dine_in_pickup_counter
+    count: 1
+  debuff:
+    stat: patience_base_pct
+    delta: -5
+- id: dish_return_rack_grant
+  type: daily
+  name: "Dish Return Rack"
+  mode: dine_in
+  unique_per_run: true
+  bonus:
+    station: dish_return_rack
+    count: 1
+  debuff:
+    stat: patience_base_pct
+    delta: -5
+- id: takeout_bag_dispenser_grant
+  type: daily
+  name: "Takeout Bag Dispenser"
+  mode: takeaway
+  unique_per_run: true
+  bonus:
+    station: takeout_bag_dispenser
+    count: 1
+  debuff:
+    stat: patience_base_pct
+    delta: -5
+- id: advancement_stove
+  type: advancement
+  name: "Stove"
+  advancement_station: stove
+- id: advancement_oven
+  type: advancement
+  name: "Oven"
+  advancement_station: oven
+- id: advancement_griddle
+  type: advancement
+  name: "Griddle"
+  advancement_station: griddle
+- id: advancement_fryer
+  type: advancement
+  name: "Deep Fryer"
+  advancement_station: fryer
+- id: advancement_mixer
+  type: advancement
+  name: "Mixer"
+  advancement_station: mixer
+- id: advancement_blender
+  type: advancement
+  name: "Blender"
+  advancement_station: blender
+- id: advancement_cutlery_station
+  type: advancement
+  name: "Cutlery Station"
+  advancement_station: cutlery_station
+- id: advancement_pantry
+  type: advancement
+  name: "Pantry"
+  advancement_station: pantry
+- id: advancement_dish_assembler
+  type: advancement
+  name: "Dish Assembler"
+  advancement_station: dish_assembler
+- id: advancement_splitter
+  type: advancement
+  name: "Portion Dispenser"
+  advancement_station: splitter
+- id: advancement_robot_hand
+  type: advancement
+  name: "Robot Hand"
+  advancement_station: robot_hand
+- id: advancement_robot_butler_station
+  type: advancement
+  name: "Robot Butler Station"
+  advancement_station: robot_butler_station
+- id: advancement_roomba_station
+  type: advancement
+  name: "Roomba Station"
+  advancement_station: roomba_station
+- id: advancement_service_counter
+  type: advancement
+  name: "Service Counter"
+  advancement_station: service_counter
+- id: advancement_service_counter_takeaway
+  type: advancement
+  name: "Takeout Counter"
+  advancement_station: service_counter_takeaway
+- id: advancement_service_counter_dine_in
+  type: advancement
+  name: "Dine-In Counter"
+  advancement_station: service_counter_dine_in
+- id: advancement_dining_table
+  type: advancement
+  name: "Dining Table"
+  advancement_station: dining_table
+- id: advancement_dine_in_pickup_counter
+  type: advancement
+  name: "Dine-In Pickup Counter"
+  advancement_station: dine_in_pickup_counter
+- id: advancement_dish_return_rack
+  type: advancement
+  name: "Dish Return Rack"
+  advancement_station: dish_return_rack
+- id: advancement_dishwasher
+  type: advancement
+  name: "Dishwasher"
+  advancement_station: dishwasher

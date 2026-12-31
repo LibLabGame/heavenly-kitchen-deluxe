@@ -1,0 +1,1698 @@
+# Heavenly Kitchen base content 1.0.0, generated for modders. Do not edit: see README.md.
+- id: classic_cheeseburger
+  name: "Classic Cheeseburger"
+  category: normal_starter
+  portions: 1
+  steps:
+    - station: griddle
+      inputs: [patty_raw]
+      output: patty_cooked
+      yield: 1
+    - station: assemble
+      inputs: [bun, patty_cooked, cheddar_sliced]
+      output: classic_cheeseburger
+      yield: 1
+  price_per_portion: 9
+  base_patience_s: 60
+  unlock: level_up_or_diamonds
+- id: tomato_soup
+  name: "Tomato Soup"
+  category: normal_starter
+  portions: 1
+  steps:
+    - station: blender
+      inputs: [tomato]
+      output: tomato_puree
+      yield: 1
+    - station: stove
+      inputs: [tomato_puree]
+      output: tomato_soup
+      yield: 1
+      served_in: soup_bowl
+      loop_sound: sfx_loop_boil
+      process_icon: bubbles
+      working_model: "models/food/cook_tomato_puree.glb"
+      ready_model: "models/food/cook_tomato_puree.glb"
+  price_per_portion: 8
+  base_patience_s: 65
+  unlock: level_up_or_diamonds
+- id: spaghetti_bolognese
+  name: "Spaghetti Bolognese"
+  category: normal_starter
+  portions: 1
+  steps:
+    - station: stove
+      inputs: [spaghetti_raw]
+      output: spaghetti_cooked
+      yield: 1
+      loop_sound: sfx_loop_boil
+      process_icon: bubbles
+      working_model: "models/food/cook_spaghetti.glb"
+      ready_model: "models/food/cook_spaghetti.glb"
+    - station: griddle
+      inputs: [ground_beef]
+      output: ground_beef_cooked
+      yield: 1
+      working_model: "models/food/cook_ground_beef.glb"
+    - station: assemble
+      finish_with_work: true
+      inputs: [spaghetti_cooked, ground_beef_cooked, marinara]
+      output: spaghetti_bolognese
+      yield: 1
+  price_per_portion: 11
+  base_patience_s: 55
+  unlock: level_up_or_diamonds
+- id: plain_sponge_cake
+  name: "Plain Sponge Cake"
+  category: normal_starter
+  portions: 8
+  steps:
+    - station: oven
+      inputs: [cake_batter]
+      output: sponge_slice
+      yield: 8
+      working_model: "models/food/cook_sponge.glb"
+  price_per_portion: 4
+  base_patience_s: 70
+  unlock: level_up_or_diamonds
+- id: margherita_pizza
+  name: "Margherita Pizza"
+  category: normal_starter
+  portions: 6
+  steps:
+    - station: mixer
+      inputs: [flour]
+      output: dough
+      yield: 1
+    - station: cutlery_station
+      inputs: [mozzarella]
+      output: mozzarella_sliced
+      yield: 1
+    - station: assemble
+      inputs: [dough, marinara, mozzarella_sliced]
+      output: margherita_raw
+      yield: 1
+    - station: oven
+      inputs: [margherita_raw]
+      output: margherita_pizza
+      yield: 6
+  price_per_portion: 18
+  base_patience_s: 50
+  unlock: level_up_or_diamonds
+- id: grilled_cheese
+  name: "Grilled Cheese"
+  category: normal_starter
+  portions: 1
+  steps:
+    - station: assemble
+      inputs: [bread_slice, cheddar_sliced]
+      output: cheese_sandwich_raw
+      yield: 1
+    - station: griddle
+      inputs: [cheese_sandwich_raw]
+      output: grilled_cheese
+      yield: 1
+      ready_model: "models/food/done_grilled_cheese.glb"
+  price_per_portion: 6
+  base_patience_s: 70
+  unlock: level_up_or_diamonds
+- id: hot_dog
+  name: "Hot Dog"
+  category: normal_starter
+  portions: 1
+  steps:
+    - station: griddle
+      inputs: [sausage_raw]
+      output: sausage_cooked
+      yield: 1
+    - station: assemble
+      inputs: [hoagie_roll, sausage_cooked, mustard]
+      output: hot_dog
+      yield: 1
+  price_per_portion: 8
+  base_patience_s: 65
+  unlock: level_up_or_diamonds
+- id: baked_salmon
+  name: "Baked Salmon"
+  category: normal_starter
+  portions: 1
+  steps:
+    - station: cutlery_station
+      inputs: [lemon]
+      output: lemon_sliced
+      yield: 1
+    - station: counter_combine
+      inputs: [salmon_fillet, lemon_sliced]
+      output: salmon_prepped
+      yield: 1
+    - station: oven
+      inputs: [salmon_prepped]
+      output: baked_salmon
+      yield: 1
+      ready_model: "models/food/done_salmon.glb"
+  price_per_portion: 14
+  base_patience_s: 50
+  unlock: level_up_or_diamonds
+- id: pancakes
+  name: "Pancakes"
+  category: normal_starter
+  portions: 1
+  steps:
+    - station: mixer
+      inputs: [pancake_batter]
+      output: pancake_mix
+      yield: 1
+    - station: griddle
+      inputs: [pancake_mix]
+      output: pancake_stack
+      yield: 3
+      working_model: "models/food/cook_pancake_batter.glb"
+    - station: assemble
+      inputs: [pancake_stack, syrup]
+      output: pancakes
+      yield: 1
+  price_per_portion: 9
+  base_patience_s: 60
+  unlock: level_up_or_diamonds
+- id: fried_chicken
+  name: "Fried Chicken"
+  category: normal_starter
+  portions: 2
+  steps:
+    - station: counter_combine
+      inputs: [chicken_raw, fry_batter]
+      output: chicken_battered
+      yield: 1
+    - station: fryer
+      inputs: [chicken_battered]
+      output: fried_chicken
+      yield: 2
+      ready_model: "models/food/done_fried_chicken.glb"
+  price_per_portion: 10
+  base_patience_s: 55
+  unlock: level_up_or_diamonds
+- id: beef_tacos
+  name: "Beef Tacos"
+  category: normal_starter
+  portions: 2
+  steps:
+    - station: griddle
+      inputs: [ground_beef]
+      output: ground_beef_cooked
+      yield: 1
+      working_model: "models/food/cook_ground_beef.glb"
+    - station: cutlery_station
+      inputs: [lettuce]
+      output: lettuce_shredded
+      yield: 1
+    - station: assemble
+      inputs: [tortilla, ground_beef_cooked, lettuce_shredded]
+      output: beef_taco
+      yield: 2
+  price_per_portion: 9
+  base_patience_s: 60
+  unlock: level_up_or_diamonds
+- id: fish_and_chips
+  name: "Fish and Chips"
+  category: normal_starter
+  portions: 1
+  steps:
+    - station: counter_combine
+      inputs: [white_fish, fry_batter]
+      output: fish_battered
+      yield: 1
+    - station: fryer
+      inputs: [fish_battered]
+      output: fried_fish
+      yield: 1
+    - station: cutlery_station
+      inputs: [potato]
+      output: potato_sticks
+      yield: 1
+    - station: fryer
+      inputs: [potato_sticks]
+      output: fries_cooked
+      yield: 1
+      ready_model: "models/food/done_fries.glb"
+    - station: assemble
+      inputs: [fried_fish, fries_cooked]
+      output: fish_and_chips
+      yield: 1
+  price_per_portion: 11
+  base_patience_s: 55
+  unlock: level_up_or_diamonds
+- id: mac_and_cheese
+  name: "Macaroni & Cheese"
+  category: normal_starter
+  portions: 2
+  steps:
+    - station: stove
+      inputs: [macaroni_raw]
+      output: macaroni_cooked
+      yield: 1
+      loop_sound: sfx_loop_boil
+      process_icon: bubbles
+      working_model: "models/food/cook_macaroni.glb"
+      ready_model: "models/food/cook_macaroni.glb"
+    - station: counter_combine
+      inputs: [macaroni_cooked, cheddar]
+      output: mac_raw
+      yield: 1
+    - station: oven
+      inputs: [mac_raw]
+      output: mac_and_cheese
+      yield: 2
+  price_per_portion: 9
+  base_patience_s: 65
+  unlock: level_up_or_diamonds
+- id: meatball_sub
+  name: "Meatball Sub"
+  category: normal_starter
+  portions: 1
+  steps:
+    - station: stove
+      inputs: [meatball_raw]
+      output: meatballs_cooked
+      yield: 1
+      working_model: "models/food/cook_meatballs.glb"
+      ready_model: "models/food/done_meatballs.glb"
+    - station: assemble
+      inputs: [hoagie_roll, meatballs_cooked, marinara, mozzarella]
+      output: sub_raw
+      yield: 1
+    - station: oven
+      inputs: [sub_raw]
+      output: meatball_sub
+      yield: 1
+      ready_model: "models/food/done_sub.glb"
+  price_per_portion: 10
+  base_patience_s: 60
+  unlock: level_up_or_diamonds
+- id: classic_omelette
+  name: "Classic Omelette"
+  category: normal_starter
+  portions: 1
+  steps:
+    - station: mixer
+      inputs: [egg]
+      output: egg_mix
+      yield: 1
+    - station: cutlery_station
+      inputs: [cheddar]
+      output: cheddar_sliced
+      yield: 1
+    - station: griddle
+      inputs: [egg_mix]
+      output: omelette_base
+      yield: 1
+      working_model: "models/food/cook_omelette.glb"
+    - station: assemble
+      inputs: [omelette_base, cheddar_sliced]
+      output: classic_omelette
+      yield: 1
+  price_per_portion: 8
+  base_patience_s: 65
+  unlock: level_up_or_diamonds
+- id: club_sandwich
+  name: "Club Sandwich"
+  category: normal_starter
+  portions: 1
+  steps:
+    - station: toaster
+      inputs: [bread_slice]
+      output: toast
+      yield: 1
+    - station: griddle
+      inputs: [bacon_raw]
+      output: bacon_cooked
+      yield: 1
+    - station: griddle
+      inputs: [turkey_breast]
+      output: turkey_cooked
+      yield: 1
+    - station: assemble
+      inputs: [toast, bacon_cooked, turkey_cooked]
+      output: club_sandwich
+      yield: 1
+  price_per_portion: 9
+  base_patience_s: 60
+  unlock: level_up_or_diamonds
+- id: chicken_quesadilla
+  name: "Chicken Quesadilla"
+  category: normal_starter
+  portions: 1
+  steps:
+    - station: griddle
+      inputs: [chicken_raw]
+      output: chicken_cooked
+      yield: 1
+    - station: assemble
+      inputs: [tortilla, chicken_cooked, cheddar]
+      output: quesadilla_raw
+      yield: 1
+    - station: griddle
+      inputs: [quesadilla_raw]
+      output: chicken_quesadilla
+      yield: 1
+      ready_model: "models/food/done_quesadilla.glb"
+  price_per_portion: 9
+  base_patience_s: 65
+  unlock: level_up_or_diamonds
+- id: beef_stir_fry
+  name: "Beef Stir Fry"
+  category: normal_starter
+  portions: 1
+  steps:
+    - station: cutlery_station
+      inputs: [broccoli]
+      output: broccoli_sliced
+      yield: 1
+    - station: assemble
+      inputs: [beef_strips, broccoli_sliced, soy_sauce]
+      output: stir_fry_raw
+      yield: 1
+    - station: stove
+      inputs: [stir_fry_raw]
+      output: beef_stir_fry
+      yield: 1
+      served_in: soup_bowl
+  price_per_portion: 11
+  base_patience_s: 55
+  unlock: level_up_or_diamonds
+- id: belgian_waffles
+  name: "Belgian Waffles"
+  category: normal_starter
+  portions: 1
+  steps:
+    - station: mixer
+      inputs: [pancake_batter]
+      output: pancake_mix
+      yield: 1
+    - station: oven
+      inputs: [pancake_mix]
+      output: waffle
+      yield: 2
+      working_model: "models/food/cook_waffle.glb"
+    - station: assemble
+      inputs: [waffle, syrup, berries]
+      output: belgian_waffles
+      yield: 1
+  price_per_portion: 9
+  base_patience_s: 60
+  unlock: level_up_or_diamonds
+- id: ramen_bowl
+  name: "Ramen Bowl"
+  category: normal_starter
+  portions: 1
+  steps:
+    - station: stove
+      inputs: [noodles]
+      output: noodles_cooked
+      yield: 1
+      loop_sound: sfx_loop_boil
+      process_icon: bubbles
+      working_model: "models/food/cook_noodles.glb"
+      ready_model: "models/food/cook_noodles.glb"
+    - station: griddle
+      inputs: [pork_chop_raw]
+      output: pork_chop_seared
+      yield: 1
+    - station: assemble
+      inputs: [noodles_cooked, broth, pork_chop_seared]
+      output: ramen_bowl
+      yield: 1
+  price_per_portion: 11
+  base_patience_s: 55
+  unlock: level_up_or_diamonds
+- id: royal_wedding_cake
+  name: "Royal Wedding Cake"
+  category: challenging_starter
+  portions: 12
+  steps:
+    - station: mixer
+      inputs: [cake_batter]
+      output: batter_mixed
+      yield: 1
+    - station: oven
+      inputs: [batter_mixed]
+      output: cake_tiers
+      yield: 1
+      working_model: "models/food/cook_cake_tiers.glb"
+    - station: frosting_station
+      inputs: [cake_tiers]
+      output: frosted_tiers
+      yield: 1
+    - station: assemble
+      inputs: [frosted_tiers, berries]
+      output: cake_decor_raw
+      yield: 1
+    - station: decor_table
+      inputs: [cake_decor_raw]
+      output: royal_wedding_cake
+      yield: 12
+  price_per_portion: 38
+  base_patience_s: 40
+  unlock: diamonds
+  price_diamonds: 150
+- id: triple_stack_burger_platter
+  name: "Triple Stack Burger Platter"
+  category: challenging_starter
+  portions: 6
+  steps:
+    - station: griddle
+      inputs: [patty_raw]
+      output: patty_cooked
+      yield: 1
+    - station: griddle
+      inputs: [patty_raw]
+      output: patty_cooked
+      yield: 1
+    - station: bacon_press
+      inputs: [bacon_raw]
+      output: bacon_pressed
+      yield: 1
+    - station: sauce_station
+      inputs: [ketchup]
+      output: burger_sauce
+      yield: 1
+    - station: assemble
+      inputs: [bun, patty_cooked, patty_cooked, pickles, bacon_pressed, burger_sauce]
+      output: triple_stack_burger_platter
+      yield: 6
+  price_per_portion: 31
+  base_patience_s: 45
+  unlock: diamonds
+  price_diamonds: 80
+- id: artisan_calzone_supreme
+  name: "Artisan Calzone Supreme"
+  category: challenging_starter
+  portions: 6
+  steps:
+    - station: mixer
+      inputs: [flour]
+      output: dough
+      yield: 1
+    - station: press_unit
+      inputs: [dough]
+      output: dough_sheet
+      yield: 1
+    - station: cutlery_station
+      inputs: [sausage_raw]
+      output: sausage_sliced
+      yield: 1
+    - station: cutlery_station
+      inputs: [mozzarella]
+      output: mozzarella_sliced
+      yield: 1
+    - station: assemble
+      inputs: [dough_sheet, sausage_sliced, spinach, mozzarella_sliced]
+      output: calzone_raw
+      yield: 1
+    - station: oven
+      inputs: [calzone_raw]
+      output: artisan_calzone_supreme
+      yield: 6
+  price_per_portion: 34
+  base_patience_s: 45
+  unlock: diamonds
+  price_diamonds: 80
+- id: grand_lasagna_bolognese
+  name: "Grand Lasagna Bolognese"
+  category: challenging_starter
+  portions: 8
+  steps:
+    - station: mixer
+      inputs: [flour]
+      output: dough
+      yield: 1
+    - station: press_unit
+      inputs: [dough]
+      output: dough_sheet
+      yield: 1
+    - station: stove
+      inputs: [ground_beef]
+      output: meat_sauce
+      yield: 1
+      loop_sound: sfx_loop_boil
+      process_icon: bubbles
+      working_model: "models/food/cook_meat_sauce.glb"
+    - station: assemble
+      inputs: [dough_sheet, marinara, meat_sauce, mozzarella]
+      output: lasagna_raw
+      yield: 1
+    - station: oven
+      inputs: [lasagna_raw]
+      output: grand_lasagna_bolognese
+      yield: 8
+  price_per_portion: 41
+  base_patience_s: 40
+  unlock: diamonds
+  price_diamonds: 100
+- id: ultimate_breakfast_feast
+  name: "Ultimate Breakfast Feast"
+  category: challenging_starter
+  portions: 6
+  steps:
+    - station: mixer
+      inputs: [pancake_batter]
+      output: pancake_mix
+      yield: 1
+    - station: griddle
+      inputs: [pancake_mix]
+      output: pancake_stack
+      yield: 3
+      working_model: "models/food/cook_pancake_batter.glb"
+    - station: bacon_press
+      inputs: [bacon_raw]
+      output: bacon_pressed
+      yield: 1
+    - station: stove
+      inputs: [egg]
+      output: eggs_cooked
+      yield: 1
+      working_model: "models/food/cook_eggs.glb"
+      ready_model: "models/food/cook_eggs.glb"
+    - station: fryer
+      inputs: [potato]
+      output: hashbrowns
+      yield: 1
+      working_model: "models/food/cook_hashbrowns.glb"
+    - station: assemble
+      inputs: [pancake_stack, bacon_pressed, eggs_cooked, hashbrowns]
+      output: ultimate_breakfast_feast
+      yield: 6
+  price_per_portion: 34
+  base_patience_s: 42
+  unlock: diamonds
+  price_diamonds: 80
+- id: full_smoked_bbq_ribs
+  name: "Full Smoked BBQ Ribs"
+  category: challenging_starter
+  portions: 6
+  steps:
+    - station: cutlery_station
+      inputs: [ribs_raw]
+      output: ribs_trimmed
+      yield: 1
+    - station: counter_combine
+      inputs: [ribs_trimmed, spice_rub]
+      output: ribs_rubbed
+      yield: 1
+    - station: oven
+      inputs: [ribs_rubbed]
+      output: ribs_roasted
+      yield: 1
+    - station: assemble
+      inputs: [ribs_roasted, bbq_sauce]
+      output: ribs_sauced
+      yield: 1
+    - station: griddle
+      inputs: [ribs_sauced]
+      output: ribs_seared
+      yield: 1
+    - station: cutlery_station
+      inputs: [ribs_seared]
+      output: full_smoked_bbq_ribs
+      yield: 6
+  price_per_portion: 44
+  base_patience_s: 38
+  unlock: diamonds
+  price_diamonds: 100
+- id: seafood_paella_fiesta
+  name: "Seafood Paella Fiesta"
+  category: challenging_starter
+  portions: 8
+  steps:
+    - station: cutlery_station
+      inputs: [shrimp]
+      output: shrimp_prepped
+      yield: 1
+    - station: fryer
+      inputs: [shrimp_prepped]
+      output: shrimp_fried
+      yield: 1
+    - station: stove
+      inputs: [rice]
+      output: rice_cooked
+      yield: 1
+      loop_sound: sfx_loop_boil
+      process_icon: bubbles
+      working_model: "models/food/cook_rice.glb"
+      ready_model: "models/food/cook_rice.glb"
+    - station: assemble
+      inputs: [rice_cooked, shrimp_fried, mussels]
+      output: paella_raw
+      yield: 1
+    - station: stove
+      inputs: [paella_raw]
+      output: seafood_paella_fiesta
+      yield: 8
+  price_per_portion: 47
+  base_patience_s: 35
+  unlock: diamonds
+  price_diamonds: 100
+- id: gourmet_beef_wellington
+  name: "Gourmet Beef Wellington"
+  category: challenging_starter
+  portions: 6
+  steps:
+    - station: griddle
+      inputs: [tenderloin]
+      output: beef_seared
+      yield: 1
+    - station: cutlery_station
+      inputs: [mushroom]
+      output: duxelles
+      yield: 1
+    - station: mixer
+      inputs: [flour]
+      output: dough
+      yield: 1
+    - station: press_unit
+      inputs: [dough]
+      output: dough_sheet
+      yield: 1
+    - station: assemble
+      finish_with_work: true
+      inputs: [beef_seared, duxelles, dough_sheet]
+      output: wellington_raw
+      yield: 1
+    - station: oven
+      inputs: [wellington_raw]
+      output: gourmet_beef_wellington
+      yield: 6
+  price_per_portion: 50
+  base_patience_s: 35
+  unlock: diamonds
+  price_diamonds: 100
+- id: multi_tier_bento_box
+  name: "Multi-Tier Bento Box"
+  category: challenging_starter
+  portions: 6
+  steps:
+    - station: stove
+      inputs: [rice]
+      output: rice_cooked
+      yield: 1
+      loop_sound: sfx_loop_boil
+      process_icon: bubbles
+      working_model: "models/food/cook_rice.glb"
+      ready_model: "models/food/cook_rice.glb"
+    - station: cutlery_station
+      inputs: [shrimp]
+      output: shrimp_prepped
+      yield: 1
+    - station: fryer
+      inputs: [shrimp_prepped]
+      output: shrimp_fried
+      yield: 1
+    - station: griddle
+      inputs: [pork_chop_raw]
+      output: pork_chop_seared
+      yield: 1
+    - station: cutlery_station
+      inputs: [carrot]
+      output: carrot_diced
+      yield: 1
+    - station: assemble
+      inputs: [pork_chop_seared, teriyaki_sauce]
+      output: teriyaki_pork
+      yield: 1
+    - station: assemble
+      inputs: [rice_cooked, shrimp_fried, teriyaki_pork, carrot_diced]
+      output: multi_tier_bento_box
+      yield: 6
+  price_per_portion: 38
+  base_patience_s: 40
+  unlock: diamonds
+  price_diamonds: 80
+- id: master_charcuterie_board
+  name: "Master Charcuterie Board"
+  category: challenging_starter
+  portions: 8
+  steps:
+    - station: mixer
+      inputs: [flour]
+      output: dough
+      yield: 1
+    - station: oven
+      inputs: [dough]
+      output: pretzel_bread
+      yield: 1
+    - station: cutlery_station
+      inputs: [ham]
+      output: ham_sliced
+      yield: 1
+    - station: cutlery_station
+      inputs: [mozzarella]
+      output: mozzarella_sliced
+      yield: 1
+    - station: assemble
+      inputs: [pretzel_bread, ham_sliced, mozzarella_sliced, berries]
+      output: master_charcuterie_board
+      yield: 8
+  price_per_portion: 41
+  base_patience_s: 40
+  unlock: diamonds
+  price_diamonds: 100
+- id: lobster_thermidor_feast
+  name: "Lobster Thermidor Feast"
+  category: challenging_starter
+  portions: 6
+  steps:
+    - station: stove
+      inputs: [lobster]
+      output: lobster_boiled
+      yield: 1
+      loop_sound: sfx_loop_boil
+      process_icon: bubbles
+      working_model: "models/food/cook_lobster.glb"
+      ready_model: "models/food/done_lobster.glb"
+    - station: cutlery_station
+      inputs: [lobster_boiled]
+      output: lobster_meat
+      yield: 1
+    - station: blender
+      inputs: [cream]
+      output: cream_sauce
+      yield: 1
+    - station: assemble
+      inputs: [lobster_meat, cream_sauce, cheddar]
+      output: thermidor_raw
+      yield: 1
+    - station: oven
+      inputs: [thermidor_raw]
+      output: lobster_thermidor_feast
+      yield: 6
+  price_per_portion: 53
+  base_patience_s: 32
+  unlock: diamonds
+  price_diamonds: 100
+- id: peking_duck_banquet
+  name: "Peking Duck Banquet"
+  category: challenging_starter
+  portions: 8
+  steps:
+    - station: counter_combine
+      inputs: [duck_whole, spice_rub]
+      output: duck_rubbed
+      yield: 1
+    - station: oven
+      inputs: [duck_rubbed]
+      output: duck_roasted
+      yield: 1
+    - station: cutlery_station
+      inputs: [duck_roasted]
+      output: duck_carved
+      yield: 1
+    - station: mixer
+      inputs: [flour]
+      output: dough
+      yield: 1
+    - station: stove
+      inputs: [dough]
+      output: mandarin_pancakes
+      yield: 1
+      working_model: "models/food/cook_pancakes.glb"
+      ready_model: "models/food/cook_pancakes.glb"
+    - station: assemble
+      inputs: [duck_carved, mandarin_pancakes]
+      output: peking_duck_banquet
+      yield: 8
+  price_per_portion: 56
+  base_patience_s: 30
+  unlock: diamonds
+  price_diamonds: 150
+- id: supreme_seafood_tower
+  name: "Supreme Seafood Tower"
+  category: challenging_starter
+  portions: 8
+  steps:
+    - station: stove
+      inputs: [crab_legs]
+      output: crab_cooked
+      yield: 1
+      loop_sound: sfx_loop_boil
+      process_icon: bubbles
+      working_model: "models/food/cook_crab.glb"
+      ready_model: "models/food/cook_crab.glb"
+    - station: cutlery_station
+      inputs: [oysters]
+      output: oysters_shucked
+      yield: 1
+    - station: cutlery_station
+      inputs: [shrimp]
+      output: shrimp_prepped
+      yield: 1
+    - station: fryer
+      inputs: [shrimp_prepped]
+      output: shrimp_fried
+      yield: 1
+    - station: assemble
+      inputs: [crab_cooked, oysters_shucked, shrimp_fried, cocktail_sauce]
+      output: supreme_seafood_tower
+      yield: 8
+  price_per_portion: 59
+  base_patience_s: 30
+  unlock: diamonds
+  price_diamonds: 150
+- id: roasted_turkey_banquet
+  name: "Roasted Turkey Banquet"
+  category: challenging_starter
+  portions: 10
+  steps:
+    - station: mixer
+      inputs: [bread_slice]
+      output: stuffing
+      yield: 1
+    - station: oven
+      inputs: [turkey_whole]
+      output: turkey_roasted
+      yield: 1
+    - station: stove
+      inputs: [broth]
+      output: turkey_gravy
+      yield: 1
+      loop_sound: sfx_loop_boil
+      process_icon: bubbles
+      working_model: "models/food/cook_gravy.glb"
+    - station: cutlery_station
+      inputs: [cranberries]
+      output: cranberry_sauce
+      yield: 1
+      working_model: "models/food/cook_cranberries.glb"
+    - station: assemble
+      inputs: [turkey_roasted, stuffing, turkey_gravy, cranberry_sauce]
+      output: roasted_turkey_banquet
+      yield: 10
+  price_per_portion: 53
+  base_patience_s: 35
+  unlock: diamonds
+  price_diamonds: 150
+- id: grand_dim_sum_platter
+  name: "Grand Dim Sum Platter"
+  category: challenging_starter
+  portions: 8
+  steps:
+    - station: mixer
+      inputs: [flour]
+      output: dough
+      yield: 1
+    - station: cutlery_station
+      inputs: [pork_chop_raw]
+      output: pork_sliced
+      yield: 1
+    - station: counter_combine
+      inputs: [dough, pork_sliced]
+      output: dumpling_raw
+      yield: 1
+    - station: stove
+      inputs: [dumpling_raw]
+      output: dumplings_steamed
+      yield: 1
+      loop_sound: sfx_loop_boil
+      process_icon: bubbles
+      working_model: "models/food/cook_dumplings.glb"
+      ready_model: "models/food/cook_dumplings.glb"
+    - station: cutlery_station
+      inputs: [cabbage]
+      output: cabbage_shredded
+      yield: 1
+    - station: counter_combine
+      inputs: [dough, cabbage_shredded]
+      output: roll_raw
+      yield: 1
+    - station: fryer
+      inputs: [roll_raw]
+      output: rolls_fried
+      yield: 1
+    - station: assemble
+      inputs: [dumplings_steamed, rolls_fried]
+      output: grand_dim_sum_platter
+      yield: 8
+  price_per_portion: 44
+  base_patience_s: 38
+  unlock: diamonds
+  price_diamonds: 100
+- id: chicken_parmigiana
+  name: "Chicken Parmigiana"
+  category: additional_main
+  portions: 1
+  steps:
+    - station: counter_combine
+      inputs: [chicken_raw, fry_batter]
+      output: chicken_battered
+      yield: 1
+    - station: fryer
+      inputs: [chicken_battered]
+      output: fried_chicken
+      yield: 2
+      ready_model: "models/food/done_fried_chicken.glb"
+    - station: assemble
+      inputs: [fried_chicken, marinara, mozzarella]
+      output: parm_raw
+      yield: 1
+    - station: oven
+      inputs: [parm_raw]
+      output: chicken_parmigiana
+      yield: 1
+      ready_model: "models/food/done_parm.glb"
+  price_per_portion: 13
+  base_patience_s: 50
+  shared_core_options: [fryer, oven]
+- id: beef_burrito
+  name: "Beef Burrito"
+  category: additional_main
+  portions: 1
+  steps:
+    - station: griddle
+      inputs: [ground_beef]
+      output: ground_beef_cooked
+      yield: 1
+      working_model: "models/food/cook_ground_beef.glb"
+    - station: assemble
+      finish_with_work: true
+      inputs: [tortilla, ground_beef_cooked, corn, cheddar]
+      output: beef_burrito
+      yield: 1
+  price_per_portion: 9
+  base_patience_s: 60
+  shared_core_options: [griddle]
+- id: steak_and_fries
+  name: "Steak & Fries"
+  category: additional_main
+  portions: 1
+  steps:
+    - station: griddle
+      inputs: [steak_raw]
+      output: steak_seared
+      yield: 1
+    - station: cutlery_station
+      inputs: [potato]
+      output: potato_sticks
+      yield: 1
+    - station: fryer
+      inputs: [potato_sticks]
+      output: fries_cooked
+      yield: 1
+      ready_model: "models/food/done_fries.glb"
+    - station: assemble
+      inputs: [steak_seared, fries_cooked]
+      output: steak_and_fries
+      yield: 1
+  price_per_portion: 16
+  base_patience_s: 50
+  shared_core_options: [cutlery_station, fryer, griddle]
+- id: teriyaki_chicken_bowl
+  name: "Teriyaki Chicken Bowl"
+  category: additional_main
+  portions: 1
+  steps:
+    - station: griddle
+      inputs: [chicken_raw]
+      output: chicken_cooked
+      yield: 1
+    - station: cutlery_station
+      inputs: [chicken_cooked]
+      output: chicken_sliced
+      yield: 1
+    - station: stove
+      inputs: [rice]
+      output: rice_cooked
+      yield: 1
+      loop_sound: sfx_loop_boil
+      process_icon: bubbles
+      working_model: "models/food/cook_rice.glb"
+      ready_model: "models/food/cook_rice.glb"
+    - station: assemble
+      inputs: [rice_cooked, chicken_sliced, teriyaki_sauce]
+      output: teriyaki_chicken_bowl
+      yield: 1
+  price_per_portion: 11
+  base_patience_s: 55
+  shared_core_options: [cutlery_station, griddle, stove]
+- id: chicken_nuggets_platter
+  name: "Chicken Nuggets Platter"
+  category: additional_main
+  portions: 2
+  steps:
+    - station: cutlery_station
+      inputs: [chicken_raw]
+      output: chicken_diced
+      yield: 1
+    - station: counter_combine
+      inputs: [chicken_diced, fry_batter]
+      output: nuggets_raw
+      yield: 1
+    - station: fryer
+      inputs: [nuggets_raw]
+      output: chicken_nuggets_platter
+      yield: 2
+      ready_model: "models/food/done_nuggets.glb"
+  price_per_portion: 9
+  base_patience_s: 65
+  shared_core_options: [cutlery_station, fryer]
+- id: pork_chop
+  name: "Pork Chop"
+  category: additional_main
+  portions: 1
+  steps:
+    - station: griddle
+      inputs: [pork_chop_raw]
+      output: pork_chop_seared
+      yield: 1
+    - station: oven
+      inputs: [pork_chop_seared]
+      output: pork_chop
+      yield: 1
+      ready_model: "models/food/done_pork_chop.glb"
+  price_per_portion: 13
+  base_patience_s: 55
+  shared_core_options: [griddle, oven]
+- id: beef_stew
+  name: "Beef Stew"
+  category: additional_main
+  portions: 2
+  steps:
+    - station: cutlery_station
+      inputs: [beef_strips]
+      output: beef_diced
+      yield: 1
+    - station: cutlery_station
+      inputs: [carrot]
+      output: carrot_diced
+      yield: 1
+    - station: assemble
+      inputs: [beef_diced, carrot_diced, broth]
+      output: stew_raw
+      yield: 1
+    - station: stove
+      inputs: [stew_raw]
+      output: beef_stew
+      yield: 2
+      loop_sound: sfx_loop_boil
+      process_icon: bubbles
+      ready_model: "models/food/done_stew.glb"
+  price_per_portion: 12
+  base_patience_s: 60
+  shared_core_options: [cutlery_station, stove]
+- id: shepherds_pie
+  name: "Shepherd's Pie"
+  category: additional_main
+  portions: 4
+  steps:
+    - station: stove
+      inputs: [ground_beef]
+      output: meat_sauce
+      yield: 1
+      loop_sound: sfx_loop_boil
+      process_icon: bubbles
+      working_model: "models/food/cook_meat_sauce.glb"
+    - station: stove
+      inputs: [potato]
+      output: mashed_potatoes
+      yield: 2
+      loop_sound: sfx_loop_boil
+      process_icon: bubbles
+      working_model: "models/food/cook_potato.glb"
+      ready_model: "models/food/done_mash.glb"
+    - station: assemble
+      inputs: [meat_sauce, mashed_potatoes]
+      output: pie_raw
+      yield: 1
+    - station: oven
+      inputs: [pie_raw]
+      output: shepherds_pie
+      yield: 4
+  price_per_portion: 16
+  base_patience_s: 50
+  shared_core_options: [oven, stove]
+- id: chow_mein
+  name: "Chow Mein"
+  category: additional_main
+  portions: 1
+  steps:
+    - station: cutlery_station
+      inputs: [cabbage]
+      output: cabbage_shredded
+      yield: 1
+    - station: assemble
+      inputs: [noodles, cabbage_shredded, soy_sauce]
+      output: chow_mein_raw
+      yield: 1
+    - station: stove
+      inputs: [chow_mein_raw]
+      output: chow_mein
+      yield: 1
+      ready_model: "models/food/f377_chow_mein_raw.glb"
+  price_per_portion: 9
+  base_patience_s: 60
+  shared_core_options: [cutlery_station, stove]
+- id: loaded_nachos
+  name: "Loaded Nachos"
+  category: additional_main
+  portions: 2
+  steps:
+    - station: oven
+      inputs: [tortilla]
+      output: tortilla_chips
+      yield: 1
+      ready_model: "models/food/done_chips.glb"
+    - station: assemble
+      inputs: [tortilla_chips, cheddar, jalapeno]
+      output: nachos_raw
+      yield: 1
+    - station: oven
+      inputs: [nachos_raw]
+      output: loaded_nachos
+      yield: 2
+      ready_model: "models/food/done_nachos.glb"
+  price_per_portion: 10
+  base_patience_s: 60
+  shared_core_options: [oven]
+- id: french_onion_soup
+  name: "French Onion Soup"
+  category: additional_main
+  portions: 1
+  steps:
+    - station: cutlery_station
+      inputs: [onion]
+      output: onion_sliced
+      yield: 1
+    - station: assemble
+      inputs: [onion_sliced, broth]
+      output: onion_soup_raw
+      yield: 1
+    - station: stove
+      inputs: [onion_soup_raw]
+      output: onion_soup_base
+      yield: 1
+      loop_sound: sfx_loop_boil
+      process_icon: bubbles
+      ready_model: "models/food/done_onion_soup.glb"
+    - station: assemble
+      inputs: [onion_soup_base, cheddar]
+      output: onion_gratin_raw
+      yield: 1
+    - station: oven
+      inputs: [onion_gratin_raw]
+      output: french_onion_soup
+      yield: 1
+  price_per_portion: 9
+  base_patience_s: 60
+  shared_core_options: [cutlery_station, oven, stove]
+- id: clam_chowder
+  name: "Clam Chowder"
+  category: additional_main
+  portions: 1
+  steps:
+    - station: cutlery_station
+      inputs: [potato]
+      output: potato_sticks
+      yield: 1
+    - station: blender
+      inputs: [cream]
+      output: cream_sauce
+      yield: 1
+    - station: assemble
+      inputs: [clams, potato_sticks, cream_sauce, broth]
+      output: chowder_raw
+      yield: 1
+    - station: stove
+      inputs: [chowder_raw]
+      output: clam_chowder
+      yield: 1
+      served_in: soup_bowl
+      loop_sound: sfx_loop_boil
+      process_icon: bubbles
+      ready_model: "models/food/done_chowder.glb"
+  price_per_portion: 11
+  base_patience_s: 55
+  shared_core_options: [blender, cutlery_station, stove]
+- id: eggs_benedict
+  name: "Eggs Benedict"
+  category: additional_main
+  portions: 1
+  steps:
+    - station: stove
+      inputs: [egg]
+      output: eggs_cooked
+      yield: 1
+      working_model: "models/food/cook_eggs.glb"
+      ready_model: "models/food/cook_eggs.glb"
+    - station: toaster
+      inputs: [english_muffin]
+      output: muffin_toasted
+      yield: 1
+    - station: cutlery_station
+      inputs: [ham]
+      output: ham_sliced
+      yield: 1
+    - station: assemble
+      inputs: [muffin_toasted, ham_sliced, eggs_cooked, hollandaise]
+      output: eggs_benedict
+      yield: 1
+  price_per_portion: 11
+  base_patience_s: 55
+  shared_core_options: [cutlery_station, stove]
+- id: sausage_and_mash
+  name: "Sausage & Mash"
+  category: additional_main
+  portions: 1
+  steps:
+    - station: griddle
+      inputs: [sausage_raw]
+      output: sausage_cooked
+      yield: 1
+    - station: stove
+      inputs: [potato]
+      output: mashed_potatoes
+      yield: 2
+      loop_sound: sfx_loop_boil
+      process_icon: bubbles
+      working_model: "models/food/cook_potato.glb"
+      ready_model: "models/food/done_mash.glb"
+    - station: assemble
+      inputs: [sausage_cooked, mashed_potatoes, gravy]
+      output: sausage_and_mash
+      yield: 1
+  price_per_portion: 10
+  base_patience_s: 60
+  shared_core_options: [griddle, stove]
+- id: fettuccine_alfredo
+  name: "Fettuccine Alfredo"
+  category: additional_main
+  portions: 1
+  steps:
+    - station: stove
+      inputs: [fettuccine_raw]
+      output: fettuccine_cooked
+      yield: 1
+      loop_sound: sfx_loop_boil
+      process_icon: bubbles
+      working_model: "models/food/cook_fettuccine.glb"
+      ready_model: "models/food/cook_fettuccine.glb"
+    - station: mixer
+      inputs: [cream]
+      output: alfredo_sauce
+      yield: 1
+    - station: assemble
+      inputs: [fettuccine_cooked, alfredo_sauce, parmesan]
+      output: fettuccine_alfredo
+      yield: 1
+  price_per_portion: 11
+  base_patience_s: 55
+  shared_core_options: [mixer, stove]
+- id: pulled_pork_sandwich
+  name: "Pulled Pork Sandwich"
+  category: additional_main
+  portions: 1
+  steps:
+    - station: oven
+      inputs: [pork_shoulder]
+      output: pork_roasted
+      yield: 2
+    - station: counter_cut
+      inputs: [pork_roasted]
+      output: pork_pulled
+      yield: 1
+    - station: assemble
+      inputs: [bun, pork_pulled, bbq_sauce]
+      output: pulled_pork_sandwich
+      yield: 1
+  price_per_portion: 11
+  base_patience_s: 55
+  shared_core_options: [oven]
+- id: fish_taco_platter
+  name: "Fish Taco Platter"
+  category: additional_main
+  portions: 1
+  steps:
+    - station: griddle
+      inputs: [white_fish]
+      output: fish_seared
+      yield: 2
+      working_model: "models/food/cook_fish.glb"
+    - station: cutlery_station
+      inputs: [cabbage]
+      output: cabbage_shredded
+      yield: 1
+    - station: assemble
+      inputs: [tortilla, fish_seared, cabbage_shredded, lime]
+      output: fish_taco_platter
+      yield: 1
+  price_per_portion: 11
+  base_patience_s: 55
+  shared_core_options: [cutlery_station, griddle]
+- id: pepperoni_pizza
+  name: "Pepperoni Pizza"
+  category: additional_main
+  portions: 6
+  steps:
+    - station: mixer
+      inputs: [flour]
+      output: dough
+      yield: 1
+    - station: cutlery_station
+      inputs: [mozzarella]
+      output: mozzarella_sliced
+      yield: 1
+    - station: cutlery_station
+      inputs: [pepperoni_stick]
+      output: pepperoni_sliced
+      yield: 1
+    - station: assemble
+      inputs: [dough, marinara, mozzarella_sliced, pepperoni_sliced]
+      output: pepperoni_raw
+      yield: 1
+    - station: oven
+      inputs: [pepperoni_raw]
+      output: pepperoni_pizza
+      yield: 6
+  price_per_portion: 19
+  base_patience_s: 50
+  shared_core_options: [cutlery_station, mixer, oven]
+- id: frosted_cupcake
+  name: "Frosted Cupcake"
+  category: additional_main
+  portions: 1
+  steps:
+    - station: oven
+      inputs: [cupcake_batter]
+      output: cupcake_base
+      yield: 1
+    - station: frosting_station
+      inputs: [cupcake_base]
+      output: frosted_cupcake
+      yield: 1
+  price_per_portion: 5
+  base_patience_s: 60
+  shared_core_options: [oven]
+- id: gourmet_bacon_burger
+  name: "Gourmet Bacon Burger"
+  category: additional_main
+  portions: 1
+  steps:
+    - station: griddle
+      inputs: [patty_raw]
+      output: patty_cooked
+      yield: 1
+    - station: bacon_press
+      inputs: [bacon_raw]
+      output: bacon_pressed
+      yield: 1
+    - station: cutlery_station
+      inputs: [tomato]
+      output: tomato_sliced
+      yield: 1
+    - station: assemble
+      inputs: [bun, patty_cooked, bacon_pressed, tomato_sliced]
+      output: gourmet_bacon_burger
+      yield: 1
+  price_per_portion: 13
+  base_patience_s: 55
+  shared_core_options: [cutlery_station, griddle]
+- id: crispy_fries
+  name: "Crispy Fries"
+  category: side
+  portions: 2
+  steps:
+    - station: side_dispenser
+      inputs: []
+      output: crispy_fries_basket
+      yield: 1
+    - station: fryer
+      inputs: [crispy_fries_basket]
+      output: crispy_fries
+      yield: 2
+      working_model: "models/food/cook_fries.glb"
+      ready_model: "models/food/done_fries.glb"
+  price_per_portion: 3
+- id: onion_rings
+  name: "Onion Rings"
+  category: side
+  portions: 2
+  steps:
+    - station: onion_ring_dispenser
+      inputs: []
+      output: onion_rings_basket
+      yield: 1
+    - station: fryer
+      inputs: [onion_rings_basket]
+      output: onion_rings
+      yield: 2
+      working_model: "models/food/cook_onion_rings.glb"
+      ready_model: "models/food/done_onion_rings.glb"
+  price_per_portion: 4
+- id: garlic_knots
+  name: "Garlic Knots"
+  category: side
+  portions: 4
+  steps:
+    - station: garlic_knot_dispenser
+      inputs: []
+      output: garlic_knots_basket
+      yield: 1
+    - station: garlic_knot_warmer
+      inputs: [garlic_knots_basket]
+      output: garlic_knots
+      yield: 4
+  price_per_portion: 3
+- id: side_salad
+  name: "Side Salad"
+  category: side
+  portions: 1
+  steps:
+    - station: salad_basket_dispenser
+      inputs: []
+      output: side_salad_basket
+      yield: 1
+    - station: cutlery_station
+      inputs: [side_salad_basket]
+      output: side_salad
+      yield: 1
+      working_model: "models/food/cook_salad.glb"
+  price_per_portion: 3
+- id: mashed_potato_side
+  name: "Mashed Potatoes"
+  category: side
+  portions: 2
+  steps:
+    - station: potato_basket_dispenser
+      inputs: []
+      output: mashed_potato_side_basket
+      yield: 1
+    - station: stove
+      inputs: [mashed_potato_side_basket]
+      output: mashed_potato_side
+      yield: 2
+      loop_sound: sfx_loop_boil
+      process_icon: bubbles
+      working_model: "models/food/cook_peeled_potatoes.glb"
+      ready_model: "models/food/done_mash.glb"
+  price_per_portion: 3
+- id: coleslaw
+  name: "Coleslaw"
+  category: side
+  portions: 2
+  steps:
+    - station: coleslaw_dispenser
+      inputs: []
+      output: coleslaw_basket
+      yield: 1
+    - station: cutlery_station
+      inputs: [coleslaw_basket]
+      output: coleslaw
+      yield: 2
+      working_model: "models/food/cook_slaw.glb"
+      ready_model: "models/food/done_slaw.glb"
+  price_per_portion: 3
+- id: mozzarella_sticks
+  name: "Mozzarella Sticks"
+  category: side
+  portions: 2
+  steps:
+    - station: mozzarella_stick_dispenser
+      inputs: []
+      output: mozzarella_sticks_basket
+      yield: 1
+    - station: fryer
+      inputs: [mozzarella_sticks_basket]
+      output: mozzarella_sticks
+      yield: 2
+      working_model: "models/food/cook_mozzarella_sticks.glb"
+      ready_model: "models/food/done_mozzarella_sticks.glb"
+  price_per_portion: 4
+- id: vanilla_soft_serve
+  name: "Vanilla Soft Serve"
+  category: side
+  portions: 1
+  variant: vanilla
+  steps:
+    - station: vanilla_cone_dispenser
+      inputs: []
+      output: vanilla_soft_serve_basket
+      yield: 1
+    - station: soft_serve_dispenser
+      inputs: [vanilla_soft_serve_basket]
+      output: vanilla_soft_serve
+      yield: 1
+  price_per_portion: 3
+- id: chocolate_soft_serve
+  name: "Chocolate Soft Serve"
+  category: side
+  portions: 1
+  variant: chocolate
+  steps:
+    - station: chocolate_cone_dispenser
+      inputs: []
+      output: chocolate_soft_serve_basket
+      yield: 1
+    - station: soft_serve_dispenser
+      inputs: [chocolate_soft_serve_basket]
+      output: chocolate_soft_serve
+      yield: 1
+  price_per_portion: 3
+- id: strawberry_soft_serve
+  name: "Strawberry Soft Serve"
+  category: side
+  portions: 1
+  variant: strawberry
+  steps:
+    - station: strawberry_cone_dispenser
+      inputs: []
+      output: strawberry_soft_serve_basket
+      yield: 1
+    - station: soft_serve_dispenser
+      inputs: [strawberry_soft_serve_basket]
+      output: strawberry_soft_serve
+      yield: 1
+  price_per_portion: 3
+- id: corn_on_the_cob
+  name: "Corn on the Cob"
+  category: side
+  portions: 1
+  steps:
+    - station: corn_crate
+      inputs: []
+      output: corn_cob
+      yield: 1
+    - station: griddle
+      inputs: [corn_cob]
+      output: corn_on_the_cob
+      yield: 1
+      working_model: "models/food/cook_corn.glb"
+      ready_model: "models/food/done_corn.glb"
+  price_per_portion: 3
+- id: potato_wedges
+  name: "Potato Wedges"
+  category: side
+  portions: 2
+  steps:
+    - station: wedge_basket_dispenser
+      inputs: []
+      output: potato_wedges_basket
+      yield: 1
+    - station: oven
+      inputs: [potato_wedges_basket]
+      output: potato_wedges
+      yield: 2
+      working_model: "models/food/cook_wedges.glb"
+      ready_model: "models/food/done_wedges.glb"
+  price_per_portion: 3
+- id: espresso_coffee
+  name: "Espresso Coffee"
+  category: snack
+  portions: 5
+  steps:
+    - station: espresso_brewer
+      inputs: []
+      output: espresso_coffee
+      yield: 5
+  patience_restore_pct: 25
+- id: fountain_soda
+  name: "Cola Soda"
+  category: snack
+  portions: 5
+  variant: cola
+  steps:
+    - station: soda_fountain
+      inputs: []
+      output: fountain_soda
+      yield: 5
+  patience_restore_pct: 25
+- id: lime_soda
+  name: "Lime Soda"
+  category: snack
+  portions: 5
+  variant: lime
+  steps:
+    - station: soda_fountain
+      inputs: []
+      output: lime_soda
+      yield: 5
+  patience_restore_pct: 25
+- id: orange_soda
+  name: "Orange Soda"
+  category: snack
+  portions: 5
+  variant: orange
+  steps:
+    - station: soda_fountain
+      inputs: []
+      output: orange_soda
+      yield: 5
+  patience_restore_pct: 25
+- id: nacho_basket
+  name: "Nacho Basket"
+  category: snack
+  portions: 4
+  steps:
+    - station: chip_warmer
+      inputs: []
+      output: nacho_basket
+      yield: 4
+  patience_restore_pct: 20
+- id: fruit_bowl
+  name: "Fruit Bowl"
+  category: snack
+  portions: 4
+  steps:
+    - station: cutlery_station
+      inputs: [melon]
+      output: fruit_bowl
+      yield: 4
+  patience_restore_pct: 25
+- id: iced_peach_tea
+  name: "Iced Peach Tea"
+  category: snack
+  portions: 5
+  variant: peach
+  steps:
+    - station: tea_dispenser
+      inputs: []
+      output: iced_peach_tea
+      yield: 5
+  patience_restore_pct: 25
+- id: iced_lemon_tea
+  name: "Iced Lemon Tea"
+  category: snack
+  portions: 5
+  variant: lemon
+  steps:
+    - station: tea_dispenser
+      inputs: []
+      output: iced_lemon_tea
+      yield: 5
+  patience_restore_pct: 25
+- id: iced_raspberry_tea
+  name: "Iced Raspberry Tea"
+  category: snack
+  portions: 5
+  variant: raspberry
+  steps:
+    - station: tea_dispenser
+      inputs: []
+      output: iced_raspberry_tea
+      yield: 5
+  patience_restore_pct: 25

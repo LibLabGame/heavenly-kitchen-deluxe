@@ -1,0 +1,4428 @@
+# Heavenly Kitchen base content 1.0.0, generated for modders. Do not edit: see README.md.
+- id: stove
+  name: "Stove"
+  behaviour: machine
+  capacity: 1
+  model: "models/appliances/a001_stove_l1_camping_gas.glb"
+  process_icon: flame
+  attended: false
+  hot: true
+  core: true
+  tiers:
+    - level: 1
+      name: "Camping Gas Stove"
+      cost: 0
+      speed_pct: 100
+      burn_window_s: 10
+      auto_notify: false
+    - level: 2
+      name: "Cast Iron Single Burner"
+      cost: 235
+      speed_pct: 120
+      burn_window_s: 14
+      auto_notify: true
+    - level: 3
+      name: "Dual Cast Iron Stove"
+      cost: 740
+      speed_pct: 165
+      burn_window_s: 20
+      auto_notify: true
+    - level: 4
+      name: "Stainless Commercial Range"
+      cost: 1000
+      speed_pct: 200
+      burn_window_s: 30
+      auto_notify: true
+    - level: 5
+      name: "Heavy Duty Restaurant Range"
+      cost: 1770
+      speed_pct: 250
+      burn_window_s: null
+      auto_notify: true
+    - level: 6
+      name: "Precision Gas Range"
+      cost: 2350
+      speed_pct: 290
+      burn_window_s: null
+      auto_notify: true
+    - level: 7
+      name: "Ceramic Induction Range"
+      cost: 3130
+      speed_pct: 330
+      burn_window_s: null
+      auto_notify: true
+    - level: 8
+      name: "Smart Sensor Range"
+      cost: 4160
+      speed_pct: 370
+      burn_window_s: null
+      auto_notify: true
+    - level: 9
+      name: "Auto-Safety Thermal Range"
+      cost: 5540
+      speed_pct: 410
+      burn_window_s: null
+      auto_notify: true
+    - level: 10
+      name: "Quantum Thermal Induction Suite"
+      cost: 7370
+      speed_pct: 450
+      burn_window_s: null
+      auto_notify: true
+  service_mode: both
+  sounds:
+    loop: sfx_loop_sizzle
+    done: sfx_cook_done
+    done_pitch: 0
+- id: oven
+  name: "Oven"
+  behaviour: machine
+  capacity: 1
+  model: "models/appliances/a011_oven_l1_portable_counter.glb"
+  process_icon: flame
+  attended: false
+  hot: true
+  core: true
+  tiers:
+    - level: 1
+      name: "Portable Counter Oven"
+      cost: 0
+      speed_pct: 100
+      burn_window_s: 10
+      auto_notify: false
+    - level: 2
+      name: "Standard Electric Oven"
+      cost: 235
+      speed_pct: 120
+      burn_window_s: 14
+      auto_notify: true
+    - level: 3
+      name: "Reinforced Pizza Oven"
+      cost: 740
+      speed_pct: 165
+      burn_window_s: 20
+      auto_notify: true
+    - level: 4
+      name: "Double Rack Electric Oven"
+      cost: 1000
+      speed_pct: 200
+      burn_window_s: 30
+      auto_notify: true
+    - level: 5
+      name: "Commercial Deck Oven"
+      cost: 1770
+      speed_pct: 250
+      burn_window_s: null
+      auto_notify: true
+    - level: 6
+      name: "Forced-Air Convection Oven"
+      cost: 2350
+      speed_pct: 290
+      burn_window_s: null
+      auto_notify: true
+    - level: 7
+      name: "Stone Brick Deck Oven"
+      cost: 3130
+      speed_pct: 330
+      burn_window_s: null
+      auto_notify: true
+    - level: 8
+      name: "Triple-Deck Brick Oven"
+      cost: 4160
+      speed_pct: 370
+      burn_window_s: null
+      auto_notify: true
+    - level: 9
+      name: "Steam-Inject Convection Oven"
+      cost: 5540
+      speed_pct: 410
+      burn_window_s: null
+      auto_notify: true
+    - level: 10
+      name: "Master Artisan Rotary Brick Oven"
+      cost: 7370
+      speed_pct: 450
+      burn_window_s: null
+      auto_notify: true
+  service_mode: both
+  sounds:
+    loop: sfx_loop_oven
+    done: sfx_cook_done
+    done_pitch: -2
+  surface_top: true
+- id: griddle
+  name: "Griddle"
+  behaviour: machine
+  capacity: 1
+  model: "models/appliances/a021_griddle_l1_sheet_metal_hot_plate.glb"
+  process_icon: flame
+  attended: false
+  hot: true
+  core: true
+  tiers:
+    - level: 1
+      name: "Sheet Metal Hot Plate"
+      cost: 0
+      speed_pct: 100
+      burn_window_s: 10
+      oil_spill_rate_pct: 100
+      auto_notify: false
+    - level: 2
+      name: "Cast Iron Flat Top"
+      cost: 235
+      speed_pct: 120
+      burn_window_s: 14
+      oil_spill_rate_pct: 80
+      auto_notify: true
+    - level: 3
+      name: "Stainless Counter Griddle"
+      cost: 740
+      speed_pct: 165
+      burn_window_s: 20
+      oil_spill_rate_pct: 50
+      auto_notify: true
+    - level: 4
+      name: "Commercial Flat Top"
+      cost: 1000
+      speed_pct: 200
+      burn_window_s: 30
+      oil_spill_rate_pct: 30
+      auto_notify: true
+    - level: 5
+      name: "Dual-Zone Gas Griddle"
+      cost: 1770
+      speed_pct: 250
+      burn_window_s: null
+      oil_spill_rate_pct: 0
+      auto_notify: true
+    - level: 6
+      name: "Chrome Surface Griddle"
+      cost: 2350
+      speed_pct: 290
+      burn_window_s: null
+      oil_spill_rate_pct: 0
+      auto_notify: true
+    - level: 7
+      name: "Heavy Electric Flat Top"
+      cost: 3130
+      speed_pct: 330
+      burn_window_s: null
+      oil_spill_rate_pct: 0
+      auto_notify: true
+    - level: 8
+      name: "Non-Stick Titanium Griddle"
+      cost: 4160
+      speed_pct: 370
+      burn_window_s: null
+      oil_spill_rate_pct: 0
+      auto_notify: true
+    - level: 9
+      name: "Precision Thermostatic Unit"
+      cost: 5540
+      speed_pct: 410
+      burn_window_s: null
+      oil_spill_rate_pct: 0
+      auto_notify: true
+    - level: 10
+      name: "Zero-Grease Ultrasonic Griddle"
+      cost: 7370
+      speed_pct: 450
+      burn_window_s: null
+      oil_spill_rate_pct: 0
+      auto_notify: true
+  service_mode: both
+  sounds:
+    loop: sfx_loop_sizzle
+    done: sfx_cook_done
+    done_pitch: 0
+- id: fryer
+  name: "Deep Fryer"
+  behaviour: machine
+  capacity: 1
+  model: "models/appliances/a031_fryer_l1_tabletop_counter.glb"
+  process_icon: flame
+  attended: false
+  hot: true
+  core: true
+  tiers:
+    - level: 1
+      name: "Tabletop Counter Fryer"
+      cost: 0
+      speed_pct: 100
+      burn_window_s: 10
+      oil_spill_rate_pct: 100
+      auto_notify: false
+    - level: 2
+      name: "Enclosed Counter Fryer"
+      cost: 235
+      speed_pct: 120
+      burn_window_s: 14
+      oil_spill_rate_pct: 80
+      auto_notify: true
+    - level: 3
+      name: "Dual Basket Tabletop Fryer"
+      cost: 740
+      speed_pct: 165
+      burn_window_s: 20
+      oil_spill_rate_pct: 50
+      auto_notify: true
+    - level: 4
+      name: "Freestanding Floor Fryer"
+      cost: 1000
+      speed_pct: 200
+      burn_window_s: 30
+      oil_spill_rate_pct: 30
+      auto_notify: true
+    - level: 5
+      name: "High-Output Commercial Fryer"
+      cost: 1770
+      speed_pct: 250
+      burn_window_s: null
+      oil_spill_rate_pct: 0
+      auto_notify: true
+    - level: 6
+      name: "Fast-Recovery Tube Fryer"
+      cost: 2350
+      speed_pct: 290
+      burn_window_s: null
+      oil_spill_rate_pct: 0
+      auto_notify: true
+    - level: 7
+      name: "Auto-Lift Dual Fryer"
+      cost: 3130
+      speed_pct: 330
+      burn_window_s: null
+      oil_spill_rate_pct: 0
+      auto_notify: true
+    - level: 8
+      name: "Integrated Filter Fryer"
+      cost: 4160
+      speed_pct: 370
+      burn_window_s: null
+      oil_spill_rate_pct: 0
+      auto_notify: true
+    - level: 9
+      name: "Rapid Pressure Fryer"
+      cost: 5540
+      speed_pct: 410
+      burn_window_s: null
+      oil_spill_rate_pct: 0
+      auto_notify: true
+    - level: 10
+      name: "Continuous Cycle Hydro-Fryer"
+      cost: 7370
+      speed_pct: 450
+      burn_window_s: null
+      oil_spill_rate_pct: 0
+      auto_notify: true
+  service_mode: both
+  sounds:
+    loop: sfx_loop_fry
+    done: sfx_cook_done
+    done_pitch: 2
+- id: mixer
+  name: "Mixer"
+  behaviour: machine
+  capacity: 1
+  model: "models/appliances/a041_mixer_l1_handheld_bowl.glb"
+  process_icon: whisk
+  attended: false
+  mixes: true
+  core: true
+  tiers:
+    - level: 1
+      name: "Handheld Bowl Mixer"
+      cost: 0
+      speed_pct: 100
+    - level: 2
+      name: "Tabletop Stand Mixer"
+      cost: 235
+      speed_pct: 120
+    - level: 3
+      name: "Heavy Duty Stand Mixer"
+      cost: 740
+      speed_pct: 165
+    - level: 4
+      name: "Commercial Bench Mixer"
+      cost: 1000
+      speed_pct: 200
+    - level: 5
+      name: "Floor-Standing Spiral Mixer"
+      cost: 1770
+      speed_pct: 250
+    - level: 6
+      name: "Planetary High-Torque Mixer"
+      cost: 2350
+      speed_pct: 290
+    - level: 7
+      name: "Dual-Motion Commercial Mixer"
+      cost: 3130
+      speed_pct: 330
+    - level: 8
+      name: "Smart Programmable Mixer"
+      cost: 4160
+      speed_pct: 370
+    - level: 9
+      name: "Vacuum-Sealed Batch Mixer"
+      cost: 5540
+      speed_pct: 410
+    - level: 10
+      name: "Hydro-Kinetic Turbo Mixer"
+      cost: 7370
+      speed_pct: 450
+  service_mode: both
+  sounds:
+    loop: sfx_loop_mixer
+    done: sfx_cook_done
+    done_pitch: 4
+- id: blender
+  name: "Blender"
+  behaviour: machine
+  capacity: 1
+  model: "models/appliances/a288_blender_l1_handheld_immersion.glb"
+  process_icon: blender
+  attended: false
+  mixes: true
+  core: true
+  tiers:
+    - level: 1
+      name: "Handheld Immersion Blender"
+      cost: 0
+      speed_pct: 100
+    - level: 2
+      name: "Countertop Jug Blender"
+      cost: 235
+      speed_pct: 120
+    - level: 3
+      name: "Heavy Duty Glass Jug Blender"
+      cost: 740
+      speed_pct: 165
+    - level: 4
+      name: "Commercial Bar Blender"
+      cost: 1000
+      speed_pct: 200
+    - level: 5
+      name: "High-Speed Vortex Blender"
+      cost: 1770
+      speed_pct: 250
+    - level: 6
+      name: "Pro Vacuum Blender"
+      cost: 2350
+      speed_pct: 290
+    - level: 7
+      name: "Enclosed Quiet Blender"
+      cost: 3130
+      speed_pct: 330
+    - level: 8
+      name: "Programmable Touch Blender"
+      cost: 4160
+      speed_pct: 370
+    - level: 9
+      name: "Industrial Variable-Speed Blender"
+      cost: 5540
+      speed_pct: 410
+    - level: 10
+      name: "Plasma Vortex Turbo Blender"
+      cost: 7370
+      speed_pct: 450
+  service_mode: both
+  sounds:
+    loop: sfx_loop_blender
+    done: sfx_cook_done
+    done_pitch: 4
+- id: cutlery_station
+  name: "Cutlery Station"
+  behaviour: machine
+  capacity: 1
+  model: "models/appliances/a051_cutlery_l1_softwood_board.glb"
+  process_icon: knife
+  attended: true
+  cuts: true
+  core: true
+  tiers:
+    - level: 1
+      name: "Softwood Cutting Board"
+      cost: 0
+      cut_speed_x: 2.0
+    - level: 2
+      name: "Hard Maple Prep Board"
+      cost: 210
+      cut_speed_x: 2.4
+    - level: 3
+      name: "High-Density Rubber Board"
+      cost: 670
+      cut_speed_x: 3.0
+    - level: 4
+      name: "Steel-Framed Prep Counter"
+      cost: 900
+      cut_speed_x: 3.45
+    - level: 5
+      name: "Cutlery Station Mk I"
+      cost: 1590
+      cut_speed_x: 4.0
+    - level: 6
+      name: "Dual Blade Mandoline Station"
+      cost: 2110
+      cut_speed_x: 4.4
+    - level: 7
+      name: "Electric Mechanical Slicer"
+      cost: 2810
+      cut_speed_x: 4.8
+    - level: 8
+      name: "Commercial Shredder Unit"
+      cost: 3740
+      cut_speed_x: 5.2
+    - level: 9
+      name: "High-Speed Rotary Chopper"
+      cost: 4970
+      cut_speed_x: 5.6
+    - level: 10
+      name: "Laser Precision Prep Suite"
+      cost: 6610
+      cut_speed_x: 6.0
+  service_mode: both
+- id: pantry
+  name: "Pantry"
+  behaviour: storage
+  capacity: 4
+  model: "models/appliances/a091_pantry_l1_open_wooden_shelf.glb"
+  core: false
+  tiers:
+    - level: 1
+      name: "Open Wooden Shelf"
+      cost: 0
+      capacity: 4
+      retain_across_days: 0
+    - level: 2
+      name: "Stainless Steel Shelf"
+      cost: 210
+      capacity: 5
+      retain_across_days: 0
+    - level: 3
+      name: "Enclosed Storage Cabinet"
+      cost: 670
+      capacity: 6
+      retain_across_days: 2
+    - level: 4
+      name: "Insulated Food Cabinet"
+      cost: 900
+      capacity: 7
+      retain_across_days: 3
+    - level: 5
+      name: "Heated Staging Unit"
+      cost: 1590
+      capacity: 8
+      retain_across_days: all
+    - level: 6
+      name: "Cold Storage Locker"
+      cost: 2110
+      capacity: 9
+      retain_across_days: all
+    - level: 7
+      name: "Dual-Temperature Locker"
+      cost: 2810
+      capacity: 10
+      retain_across_days: all
+    - level: 8
+      name: "Commercial Preservation Vault"
+      cost: 3740
+      capacity: 10
+      retain_across_days: all
+    - level: 9
+      name: "Vacuum Storage Depot"
+      cost: 4970
+      capacity: 11
+      retain_across_days: all
+    - level: 10
+      name: "Cryogenic Vacuum Retention Depot"
+      cost: 6610
+      capacity: 12
+      retain_across_days: all
+  service_mode: both
+- id: kitchen_counter
+  name: "Kitchen Counter"
+  behaviour: counter
+  capacity: 1
+  model: "models/appliances/a128_kitchen_counter.glb"
+  follows_room_theme:
+    - cell: wood
+      role: wood
+    - cell: wood_dark
+      role: wood
+      shade: 0.72
+    - cell: formica
+      role: top
+    - cell: formica_edge
+      role: top
+      shade: 0.81
+  process_icon: knife
+  core: false
+  tiers:
+    - level: 1
+      cost: 0
+      speed_pct: 100
+    - level: 2
+      cost: 235
+      speed_pct: 120
+    - level: 3
+      cost: 740
+      speed_pct: 165
+    - level: 4
+      cost: 1000
+      speed_pct: 200
+    - level: 5
+      cost: 1770
+      speed_pct: 250
+    - level: 6
+      cost: 2350
+      speed_pct: 290
+    - level: 7
+      cost: 3130
+      speed_pct: 330
+    - level: 8
+      cost: 4160
+      speed_pct: 370
+    - level: 9
+      cost: 5540
+      speed_pct: 410
+    - level: 10
+      cost: 7370
+      speed_pct: 450
+  service_mode: both
+  surface_top: true
+- id: trash_can
+  name: "Trash Can"
+  behaviour: trash
+  capacity: 1000000
+  model: "models/appliances/a136_trash_can.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+- id: toaster
+  name: "Toaster"
+  behaviour: machine
+  capacity: 1
+  model: "models/appliances/a275_toaster.glb"
+  process_icon: toast
+  attended: false
+  core: false
+  tiers:
+    - level: 1
+      cost: 0
+      speed_pct: 100
+    - level: 2
+      cost: 235
+      speed_pct: 120
+    - level: 3
+      cost: 740
+      speed_pct: 165
+    - level: 4
+      cost: 1000
+      speed_pct: 200
+    - level: 5
+      cost: 1770
+      speed_pct: 250
+    - level: 6
+      cost: 2350
+      speed_pct: 290
+    - level: 7
+      cost: 3130
+      speed_pct: 330
+    - level: 8
+      cost: 4160
+      speed_pct: 370
+    - level: 9
+      cost: 5540
+      speed_pct: 410
+    - level: 10
+      cost: 7370
+      speed_pct: 450
+  service_mode: both
+  sounds:
+    loop: sfx_loop_oven
+    done: sfx_toaster_pop
+    done_pitch: 0
+- id: microwave
+  name: "Microwave"
+  behaviour: machine
+  capacity: 1
+  model: "models/appliances/a274_microwave.glb"
+  process_icon: microwave
+  attended: false
+  core: false
+  tiers: 1
+  service_mode: both
+  sounds:
+    loop: sfx_loop_oven
+    done: sfx_cook_done
+    done_pitch: -2
+- id: press_unit
+  name: "Press Unit"
+  behaviour: machine
+  capacity: 1
+  model: "models/appliances/a280_press_unit.glb"
+  process_icon: press
+  attended: true
+  core: false
+  tiers:
+    - level: 1
+      cost: 0
+      speed_pct: 100
+    - level: 2
+      cost: 235
+      speed_pct: 120
+    - level: 3
+      cost: 740
+      speed_pct: 165
+    - level: 4
+      cost: 1000
+      speed_pct: 200
+    - level: 5
+      cost: 1770
+      speed_pct: 250
+    - level: 6
+      cost: 2350
+      speed_pct: 290
+    - level: 7
+      cost: 3130
+      speed_pct: 330
+    - level: 8
+      cost: 4160
+      speed_pct: 370
+    - level: 9
+      cost: 5540
+      speed_pct: 410
+    - level: 10
+      cost: 7370
+      speed_pct: 450
+  service_mode: both
+  sounds:
+    loop: sfx_loop_mixer
+    done: sfx_cook_done
+    done_pitch: 4
+- id: bacon_press
+  name: "Bacon Press"
+  behaviour: machine
+  capacity: 1
+  model: "models/appliances/a281_bacon_press.glb"
+  process_icon: press
+  attended: false
+  core: false
+  tiers:
+    - level: 1
+      cost: 0
+      speed_pct: 100
+    - level: 2
+      cost: 235
+      speed_pct: 120
+    - level: 3
+      cost: 740
+      speed_pct: 165
+    - level: 4
+      cost: 1000
+      speed_pct: 200
+    - level: 5
+      cost: 1770
+      speed_pct: 250
+    - level: 6
+      cost: 2350
+      speed_pct: 290
+    - level: 7
+      cost: 3130
+      speed_pct: 330
+    - level: 8
+      cost: 4160
+      speed_pct: 370
+    - level: 9
+      cost: 5540
+      speed_pct: 410
+    - level: 10
+      cost: 7370
+      speed_pct: 450
+  service_mode: both
+  sounds:
+    loop: sfx_loop_mixer
+    done: sfx_cook_done
+    done_pitch: 4
+- id: sauce_station
+  name: "Sauce Station"
+  behaviour: machine
+  capacity: 1
+  model: "models/appliances/a282_sauce_station.glb"
+  process_icon: sauce
+  attended: true
+  mixes: true
+  core: false
+  tiers:
+    - level: 1
+      cost: 0
+      speed_pct: 100
+    - level: 2
+      cost: 235
+      speed_pct: 120
+    - level: 3
+      cost: 740
+      speed_pct: 165
+    - level: 4
+      cost: 1000
+      speed_pct: 200
+    - level: 5
+      cost: 1770
+      speed_pct: 250
+    - level: 6
+      cost: 2350
+      speed_pct: 290
+    - level: 7
+      cost: 3130
+      speed_pct: 330
+    - level: 8
+      cost: 4160
+      speed_pct: 370
+    - level: 9
+      cost: 5540
+      speed_pct: 410
+    - level: 10
+      cost: 7370
+      speed_pct: 450
+  service_mode: both
+- id: frosting_station
+  name: "Frosting Station"
+  behaviour: machine
+  capacity: 1
+  model: "models/appliances/a283_frosting_station.glb"
+  process_icon: piping_bag
+  attended: true
+  core: false
+  tiers:
+    - level: 1
+      cost: 0
+      speed_pct: 100
+    - level: 2
+      cost: 235
+      speed_pct: 120
+    - level: 3
+      cost: 740
+      speed_pct: 165
+    - level: 4
+      cost: 1000
+      speed_pct: 200
+    - level: 5
+      cost: 1770
+      speed_pct: 250
+    - level: 6
+      cost: 2350
+      speed_pct: 290
+    - level: 7
+      cost: 3130
+      speed_pct: 330
+    - level: 8
+      cost: 4160
+      speed_pct: 370
+    - level: 9
+      cost: 5540
+      speed_pct: 410
+    - level: 10
+      cost: 7370
+      speed_pct: 450
+  service_mode: both
+- id: decor_table
+  name: "Decor Table"
+  behaviour: machine
+  capacity: 1
+  model: "models/appliances/a284_decor_table.glb"
+  process_icon: sparkle
+  attended: true
+  core: false
+  tiers:
+    - level: 1
+      cost: 0
+      speed_pct: 100
+    - level: 2
+      cost: 235
+      speed_pct: 120
+    - level: 3
+      cost: 740
+      speed_pct: 165
+    - level: 4
+      cost: 1000
+      speed_pct: 200
+    - level: 5
+      cost: 1770
+      speed_pct: 250
+    - level: 6
+      cost: 2350
+      speed_pct: 290
+    - level: 7
+      cost: 3130
+      speed_pct: 330
+    - level: 8
+      cost: 4160
+      speed_pct: 370
+    - level: 9
+      cost: 5540
+      speed_pct: 410
+    - level: 10
+      cost: 7370
+      speed_pct: 450
+  service_mode: both
+- id: garlic_knot_warmer
+  name: "Garlic Knot Warmer"
+  behaviour: machine
+  capacity: 1
+  model: "models/appliances/a285_garlic_knot_warmer.glb"
+  process_icon: heat_waves
+  attended: false
+  core: false
+  tiers:
+    - level: 1
+      cost: 0
+      speed_pct: 100
+    - level: 2
+      cost: 235
+      speed_pct: 120
+    - level: 3
+      cost: 740
+      speed_pct: 165
+    - level: 4
+      cost: 1000
+      speed_pct: 200
+    - level: 5
+      cost: 1770
+      speed_pct: 250
+    - level: 6
+      cost: 2350
+      speed_pct: 290
+    - level: 7
+      cost: 3130
+      speed_pct: 330
+    - level: 8
+      cost: 4160
+      speed_pct: 370
+    - level: 9
+      cost: 5540
+      speed_pct: 410
+    - level: 10
+      cost: 7370
+      speed_pct: 450
+  service_mode: both
+  sounds:
+    loop: sfx_loop_fry
+    done: sfx_cook_done
+    done_pitch: 2
+- id: soft_serve_dispenser
+  name: "Soft Serve Dispenser"
+  behaviour: machine
+  capacity: 1
+  model: "models/appliances/a279_soft_serve_dispenser.glb"
+  process_icon: soft_serve
+  attended: false
+  hides_input: true
+  core: false
+  tiers:
+    - level: 1
+      cost: 0
+      speed_pct: 100
+    - level: 2
+      cost: 235
+      speed_pct: 120
+    - level: 3
+      cost: 740
+      speed_pct: 165
+    - level: 4
+      cost: 1000
+      speed_pct: 200
+    - level: 5
+      cost: 1770
+      speed_pct: 250
+    - level: 6
+      cost: 2350
+      speed_pct: 290
+    - level: 7
+      cost: 3130
+      speed_pct: 330
+    - level: 8
+      cost: 4160
+      speed_pct: 370
+    - level: 9
+      cost: 5540
+      speed_pct: 410
+    - level: 10
+      cost: 7370
+      speed_pct: 450
+  service_mode: both
+  variants: [vanilla, chocolate, strawberry]
+  sounds:
+    loop: sfx_loop_pour
+    done: sfx_cook_done
+    done_pitch: 5
+- id: espresso_brewer
+  name: "Espresso Brewer"
+  behaviour: machine
+  capacity: 1
+  model: "models/appliances/a276_espresso_brewer.glb"
+  process_icon: coffee
+  attended: false
+  core: false
+  tiers:
+    - level: 1
+      cost: 0
+      speed_pct: 100
+    - level: 2
+      cost: 235
+      speed_pct: 120
+    - level: 3
+      cost: 740
+      speed_pct: 165
+    - level: 4
+      cost: 1000
+      speed_pct: 200
+    - level: 5
+      cost: 1770
+      speed_pct: 250
+    - level: 6
+      cost: 2350
+      speed_pct: 290
+    - level: 7
+      cost: 3130
+      speed_pct: 330
+    - level: 8
+      cost: 4160
+      speed_pct: 370
+    - level: 9
+      cost: 5540
+      speed_pct: 410
+    - level: 10
+      cost: 7370
+      speed_pct: 450
+  service_mode: both
+  sounds:
+    loop: sfx_loop_pour
+    done: sfx_cook_done
+    done_pitch: 5
+- id: soda_fountain
+  name: "Soda Fountain"
+  behaviour: machine
+  capacity: 1
+  model: "models/appliances/a277_soda_fountain.glb"
+  process_icon: soda
+  attended: false
+  core: false
+  tiers:
+    - level: 1
+      cost: 0
+      speed_pct: 100
+    - level: 2
+      cost: 235
+      speed_pct: 120
+    - level: 3
+      cost: 740
+      speed_pct: 165
+    - level: 4
+      cost: 1000
+      speed_pct: 200
+    - level: 5
+      cost: 1770
+      speed_pct: 250
+    - level: 6
+      cost: 2350
+      speed_pct: 290
+    - level: 7
+      cost: 3130
+      speed_pct: 330
+    - level: 8
+      cost: 4160
+      speed_pct: 370
+    - level: 9
+      cost: 5540
+      speed_pct: 410
+    - level: 10
+      cost: 7370
+      speed_pct: 450
+  service_mode: both
+  variants: [cola, lime, orange]
+  sounds:
+    loop: sfx_loop_pour
+    done: sfx_cook_done
+    done_pitch: 5
+- id: tea_dispenser
+  name: "Tea Dispenser"
+  behaviour: machine
+  capacity: 1
+  model: "models/appliances/a286_tea_dispenser.glb"
+  process_icon: teapot
+  attended: false
+  core: false
+  tiers:
+    - level: 1
+      cost: 0
+      speed_pct: 100
+    - level: 2
+      cost: 235
+      speed_pct: 120
+    - level: 3
+      cost: 740
+      speed_pct: 165
+    - level: 4
+      cost: 1000
+      speed_pct: 200
+    - level: 5
+      cost: 1770
+      speed_pct: 250
+    - level: 6
+      cost: 2350
+      speed_pct: 290
+    - level: 7
+      cost: 3130
+      speed_pct: 330
+    - level: 8
+      cost: 4160
+      speed_pct: 370
+    - level: 9
+      cost: 5540
+      speed_pct: 410
+    - level: 10
+      cost: 7370
+      speed_pct: 450
+  service_mode: both
+  variants: [peach, lemon, raspberry]
+  sounds:
+    loop: sfx_loop_pour
+    done: sfx_cook_done
+    done_pitch: 5
+- id: chip_warmer
+  name: "Chip Warmer"
+  behaviour: machine
+  capacity: 1
+  model: "models/appliances/a278_chip_warmer.glb"
+  process_icon: heat_waves
+  attended: false
+  core: false
+  tiers:
+    - level: 1
+      cost: 0
+      speed_pct: 100
+    - level: 2
+      cost: 235
+      speed_pct: 120
+    - level: 3
+      cost: 740
+      speed_pct: 165
+    - level: 4
+      cost: 1000
+      speed_pct: 200
+    - level: 5
+      cost: 1770
+      speed_pct: 250
+    - level: 6
+      cost: 2350
+      speed_pct: 290
+    - level: 7
+      cost: 3130
+      speed_pct: 330
+    - level: 8
+      cost: 4160
+      speed_pct: 370
+    - level: 9
+      cost: 5540
+      speed_pct: 410
+    - level: 10
+      cost: 7370
+      speed_pct: 450
+  service_mode: both
+  sounds:
+    loop: sfx_loop_oven
+    done: sfx_cook_done
+    done_pitch: -2
+- id: side_dispenser
+  name: "Fries Basket Dispenser"
+  behaviour: dispenser
+  capacity: 1
+  model: "models/appliances/a287_side_basket_dispenser.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+- id: onion_ring_dispenser
+  name: "Onion Ring Basket Dispenser"
+  behaviour: dispenser
+  capacity: 1
+  model: "models/appliances/a576_onion_ring_basket_dispenser.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+- id: garlic_knot_dispenser
+  name: "Garlic Knot Basket Dispenser"
+  behaviour: dispenser
+  capacity: 1
+  model: "models/appliances/a577_garlic_knot_basket_dispenser.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+- id: salad_basket_dispenser
+  name: "Salad Basket Dispenser"
+  behaviour: dispenser
+  capacity: 1
+  model: "models/appliances/a578_salad_basket_dispenser.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+- id: potato_basket_dispenser
+  name: "Potato Basket Dispenser"
+  behaviour: dispenser
+  capacity: 1
+  model: "models/appliances/a579_potato_basket_dispenser.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+- id: coleslaw_dispenser
+  name: "Coleslaw Basket Dispenser"
+  behaviour: dispenser
+  capacity: 1
+  model: "models/appliances/a580_coleslaw_basket_dispenser.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+- id: mozzarella_stick_dispenser
+  name: "Mozzarella Stick Basket Dispenser"
+  behaviour: dispenser
+  capacity: 1
+  model: "models/appliances/a581_mozzarella_stick_basket_dispenser.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+- id: vanilla_cone_dispenser
+  name: "Vanilla Cone Dispenser"
+  behaviour: dispenser
+  capacity: 1
+  model: "models/appliances/a582_vanilla_cone_dispenser.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+- id: chocolate_cone_dispenser
+  name: "Chocolate Cone Dispenser"
+  behaviour: dispenser
+  capacity: 1
+  model: "models/appliances/a583_chocolate_cone_dispenser.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+- id: strawberry_cone_dispenser
+  name: "Strawberry Cone Dispenser"
+  behaviour: dispenser
+  capacity: 1
+  model: "models/appliances/a584_strawberry_cone_dispenser.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+- id: wedge_basket_dispenser
+  name: "Wedge Basket Dispenser"
+  behaviour: dispenser
+  capacity: 1
+  model: "models/appliances/a585_wedge_basket_dispenser.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+- id: conveyor
+  name: "Transfer Belt"
+  behaviour: conveyor
+  capacity: 1
+  model: "models/appliances/a129_conveyor_belt.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+- id: split_conveyor
+  name: "Split Belt"
+  behaviour: conveyor
+  conveyor_mode: split
+  capacity: 1
+  model: "models/appliances/a129_split_conveyor.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+- id: combine_conveyor
+  name: "Merge Belt"
+  behaviour: conveyor
+  conveyor_mode: combine
+  capacity: 1
+  model: "models/appliances/a129_combine_conveyor.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+- id: dish_assembler
+  name: "Dish Assembler"
+  behaviour: combiner
+  capacity: 4
+  model: "models/appliances/a554_dish_assembler_l1_twin_chute.glb"
+  process_icon: combine
+  core: false
+  tiers:
+    - level: 1
+      name: "Twin-Arm Assembler"
+      cost: 0
+      speed_pct: 100
+      auto_grab: false
+    - level: 2
+      name: "Triple-Arm Assembler"
+      cost: 235
+      speed_pct: 120
+      auto_grab: true
+    - level: 3
+      name: "Pneumatic Assembler"
+      cost: 740
+      speed_pct: 165
+      auto_grab: true
+    - level: 4
+      name: "Rotary Plate Assembler"
+      cost: 1000
+      speed_pct: 200
+      auto_grab: true
+    - level: 5
+      name: "Commercial Dish Assembler"
+      cost: 1770
+      speed_pct: 250
+      auto_grab: true
+    - level: 6
+      name: "Servo Arm Assembler"
+      cost: 2350
+      speed_pct: 290
+      auto_grab: true
+    - level: 7
+      name: "Dual-Bay Assembler"
+      cost: 3130
+      speed_pct: 330
+      auto_grab: true
+    - level: 8
+      name: "Smart Dish Assembler"
+      cost: 4160
+      speed_pct: 370
+      auto_grab: true
+    - level: 9
+      name: "Robotic Arm Assembler"
+      cost: 5540
+      speed_pct: 410
+      auto_grab: true
+    - level: 10
+      name: "Hyper Dish Assembler"
+      cost: 7370
+      speed_pct: 450
+      auto_grab: true
+  service_mode: both
+  sounds:
+    loop: sfx_loop_mixer
+    done: sfx_cook_done
+    done_pitch: 2
+- id: splitter
+  name: "Portion Dispenser"
+  behaviour: splitter
+  capacity: 12
+  model: "models/appliances/a555_splitter_l1_wheel_blade.glb"
+  process_icon: split
+  core: false
+  tiers:
+    - level: 1
+      name: "Serving-Spoon Dispenser"
+      cost: 0
+      speed_pct: 100
+      auto_grab: false
+    - level: 2
+      name: "Twin-Server Dispenser"
+      cost: 235
+      speed_pct: 120
+      auto_grab: true
+    - level: 3
+      name: "Pneumatic Dispenser"
+      cost: 740
+      speed_pct: 165
+      auto_grab: true
+    - level: 4
+      name: "Turntable Dispenser"
+      cost: 1000
+      speed_pct: 200
+      auto_grab: true
+    - level: 5
+      name: "Commercial Portion Dispenser"
+      cost: 1770
+      speed_pct: 250
+      auto_grab: true
+    - level: 6
+      name: "Servo Tongs Dispenser"
+      cost: 2350
+      speed_pct: 290
+      auto_grab: true
+    - level: 7
+      name: "Dual-Platter Dispenser"
+      cost: 3130
+      speed_pct: 330
+      auto_grab: true
+    - level: 8
+      name: "Smart Portion Dispenser"
+      cost: 4160
+      speed_pct: 370
+      auto_grab: true
+    - level: 9
+      name: "Plate Carousel Dispenser"
+      cost: 5540
+      speed_pct: 410
+      auto_grab: true
+    - level: 10
+      name: "Hover Portion Dispenser"
+      cost: 7370
+      speed_pct: 450
+      auto_grab: true
+  service_mode: both
+  sounds:
+    loop: sfx_loop_mixer
+    done: sfx_cook_done
+    done_pitch: 2
+- id: robot_hand
+  name: "Robot Hand"
+  behaviour: robot_hand
+  capacity: 1
+  model: "models/appliances/a556_robot_hand_l1_clamp_arm.glb"
+  core: false
+  tiers:
+    - level: 1
+      name: "Clamp Arm Hand"
+      cost: 0
+      speed_pct: 100
+      reach_dirs: 1
+    - level: 2
+      name: "Twin-Joint Hand"
+      cost: 235
+      speed_pct: 120
+      reach_dirs: 1
+    - level: 3
+      name: "Pneumatic Hand"
+      cost: 740
+      speed_pct: 165
+      reach_dirs: 1
+    - level: 4
+      name: "Swivel-Base Hand"
+      cost: 1000
+      speed_pct: 200
+      reach_dirs: 4
+    - level: 5
+      name: "Commercial Robot Hand"
+      cost: 1770
+      speed_pct: 250
+      reach_dirs: 4
+    - level: 6
+      name: "Servo Precision Hand"
+      cost: 2350
+      speed_pct: 290
+      reach_dirs: 4
+    - level: 7
+      name: "Dual-Grip Hand"
+      cost: 3130
+      speed_pct: 330
+      reach_dirs: 8
+    - level: 8
+      name: "Smart Sensor Hand"
+      cost: 4160
+      speed_pct: 370
+      reach_dirs: 8
+    - level: 9
+      name: "Six-Axis Hand"
+      cost: 5540
+      speed_pct: 410
+      reach_dirs: 8
+    - level: 10
+      name: "Quantum Assist Hand"
+      cost: 7370
+      speed_pct: 450
+      reach_dirs: 8
+  service_mode: both
+- id: robot_butler_station
+  name: "Robot Butler Station"
+  behaviour: robot_butler
+  capacity: 1
+  model: "models/appliances/a557_robot_butler_station_l1_dock.glb"
+  core: false
+  service_mode: both
+  tiers:
+    - level: 1
+      name: "Wheeled Tray Butler"
+      cost: 0
+      walk_pct: 100
+      battery_s: 30
+    - level: 2
+      name: "Twin-Wheel Butler"
+      cost: 235
+      walk_pct: 115
+      battery_s: 35
+    - level: 3
+      name: "Gyro Butler"
+      cost: 740
+      walk_pct: 130
+      battery_s: 40
+    - level: 4
+      name: "Swivel-Tray Butler"
+      cost: 1000
+      walk_pct: 145
+      battery_s: 45
+    - level: 5
+      name: "Commercial Robot Butler"
+      cost: 1770
+      walk_pct: 160
+      battery_s: 50
+      wrap_takeout: true
+    - level: 6
+      name: "Servo Butler"
+      cost: 2350
+      walk_pct: 175
+      battery_s: 55
+      wrap_takeout: true
+    - level: 7
+      name: "Glide Butler"
+      cost: 3130
+      walk_pct: 190
+      battery_s: 60
+      wrap_takeout: true
+    - level: 8
+      name: "Smart Route Butler"
+      cost: 4160
+      walk_pct: 205
+      battery_s: 65
+      wrap_takeout: true
+    - level: 9
+      name: "Express Butler"
+      cost: 5540
+      walk_pct: 220
+      battery_s: 70
+      wrap_takeout: true
+    - level: 10
+      name: "Quantum Butler"
+      cost: 7370
+      walk_pct: 240
+      battery_s: 75
+      wrap_takeout: true
+- id: roomba_station
+  name: "Roomba Station"
+  behaviour: robot_cleaner
+  capacity: 1
+  model: "models/appliances/a640_roomba_station_l1_dock.glb"
+  core: false
+  service_mode: both
+  tiers:
+    - level: 1
+      name: "Bump-and-Go Roomba"
+      cost: 0
+      walk_pct: 100
+      battery_s: 10
+      detect_tiles: 0
+    - level: 2
+      name: "Edge-Brush Roomba"
+      cost: 235
+      walk_pct: 100
+      battery_s: 15
+      detect_tiles: 2
+    - level: 3
+      name: "Spot-Sensor Roomba"
+      cost: 740
+      walk_pct: 100
+      battery_s: 20
+      detect_tiles: 3
+    - level: 4
+      name: "Twin-Brush Roomba"
+      cost: 1000
+      walk_pct: 105
+      battery_s: 25
+      detect_tiles: 4
+    - level: 5
+      name: "Wide-Eye Roomba"
+      cost: 1770
+      walk_pct: 110
+      battery_s: 30
+      detect_tiles: 5
+    - level: 6
+      name: "Radar Roomba"
+      cost: 2350
+      walk_pct: 115
+      battery_s: 35
+      detect_tiles: 6
+    - level: 7
+      name: "Turbo Roomba"
+      cost: 3130
+      walk_pct: 120
+      battery_s: 40
+      detect_tiles: 6
+    - level: 8
+      name: "Mapping Roomba"
+      cost: 4160
+      walk_pct: 130
+      battery_s: 45
+      detect_tiles: 6
+    - level: 9
+      name: "Pro Clean Roomba"
+      cost: 5540
+      walk_pct: 140
+      battery_s: 50
+      detect_tiles: 6
+    - level: 10
+      name: "Quantum Roomba"
+      cost: 7370
+      walk_pct: 150
+      battery_s: 55
+      detect_tiles: 6
+- id: queue_stool
+  name: "Queue Stool"
+  behaviour: stool
+  capacity: 1
+  model: "models/appliances/a641_queue_stool.glb"
+  core: false
+  tiers: 1
+  service_mode: takeaway
+  seat_h: 0.0
+- id: no_pets_sign
+  name: "No Pets Sign"
+  behaviour: sign
+  capacity: 1
+  model: "models/appliances/d_no_pets_sign.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  keeps_out: [pets, strays]
+- id: staff_gate
+  name: "Staff Gate"
+  behaviour: gate
+  capacity: 1
+  model: "models/appliances/a778_staff_gate.glb"
+  follows_room_theme:
+    - cell: wood
+      role: wood
+    - cell: wood_dark
+      role: wood
+      shade: 0.72
+    - cell: formica
+      role: top
+    - cell: formica_edge
+      role: top
+      shade: 0.81
+  core: false
+  tiers: 1
+  service_mode: both
+- id: coffee_pot
+  name: "Coffee Pot"
+  behaviour: chef_drink
+  capacity: 1
+  model: "models/appliances/a779_coffee_pot_l1_glass_drip.glb"
+  process_icon: coffee
+  drink_model: "models/food/f784_coffee_mug.glb"
+  drink_s: 1.0
+  core: false
+  service_mode: both
+  sounds:
+    loop: sfx_loop_pour
+  tiers:
+    - level: 1
+      name: "Glass Drip Pot"
+      cost: 0
+      cups: 2
+      brew_s: 4
+      buff_s: 5
+      move_pct: 10
+      work_pct: 10
+    - level: 2
+      name: "Quick-Drip Maker"
+      cost: 235
+      cups: 2
+      brew_s: 3.5
+      buff_s: 9
+      move_pct: 10
+      work_pct: 10
+    - level: 3
+      name: "Big Carafe Maker"
+      cost: 740
+      cups: 3
+      brew_s: 3.5
+      buff_s: 13
+      move_pct: 10
+      work_pct: 10
+    - level: 4
+      name: "Strong Roast Maker"
+      cost: 1000
+      cups: 3
+      brew_s: 3.5
+      buff_s: 16
+      move_pct: 20
+      work_pct: 20
+    - level: 5
+      name: "Master Brewer"
+      cost: 1770
+      cups: 4
+      brew_s: 3
+      buff_s: 20
+      move_pct: 30
+      work_pct: 30
+- id: dine_in_pickup_counter
+  name: "Dine-In Pickup Counter"
+  behaviour: pickup_counter
+  capacity: 1
+  service_mode: dine_in
+  core: false
+  model: "models/appliances/a651_pickup_counter_l1_striped_canopy.glb"
+  tiers:
+    - level: 1
+      name: "Pickup Counter"
+      cost: 0
+      pickup_tip_pct: 0
+    - level: 2
+      name: "Heated Pickup Counter"
+      cost: 75
+      pickup_tip_pct: 50
+    - level: 3
+      name: "Portioning Pickup Counter"
+      cost: 100
+      pickup_tip_pct: 50
+      pickup_portions: true
+- id: dish_return_rack
+  name: "Dish Return Rack"
+  behaviour: dish_return
+  capacity: 2
+  service_mode: dine_in
+  core: false
+  model: "models/appliances/a650_dish_return_rack.glb"
+  tiers:
+    - level: 1
+      name: "Dish Return Rack"
+      cost: 0
+      capacity: 2
+    - level: 2
+      name: "Dish Return Rack"
+      cost: 50
+      capacity: 4
+    - level: 3
+      name: "Dish Return Rack"
+      cost: 75
+      capacity: 6
+    - level: 4
+      name: "Dish Return Rack"
+      cost: 100
+      capacity: 8
+    - level: 5
+      name: "Dish Return Rack"
+      cost: 125
+      capacity: 10
+    - level: 6
+      name: "Dish Return Rack"
+      cost: 150
+      capacity: 12
+- id: takeout_bag_dispenser
+  name: "Takeout Bag Dispenser"
+  behaviour: dispenser
+  capacity: 1
+  service_mode: takeaway
+  core: false
+  model: "models/appliances/a649_takeout_bag_dispenser.glb"
+  tiers: 1
+  items: [paper_takeout_bag]
+- id: plate_depot
+  name: "Plate Depot"
+  behaviour: dispenser
+  capacity: 8
+  model: "models/appliances/a130_plate_depot.glb"
+  supplies_plates: true
+  core: false
+  tiers: 1
+  service_mode: dine_in
+- id: sink
+  name: "Sink"
+  behaviour: machine
+  capacity: 1
+  model: "models/appliances/a071_sink.glb"
+  process_icon: bubbles
+  attended: true
+  washes: true
+  spills: water
+  spill_rate_pct: 100
+  plate_placement:
+    cavity: top_open
+    offset: [0.0, 0.615, 0.0]
+    scale: 0.62
+    stack_step: 0.044
+    max_visible: 8
+  core: false
+  tiers:
+    - level: 1
+      cost: 0
+      speed_pct: 100
+    - level: 2
+      cost: 235
+      speed_pct: 120
+    - level: 3
+      cost: 740
+      speed_pct: 165
+    - level: 4
+      cost: 1000
+      speed_pct: 200
+    - level: 5
+      cost: 1770
+      speed_pct: 250
+    - level: 6
+      cost: 2350
+      speed_pct: 290
+    - level: 7
+      cost: 3130
+      speed_pct: 330
+    - level: 8
+      cost: 4160
+      speed_pct: 370
+    - level: 9
+      cost: 5540
+      speed_pct: 410
+    - level: 10
+      cost: 7370
+      speed_pct: 450
+  service_mode: dine_in
+  sounds:
+    loop: sfx_wash
+- id: free_sample_stand
+  name: "Free Sample Stand"
+  behaviour: sample_stand
+  capacity: 1
+  model: "models/appliances/a131_free_sample_stand.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  sounds:
+    start: sfx_utility_trigger
+- id: digital_menu_board
+  name: "Digital Menu Board"
+  behaviour: menu_board
+  capacity: 1
+  model: "models/appliances/a132_digital_menu_board.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  sounds:
+    start: sfx_utility_trigger
+- id: scent_diffuser
+  name: "Scent Diffuser"
+  behaviour: diffuser
+  capacity: 1
+  model: "models/appliances/a133_scent_diffuser.glb"
+  particles: aroma
+  core: false
+  tiers: 1
+  service_mode: both
+- id: impulse_candy_counter
+  name: "Impulse Candy Counter"
+  behaviour: impulse_counter
+  capacity: 1
+  model: "models/appliances/a134_impulse_candy_counter.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+- id: scraper_trash_tile
+  name: "Scraper Trash Tile"
+  behaviour: trash
+  capacity: 1000000
+  model: "models/appliances/a135_scraper_trash_tile.glb"
+  dine_in_scraper: true
+  core: false
+  tiers: 1
+  service_mode: both
+- id: front_door
+  name: "Front Door"
+  behaviour: front_door
+  capacity: 1
+  core: false
+  tiers: 1
+  service_mode: both
+- id: service_counter
+  name: "Service Counter"
+  behaviour: service_counter
+  capacity: 1
+  model: "models/appliances/a081_service_counter_l1_plywood_order_stand.glb"
+  follows_room_theme:
+    - cell: plywood
+      role: wood
+      shade: 1.4
+    - cell: ply_edge
+      role: wood
+      shade: 1.2
+    - cell: pine_dark
+      role: wood
+    - cell: wood
+      role: wood
+    - cell: wood_dark
+      role: wood
+      shade: 0.72
+    - cell: formica
+      role: top
+    - cell: formica_edge
+      role: top
+      shade: 0.81
+  process_icon: bag
+  core: false
+  tiers:
+    - level: 1
+      name: "Plywood Order Stand"
+      cost: 0
+      queue_patience_decay_pct: 100
+    - level: 2
+      name: "Laminated Counter"
+      cost: 235
+      queue_patience_decay_pct: 90
+    - level: 3
+      name: "Stainless Express Counter"
+      cost: 740
+      queue_patience_decay_pct: 75
+    - level: 4
+      name: "Counter with Menu Stand"
+      cost: 1000
+      queue_patience_decay_pct: 65
+    - level: 5
+      name: "Illuminated Service Counter"
+      cost: 1770
+      queue_patience_decay_pct: 50
+    - level: 6
+      name: "Digital Counter Display"
+      cost: 2350
+      queue_patience_decay_pct: 45
+    - level: 7
+      name: "Dual Handoff Station"
+      cost: 3130
+      queue_patience_decay_pct: 41
+    - level: 8
+      name: "Express Pick-Up Hub"
+      cost: 4160
+      queue_patience_decay_pct: 37
+    - level: 9
+      name: "Smart Queue Terminal"
+      cost: 5540
+      queue_patience_decay_pct: 33
+    - level: 10
+      name: "Express Automated Handoff Suite"
+      cost: 7370
+      queue_patience_decay_pct: 30
+  service_mode: both
+  surface_top: true
+- id: service_counter_takeaway
+  name: "Takeout Counter"
+  behaviour: service_counter
+  capacity: 1
+  model: "models/appliances/a081_service_counter_l1_plywood_order_stand.glb"
+  follows_room_theme:
+    - cell: plywood
+      role: wood
+      shade: 1.4
+    - cell: ply_edge
+      role: wood
+      shade: 1.2
+    - cell: pine_dark
+      role: wood
+    - cell: wood
+      role: wood
+    - cell: wood_dark
+      role: wood
+      shade: 0.72
+    - cell: formica
+      role: top
+    - cell: formica_edge
+      role: top
+      shade: 0.81
+  process_icon: bag
+  core: false
+  tiers:
+    - level: 1
+      name: "Plywood Order Stand"
+      cost: 0
+      queue_patience_decay_pct: 100
+    - level: 2
+      name: "Laminated Counter"
+      cost: 235
+      queue_patience_decay_pct: 90
+    - level: 3
+      name: "Stainless Express Counter"
+      cost: 740
+      queue_patience_decay_pct: 75
+    - level: 4
+      name: "Counter with Menu Stand"
+      cost: 1000
+      queue_patience_decay_pct: 65
+    - level: 5
+      name: "Illuminated Service Counter"
+      cost: 1770
+      queue_patience_decay_pct: 50
+    - level: 6
+      name: "Digital Counter Display"
+      cost: 2350
+      queue_patience_decay_pct: 45
+    - level: 7
+      name: "Dual Handoff Station"
+      cost: 3130
+      queue_patience_decay_pct: 41
+    - level: 8
+      name: "Express Pick-Up Hub"
+      cost: 4160
+      queue_patience_decay_pct: 37
+    - level: 9
+      name: "Smart Queue Terminal"
+      cost: 5540
+      queue_patience_decay_pct: 33
+    - level: 10
+      name: "Express Automated Handoff Suite"
+      cost: 7370
+      queue_patience_decay_pct: 30
+  service_mode: takeaway
+  surface_top: true
+- id: service_counter_dine_in
+  name: "Dine-In Counter"
+  behaviour: service_counter
+  capacity: 1
+  model: "models/appliances/a081_service_counter_l1_plywood_order_stand.glb"
+  follows_room_theme:
+    - cell: plywood
+      role: wood
+      shade: 1.4
+    - cell: ply_edge
+      role: wood
+      shade: 1.2
+    - cell: pine_dark
+      role: wood
+    - cell: wood
+      role: wood
+    - cell: wood_dark
+      role: wood
+      shade: 0.72
+    - cell: formica
+      role: top
+    - cell: formica_edge
+      role: top
+      shade: 0.81
+  process_icon: bag
+  core: false
+  tiers:
+    - level: 1
+      name: "Plywood Order Stand"
+      cost: 0
+      queue_patience_decay_pct: 100
+    - level: 2
+      name: "Laminated Counter"
+      cost: 235
+      queue_patience_decay_pct: 90
+    - level: 3
+      name: "Stainless Express Counter"
+      cost: 740
+      queue_patience_decay_pct: 75
+    - level: 4
+      name: "Counter with Menu Stand"
+      cost: 1000
+      queue_patience_decay_pct: 65
+    - level: 5
+      name: "Illuminated Service Counter"
+      cost: 1770
+      queue_patience_decay_pct: 50
+    - level: 6
+      name: "Digital Counter Display"
+      cost: 2350
+      queue_patience_decay_pct: 45
+    - level: 7
+      name: "Dual Handoff Station"
+      cost: 3130
+      queue_patience_decay_pct: 41
+    - level: 8
+      name: "Express Pick-Up Hub"
+      cost: 4160
+      queue_patience_decay_pct: 37
+    - level: 9
+      name: "Smart Queue Terminal"
+      cost: 5540
+      queue_patience_decay_pct: 33
+    - level: 10
+      name: "Express Automated Handoff Suite"
+      cost: 7370
+      queue_patience_decay_pct: 30
+  service_mode: dine_in
+  surface_top: true
+- id: dining_table
+  name: "Dining Table"
+  behaviour: dining_table
+  capacity: 1
+  model: "models/appliances/a061_dining_table_l1_bare_wooden.glb"
+  follows_room_theme:
+    - cell: pine
+      role: wood
+      shade: 1.35
+    - cell: pine_edge
+      role: wood
+      shade: 1.25
+    - cell: pine_dark
+      role: wood
+    - cell: wood
+      role: wood
+    - cell: wood_dark
+      role: wood
+      shade: 0.72
+    - cell: iron_rust
+      role: wood
+      shade: 0.55
+    - cell: vinyl_red
+      role: upholstery
+    - cell: vinyl_red_dark
+      role: upholstery
+      shade: 0.79
+    - cell: rust
+      role: upholstery
+      shade: 0.82
+    - cell: white
+      role: cloth
+    - cell: white_shade
+      role: cloth
+      shade: 0.9
+  core: false
+  tiers:
+    - level: 1
+      name: "Bare Wooden Stool & Table"
+      cost: 0
+      tip_bonus_pct: 0
+      patience_boost_s: 0
+    - level: 2
+      name: "Painted Diner Booth"
+      cost: 235
+      tip_bonus_pct: 20
+      patience_boost_s: 6
+    - level: 3
+      name: "Varnish Wood Table & Flower"
+      cost: 740
+      tip_bonus_pct: 50
+      patience_boost_s: 15
+    - level: 4
+      name: "Bistro Table with Cloth"
+      cost: 1000
+      tip_bonus_pct: 75
+      patience_boost_s: 22
+    - level: 5
+      name: "Linen Table & Salt/Pepper"
+      cost: 1770
+      tip_bonus_pct: 110
+      patience_boost_s: 30
+    - level: 6
+      name: "Family Restaurant Booth"
+      cost: 2350
+      tip_bonus_pct: 130
+      patience_boost_s: 34
+    - level: 7
+      name: "Elegant Table & Floral Vase"
+      cost: 3130
+      tip_bonus_pct: 150
+      patience_boost_s: 38
+    - level: 8
+      name: "Fine Dining Set & Candle"
+      cost: 4160
+      tip_bonus_pct: 170
+      patience_boost_s: 42
+    - level: 9
+      name: "Executive Banquet Table"
+      cost: 5540
+      tip_bonus_pct: 190
+      patience_boost_s: 46
+    - level: 10
+      name: "Royal Imperial Banquet Suite"
+      cost: 7370
+      tip_bonus_pct: 210
+      patience_boost_s: 50
+  service_mode: dine_in
+- id: dishwasher
+  name: "Dishwasher"
+  behaviour: machine
+  capacity: 4
+  model: "models/appliances/a074_dishwasher_l1_tabletop_compact.glb"
+  process_icon: bubbles
+  attended: false
+  washes: true
+  core: false
+  tiers:
+    - level: 1
+      name: "Tabletop Compact Washer"
+      cost: 0
+      wash_s_per_plate: 4.0
+      plates_capacity: 2
+      plate_placement:
+        cavity: front_open
+        offset: [-0.113, 0.355, 0.12]
+        scale: 0.37
+        stack_step: 0.13
+        max_visible: 2
+        keep_door_open: true
+      auto_notify: false
+    - level: 2
+      name: "Under-Counter Dishwasher"
+      cost: 210
+      wash_s_per_plate: 3.0
+      plates_capacity: 4
+      plate_placement:
+        cavity: front_open
+        offset: [0.0, 0.145, 0.16]
+        scale: 0.46
+        stack_step: 0.15
+        max_visible: 4
+        keep_door_open: true
+      auto_notify: true
+    - level: 3
+      name: "Commercial Door-Type Washer"
+      cost: 670
+      wash_s_per_plate: 2.5
+      plates_capacity: 5
+      plate_placement:
+        cavity: top_open
+        offset: [0.0, 0.638, 0.02]
+        scale: 0.58
+        stack_step: 0.042
+        max_visible: 5
+        keep_door_open: true
+      auto_notify: true
+    - level: 4
+      name: "High-Temp Sanitizing Washer"
+      cost: 900
+      wash_s_per_plate: 1.5
+      plates_capacity: 8
+      plate_placement:
+        cavity: front_open
+        offset: [0.0, 0.145, 0.16]
+        scale: 0.44
+        stack_step: 0.09
+        max_visible: 8
+        keep_door_open: true
+      auto_notify: true
+    - level: 5
+      name: "Dual-Rack Conveyor Washer"
+      cost: 1590
+      wash_s_per_plate: 0.8
+      plates_capacity: 12
+      plate_placement:
+        cavity: top_open
+        offset: [0.0, 0.64, 0.16]
+        scale: 0.54
+        stack_step: 0.036
+        max_visible: 6
+      auto_notify: true
+    - level: 6
+      name: "Twin-Tank Rack Washer"
+      cost: 2110
+      wash_s_per_plate: 0.7
+      plates_capacity: 14
+      plate_placement:
+        cavity: top_open
+        offset: [0.0, 0.64, 0.06]
+        scale: 0.55
+        stack_step: 0.036
+        max_visible: 6
+      auto_notify: true
+    - level: 7
+      name: "Flight-Type Belt Washer"
+      cost: 2810
+      wash_s_per_plate: 0.6
+      plates_capacity: 16
+      plate_placement:
+        cavity: top_open
+        offset: [0.0, 0.64, 0.11]
+        scale: 0.54
+        stack_step: 0.036
+        max_visible: 7
+      auto_notify: true
+    - level: 8
+      name: "Steam Tunnel Washer"
+      cost: 3740
+      wash_s_per_plate: 0.5
+      plates_capacity: 18
+      plate_placement:
+        cavity: top_open
+        offset: [0.0, 0.64, 0.11]
+        scale: 0.54
+        stack_step: 0.036
+        max_visible: 7
+      auto_notify: true
+    - level: 9
+      name: "Continuous Multi-Stage Washer"
+      cost: 4970
+      wash_s_per_plate: 0.45
+      plates_capacity: 20
+      plate_placement:
+        cavity: top_open
+        offset: [0.0, 0.64, 0.11]
+        scale: 0.54
+        stack_step: 0.036
+        max_visible: 8
+      auto_notify: true
+    - level: 10
+      name: "Ultrasonic Automated Cleaning Suite"
+      cost: 6610
+      wash_s_per_plate: 0.4
+      plates_capacity: 24
+      plate_placement:
+        cavity: top_open
+        offset: [0.0, 0.46, 0.0]
+        scale: 0.6
+        stack_step: 0.034
+        max_visible: 8
+      auto_notify: true
+  service_mode: dine_in
+  sounds:
+    loop: sfx_loop_dishwasher
+    done: sfx_cook_done
+    done_pitch: 0
+- id: patty_crate
+  name: "Patty Crate"
+  behaviour: dispenser
+  capacity: 1
+  model: "models/appliances/a103_depot_patty_crate.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  items: [patty_raw]
+- id: ground_meat_bin
+  name: "Ground Meat Bin"
+  behaviour: dispenser
+  capacity: 1
+  model: "models/appliances/a104_depot_ground_meat_bin.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  items: [ground_beef]
+- id: poultry_crate
+  name: "Chicken Crate"
+  behaviour: dispenser
+  capacity: 1
+  model: "models/appliances/a105_depot_poultry_crate.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  items: [chicken_raw]
+- id: turkey_breast_crate
+  name: "Turkey Breast Crate"
+  behaviour: dispenser
+  capacity: 1
+  model: "models/appliances/a656_depot_turkey_breast.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  items: [turkey_breast]
+- id: whole_turkey_crate
+  name: "Whole Turkey Crate"
+  behaviour: dispenser
+  capacity: 1
+  model: "models/appliances/a657_depot_whole_turkey.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  items: [turkey_whole]
+- id: duck_crate
+  name: "Duck Crate"
+  behaviour: dispenser
+  capacity: 1
+  model: "models/appliances/a658_depot_duck.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  items: [duck_whole]
+- id: pork_rib_rack
+  name: "Pork Chop Tray"
+  behaviour: dispenser
+  capacity: 1
+  model: "models/appliances/a106_depot_pork_and_rib_rack.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  items: [pork_chop_raw]
+- id: rib_tray
+  name: "Rib Tray"
+  behaviour: dispenser
+  capacity: 1
+  model: "models/appliances/a659_depot_ribs.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  items: [ribs_raw]
+- id: bacon_tray
+  name: "Bacon Tray"
+  behaviour: dispenser
+  capacity: 1
+  model: "models/appliances/a660_depot_bacon.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  items: [bacon_raw]
+- id: ham_board
+  name: "Ham Board"
+  behaviour: dispenser
+  capacity: 1
+  model: "models/appliances/a661_depot_ham.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  items: [ham]
+- id: pork_shoulder_tray
+  name: "Pork Shoulder Tray"
+  behaviour: dispenser
+  capacity: 1
+  model: "models/appliances/a662_depot_pork_shoulder.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  items: [pork_shoulder]
+- id: sausage_bin
+  name: "Sausage Bin"
+  behaviour: dispenser
+  capacity: 1
+  model: "models/appliances/a107_depot_sausage_bin.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  items: [sausage_raw]
+- id: meatball_bin
+  name: "Meatball Bin"
+  behaviour: dispenser
+  capacity: 1
+  model: "models/appliances/a663_depot_meatball.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  items: [meatball_raw]
+- id: pepperoni_bin
+  name: "Pepperoni Bin"
+  behaviour: dispenser
+  capacity: 1
+  model: "models/appliances/a664_depot_pepperoni.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  items: [pepperoni_stick]
+- id: steak_roast_box
+  name: "Steak Box"
+  behaviour: dispenser
+  capacity: 1
+  model: "models/appliances/a108_depot_steak_and_roast_box.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  items: [steak_raw]
+- id: beef_strip_box
+  name: "Beef Strip Box"
+  behaviour: dispenser
+  capacity: 1
+  model: "models/appliances/a665_depot_beef_strips.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  items: [beef_strips]
+- id: tenderloin_box
+  name: "Tenderloin Box"
+  behaviour: dispenser
+  capacity: 1
+  model: "models/appliances/a666_depot_tenderloin.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  items: [tenderloin]
+- id: seafood_bin
+  name: "Shrimp Ice Bin"
+  behaviour: dispenser
+  capacity: 1
+  model: "models/appliances/a109_depot_seafood_and_shellfish_bin.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  items: [shrimp]
+- id: lobster_tank
+  name: "Lobster Tank"
+  behaviour: dispenser
+  capacity: 1
+  model: "models/appliances/a667_depot_lobster.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  items: [lobster]
+- id: mussel_bin
+  name: "Mussel Bin"
+  behaviour: dispenser
+  capacity: 1
+  model: "models/appliances/a668_depot_mussels.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  items: [mussels]
+- id: clam_bin
+  name: "Clam Bin"
+  behaviour: dispenser
+  capacity: 1
+  model: "models/appliances/a669_depot_clams.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  items: [clams]
+- id: oyster_bin
+  name: "Oyster Bin"
+  behaviour: dispenser
+  capacity: 1
+  model: "models/appliances/a670_depot_oysters.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  items: [oysters]
+- id: crab_leg_bin
+  name: "Crab Leg Bin"
+  behaviour: dispenser
+  capacity: 1
+  model: "models/appliances/a671_depot_crab_legs.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  items: [crab_legs]
+- id: fresh_fish_depot
+  name: "White Fish Counter"
+  behaviour: dispenser
+  capacity: 1
+  model: "models/appliances/a110_depot_fresh_fish.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  items: [white_fish]
+- id: salmon_counter
+  name: "Salmon Counter"
+  behaviour: dispenser
+  capacity: 1
+  model: "models/appliances/a672_depot_salmon.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  items: [salmon_fillet]
+- id: flour_sack
+  name: "Flour Sack & Grain Bin"
+  behaviour: dispenser
+  capacity: 1
+  model: "models/appliances/a111_depot_flour_sack_and_grain_bin.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  items: [flour]
+- id: bun_depot
+  name: "Bun Depot"
+  behaviour: dispenser
+  capacity: 1
+  model: "models/appliances/a112_depot_bun_and_roll.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  items: [bun]
+- id: hoagie_roll_depot
+  name: "Hoagie Roll Depot"
+  behaviour: dispenser
+  capacity: 1
+  model: "models/appliances/a673_depot_hoagie_roll.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  items: [hoagie_roll]
+- id: bread_sacks
+  name: "Sliced Bread Basket"
+  behaviour: dispenser
+  capacity: 1
+  model: "models/appliances/a113_depot_bread_basket.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  items: [bread_slice]
+- id: english_muffin_basket
+  name: "English Muffin Basket"
+  behaviour: dispenser
+  capacity: 1
+  model: "models/appliances/a674_depot_english_muffin.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  items: [english_muffin]
+- id: tortilla_box
+  name: "Tortilla & Wrap Box"
+  behaviour: dispenser
+  capacity: 1
+  model: "models/appliances/a114_depot_tortilla_box.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  items: [tortilla]
+- id: rice_noodle_sack
+  name: "Rice Sack"
+  behaviour: dispenser
+  capacity: 1
+  model: "models/appliances/a115_depot_rice_and_noodle_sack.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  items: [rice]
+- id: noodle_crate
+  name: "Noodle Crate"
+  behaviour: dispenser
+  capacity: 1
+  model: "models/appliances/a675_depot_noodles.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  items: [noodles]
+- id: pasta_bin
+  name: "Spaghetti Bin"
+  behaviour: dispenser
+  capacity: 1
+  model: "models/appliances/a116_depot_pasta_bin.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  items: [spaghetti_raw]
+- id: macaroni_bin
+  name: "Macaroni Bin"
+  behaviour: dispenser
+  capacity: 1
+  model: "models/appliances/a676_depot_macaroni.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  items: [macaroni_raw]
+- id: fettuccine_bin
+  name: "Fettuccine Bin"
+  behaviour: dispenser
+  capacity: 1
+  model: "models/appliances/a677_depot_fettuccine.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  items: [fettuccine_raw]
+- id: tomato_crate
+  name: "Tomato Crate"
+  behaviour: dispenser
+  capacity: 1
+  model: "models/appliances/a117_depot_tomato_crate.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  items: [tomato]
+- id: greens_box
+  name: "Lettuce Box"
+  behaviour: dispenser
+  capacity: 1
+  model: "models/appliances/a118_depot_lettuce_and_greens.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  items: [lettuce]
+- id: cabbage_box
+  name: "Cabbage Box"
+  behaviour: dispenser
+  capacity: 1
+  model: "models/appliances/a678_depot_cabbage.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  items: [cabbage]
+- id: spinach_box
+  name: "Spinach Box"
+  behaviour: dispenser
+  capacity: 1
+  model: "models/appliances/a679_depot_spinach.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  items: [spinach]
+- id: potato_sack
+  name: "Potato Sack"
+  behaviour: dispenser
+  capacity: 1
+  model: "models/appliances/a119_depot_potato_sack.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  items: [potato]
+- id: onion_carrot_basket
+  name: "Carrot Basket"
+  behaviour: dispenser
+  capacity: 1
+  model: "models/appliances/a120_depot_onion_and_carrot_basket.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  items: [carrot]
+- id: onion_basket
+  name: "Onion Basket"
+  behaviour: dispenser
+  capacity: 1
+  model: "models/appliances/a680_depot_onion.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  items: [onion]
+- id: veggie_pepper_bin
+  name: "Mushroom Crate"
+  behaviour: dispenser
+  capacity: 1
+  model: "models/appliances/a121_depot_veggie_and_pepper_bin.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  items: [mushroom]
+- id: jalapeno_crate
+  name: "Jalapeno Crate"
+  behaviour: dispenser
+  capacity: 1
+  model: "models/appliances/a681_depot_jalapeno.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  items: [jalapeno]
+- id: kernel_corn_crate
+  name: "Sweetcorn Crate"
+  behaviour: dispenser
+  capacity: 1
+  model: "models/appliances/a682_depot_corn_kernels.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  items: [corn]
+- id: broccoli_crate
+  name: "Broccoli Crate"
+  behaviour: dispenser
+  capacity: 1
+  model: "models/appliances/a683_depot_broccoli.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  items: [broccoli]
+- id: pickle_barrel
+  name: "Pickle Barrel"
+  behaviour: dispenser
+  capacity: 1
+  model: "models/appliances/a684_depot_pickles.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  items: [pickles]
+- id: corn_crate
+  name: "Corn Crate"
+  behaviour: dispenser
+  capacity: 1
+  model: "models/appliances/a567_depot_corn_crate.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  items: [corn_cob]
+- id: fruit_basket
+  name: "Berry Basket"
+  behaviour: dispenser
+  capacity: 1
+  model: "models/appliances/a122_depot_fruit_and_berry_basket.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  items: [berries]
+- id: lemon_basket
+  name: "Lemon Basket"
+  behaviour: dispenser
+  capacity: 1
+  model: "models/appliances/a685_depot_lemon.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  items: [lemon]
+- id: lime_basket
+  name: "Lime Basket"
+  behaviour: dispenser
+  capacity: 1
+  model: "models/appliances/a686_depot_lime.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  items: [lime]
+- id: melon_crate
+  name: "Melon Crate"
+  behaviour: dispenser
+  capacity: 1
+  model: "models/appliances/a687_depot_melon.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  items: [melon]
+- id: cranberry_basket
+  name: "Cranberry Basket"
+  behaviour: dispenser
+  capacity: 1
+  model: "models/appliances/a688_depot_cranberries.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  items: [cranberries]
+- id: cheese_rack
+  name: "Cheese Slice Rack"
+  behaviour: dispenser
+  capacity: 1
+  model: "models/appliances/a123_depot_cheese_rack.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  items: [cheddar_sliced]
+- id: cheddar_block_rack
+  name: "Cheddar Block Rack"
+  behaviour: dispenser
+  capacity: 1
+  model: "models/appliances/a689_depot_cheddar_block.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  items: [cheddar]
+- id: mozzarella_tub
+  name: "Mozzarella Tub"
+  behaviour: dispenser
+  capacity: 1
+  model: "models/appliances/a690_depot_mozzarella.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  items: [mozzarella]
+- id: parmesan_shelf
+  name: "Parmesan Shelf"
+  behaviour: dispenser
+  capacity: 1
+  model: "models/appliances/a691_depot_parmesan.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  items: [parmesan]
+- id: egg_butter_station
+  name: "Egg Station"
+  behaviour: dispenser
+  capacity: 1
+  model: "models/appliances/a124_depot_egg_and_butter.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  items: [egg]
+- id: condiment_rack
+  name: "Marinara Shelf"
+  behaviour: dispenser
+  capacity: 1
+  model: "models/appliances/a125_depot_condiment_rack.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  items: [marinara]
+- id: mustard_shelf
+  name: "Mustard Shelf"
+  behaviour: dispenser
+  capacity: 1
+  model: "models/appliances/a692_depot_mustard.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  items: [mustard]
+- id: ketchup_shelf
+  name: "Ketchup Shelf"
+  behaviour: dispenser
+  capacity: 1
+  model: "models/appliances/a693_depot_ketchup.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  items: [ketchup]
+- id: bowl_rack
+  name: "Bowl Rack"
+  behaviour: dispenser
+  capacity: 1
+  model: "models/appliances/a1301_depot_bowl_rack.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  items: [soup_bowl]
+- id: cocktail_sauce_shelf
+  name: "Cocktail Sauce Shelf"
+  behaviour: dispenser
+  capacity: 1
+  model: "models/appliances/a1300_depot_cocktail_sauce.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  items: [cocktail_sauce]
+- id: bbq_sauce_shelf
+  name: "BBQ Sauce Shelf"
+  behaviour: dispenser
+  capacity: 1
+  model: "models/appliances/a694_depot_bbq_sauce.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  items: [bbq_sauce]
+- id: soy_sauce_shelf
+  name: "Soy Sauce Shelf"
+  behaviour: dispenser
+  capacity: 1
+  model: "models/appliances/a695_depot_soy_sauce.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  items: [soy_sauce]
+- id: teriyaki_shelf
+  name: "Teriyaki Shelf"
+  behaviour: dispenser
+  capacity: 1
+  model: "models/appliances/a696_depot_teriyaki.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  items: [teriyaki_sauce]
+- id: hollandaise_pot
+  name: "Hollandaise Pot"
+  behaviour: dispenser
+  capacity: 1
+  model: "models/appliances/a697_depot_hollandaise.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  items: [hollandaise]
+- id: gravy_pot
+  name: "Gravy Pot"
+  behaviour: dispenser
+  capacity: 1
+  model: "models/appliances/a698_depot_gravy.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  items: [gravy]
+- id: spice_rub_pot
+  name: "Spice Rub Pot"
+  behaviour: dispenser
+  capacity: 1
+  model: "models/appliances/a699_depot_spice_rub.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  items: [spice_rub]
+- id: syrup_shelf
+  name: "Syrup Shelf"
+  behaviour: dispenser
+  capacity: 1
+  model: "models/appliances/a700_depot_syrup.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  items: [syrup]
+- id: broth_cream_jugs
+  name: "Broth Pot Stand"
+  behaviour: dispenser
+  capacity: 1
+  model: "models/appliances/a126_depot_broth_and_cream_jugs.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  items: [broth]
+- id: cream_jug_stand
+  name: "Cream Jug Stand"
+  behaviour: dispenser
+  capacity: 1
+  model: "models/appliances/a701_depot_cream.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  items: [cream]
+- id: batter_tub
+  name: "Fry Batter Tub"
+  behaviour: dispenser
+  capacity: 1
+  model: "models/appliances/a127_depot_batter_and_frosting_tub.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  items: [fry_batter]
+- id: cake_batter_tub
+  name: "Cake Batter Tub"
+  behaviour: dispenser
+  capacity: 1
+  model: "models/appliances/a702_depot_cake_batter.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  items: [cake_batter]
+- id: cupcake_batter_tub
+  name: "Cupcake Batter Tub"
+  behaviour: dispenser
+  capacity: 1
+  model: "models/appliances/a703_depot_cupcake_batter.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  items: [cupcake_batter]
+- id: pancake_batter_tub
+  name: "Pancake Batter Tub"
+  behaviour: dispenser
+  capacity: 1
+  model: "models/appliances/a704_depot_pancake_batter.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  items: [pancake_batter]
+- id: framed_painting_small
+  name: "Framed Painting"
+  behaviour: decoration
+  capacity: 1
+  model: "models/appliances/d505_framed_painting_small.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  placement: wall
+  footprint: [1, 1]
+  patience_pct: 2
+  price: 150
+  display_scale: 1.15
+- id: framed_painting_large
+  name: "Seaside Painting"
+  behaviour: decoration
+  capacity: 1
+  model: "models/appliances/d506_framed_painting_large.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  placement: wall
+  footprint: [2, 1]
+  patience_pct: 4
+  price: 320
+- id: wall_clock
+  name: "Wall Clock"
+  behaviour: decoration
+  capacity: 1
+  model: "models/appliances/d507_wall_clock.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  placement: wall
+  footprint: [1, 1]
+  patience_pct: 2
+  price: 140
+  display_scale: 1.2
+- id: specials_chalkboard
+  name: "Specials Chalkboard"
+  behaviour: decoration
+  capacity: 1
+  model: "models/appliances/d508_specials_chalkboard.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  placement: wall
+  footprint: [1, 1]
+  patience_pct: 2
+  price: 160
+- id: decorative_plate_trio
+  name: "Plate Trio"
+  behaviour: decoration
+  capacity: 1
+  model: "models/appliances/d509_decorative_plate_trio.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  placement: wall
+  footprint: [1, 1]
+  patience_pct: 2
+  price: 170
+- id: hanging_ivy_planter
+  name: "Hanging Ivy"
+  behaviour: decoration
+  capacity: 1
+  model: "models/appliances/d510_hanging_ivy_planter.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  placement: wall
+  footprint: [1, 1]
+  patience_pct: 3
+  price: 220
+- id: gilded_mirror
+  name: "Gilded Mirror"
+  behaviour: decoration
+  capacity: 1
+  model: "models/appliances/d511_gilded_mirror.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  placement: wall
+  footprint: [1, 1]
+  patience_pct: 3
+  price: 260
+  display_scale: 1.1
+- id: neon_heart_sign
+  name: "Neon Heart"
+  behaviour: decoration
+  capacity: 1
+  model: "models/appliances/d512_neon_heart_sign.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  placement: wall
+  footprint: [1, 1]
+  patience_pct: 3
+  price: 280
+  display_scale: 1.2
+  animation: neon_pulse
+- id: flower_vase
+  name: "Flower Vase"
+  behaviour: decoration
+  capacity: 1
+  model: "models/appliances/d513_flower_vase.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  placement: surface
+  patience_pct: 1
+  price: 80
+  display_scale: 1.35
+- id: candle_trio
+  name: "Candle Trio"
+  behaviour: decoration
+  capacity: 1
+  model: "models/appliances/d514_candle_trio.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  placement: surface
+  patience_pct: 1
+  price: 90
+  display_scale: 1.4
+  animation: candle_flicker
+- id: bonsai_tree
+  name: "Bonsai Tree"
+  behaviour: decoration
+  capacity: 1
+  model: "models/appliances/d515_bonsai_tree.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  placement: surface
+  patience_pct: 2
+  price: 150
+  display_scale: 1.4
+- id: succulent_pot
+  name: "Succulent Pot"
+  behaviour: decoration
+  capacity: 1
+  model: "models/appliances/d516_succulent_pot.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  placement: surface
+  patience_pct: 1
+  price: 70
+  display_scale: 1.45
+- id: waving_cat_figurine
+  name: "Lucky Cat"
+  behaviour: decoration
+  capacity: 1
+  model: "models/appliances/d517_waving_cat_figurine.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  placement: surface
+  patience_pct: 2
+  price: 120
+  display_scale: 1.4
+  animation: paw_wave
+- id: wax_fruit_bowl
+  name: "Fruit Bowl"
+  behaviour: decoration
+  capacity: 1
+  model: "models/appliances/d518_wax_fruit_bowl.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  placement: surface
+  patience_pct: 1
+  price: 90
+  display_scale: 1.4
+- id: snow_globe
+  name: "Snow Globe"
+  behaviour: decoration
+  capacity: 1
+  model: "models/appliances/d519_snow_globe.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  placement: surface
+  patience_pct: 2
+  price: 140
+  display_scale: 1.35
+- id: table_lamp
+  name: "Table Lamp"
+  behaviour: decoration
+  capacity: 1
+  model: "models/appliances/d520_table_lamp.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  placement: surface
+  patience_pct: 2
+  price: 130
+  display_scale: 1.35
+  animation: lamp_glow
+- id: potted_plant
+  name: "Potted Plant"
+  behaviour: decoration
+  capacity: 1
+  model: "models/appliances/d521_potted_plant.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  placement: tile
+  patience_pct: 3
+  price: 200
+- id: potted_palm
+  name: "Potted Palm"
+  behaviour: decoration
+  capacity: 1
+  model: "models/appliances/d522_potted_palm.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  placement: tile
+  patience_pct: 3
+  price: 240
+- id: chef_statue
+  name: "Chef Statue"
+  behaviour: decoration
+  capacity: 1
+  model: "models/appliances/d523_chef_statue.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  placement: tile
+  patience_pct: 5
+  price: 420
+  display_scale: 1.1
+- id: gumball_machine
+  name: "Gumball Machine"
+  behaviour: decoration
+  capacity: 1
+  model: "models/appliances/d524_gumball_machine.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  placement: tile
+  patience_pct: 3
+  price: 260
+  display_scale: 1.12
+- id: barrel_planter
+  name: "Barrel Planter"
+  behaviour: decoration
+  capacity: 1
+  model: "models/appliances/d525_barrel_planter.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  placement: tile
+  patience_pct: 4
+  price: 300
+- id: floor_lamp
+  name: "Floor Lamp"
+  behaviour: decoration
+  capacity: 1
+  model: "models/appliances/d526_floor_lamp.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  placement: tile
+  patience_pct: 3
+  price: 220
+  animation: lamp_glow
+- id: cookbook_shelf
+  name: "Cookbook Shelf"
+  behaviour: decoration
+  capacity: 1
+  model: "models/appliances/d527_cookbook_shelf.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  placement: tile
+  patience_pct: 4
+  price: 340
+- id: topiary_tree
+  name: "Topiary Tree"
+  behaviour: decoration
+  capacity: 1
+  model: "models/appliances/d528_topiary_tree.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  placement: tile
+  patience_pct: 4
+  price: 320
+- id: aquarium
+  name: "Aquarium"
+  behaviour: decoration
+  capacity: 1
+  model: "models/appliances/d529_aquarium.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  placement: multi
+  footprint: [2, 1]
+  patience_pct: 8
+  price: 800
+  animation: tank_shimmer
+- id: upright_piano
+  name: "Upright Piano"
+  behaviour: decoration
+  capacity: 1
+  model: "models/appliances/d530_upright_piano.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  placement: multi
+  footprint: [2, 1]
+  patience_pct: 8
+  price: 850
+  display_scale: 1.15
+  particles: music_notes
+  instrument:
+    part: piano
+    pose: keys
+    seat: [0.0, 0.42]
+    seat_turn: 180
+    seat_h: 0.34
+- id: electric_guitar
+  name: "Electric Guitar"
+  behaviour: decoration
+  capacity: 1
+  model: "models/appliances/d801_electric_guitar.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  placement: tile
+  patience_pct: 5
+  price: 480
+  particles: music_notes
+  instrument:
+    part: electric_guitar
+    pose: guitar
+    seat: [0.0, 0.28]
+- id: classical_guitar
+  name: "Classical Guitar"
+  behaviour: decoration
+  capacity: 1
+  model: "models/appliances/d802_classical_guitar.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  placement: tile
+  patience_pct: 4
+  price: 380
+  particles: music_notes
+  instrument:
+    part: classical_guitar
+    pose: guitar
+    seat: [0.0, 0.28]
+- id: bass_guitar
+  name: "Bass Guitar"
+  behaviour: decoration
+  capacity: 1
+  model: "models/appliances/d803_bass_guitar.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  placement: tile
+  patience_pct: 5
+  price: 440
+  particles: music_notes
+  instrument:
+    part: bass_guitar
+    pose: bass
+    seat: [0.0, 0.28]
+- id: double_bass
+  name: "Double Bass"
+  behaviour: decoration
+  capacity: 1
+  model: "models/appliances/d804_double_bass.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  placement: tile
+  patience_pct: 6
+  price: 520
+  particles: music_notes
+  instrument:
+    part: double_bass
+    pose: upright_bass
+    seat: [0.0, 0.3]
+- id: cello
+  name: "Cello"
+  behaviour: decoration
+  capacity: 1
+  model: "models/appliances/d805_cello.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  placement: tile
+  patience_pct: 5
+  price: 500
+  particles: music_notes
+  instrument:
+    part: cello
+    pose: cello
+    seat: [0.0, -0.02]
+    seat_h: 0.2
+- id: violin
+  name: "Violin"
+  behaviour: decoration
+  capacity: 1
+  model: "models/appliances/d806_violin.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  placement: tile
+  patience_pct: 4
+  price: 400
+  particles: music_notes
+  instrument:
+    part: violin
+    pose: violin
+    seat: [0.0, 0.3]
+- id: trumpet
+  name: "Trumpet"
+  behaviour: decoration
+  capacity: 1
+  model: "models/appliances/d807_trumpet.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  placement: tile
+  patience_pct: 4
+  price: 360
+  particles: music_notes
+  instrument:
+    part: trumpet
+    pose: horn
+    seat: [0.0, 0.28]
+- id: saxophone
+  name: "Saxophone"
+  behaviour: decoration
+  capacity: 1
+  model: "models/appliances/d808_saxophone.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  placement: tile
+  patience_pct: 5
+  price: 460
+  particles: music_notes
+  instrument:
+    part: saxophone
+    pose: horn
+    seat: [0.0, 0.3]
+- id: microphone_stand
+  name: "Microphone Stand"
+  behaviour: decoration
+  capacity: 1
+  model: "models/appliances/d809_microphone_stand.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  placement: tile
+  patience_pct: 3
+  price: 260
+  particles: music_notes
+  instrument:
+    part: vocals
+    pose: mic
+    seat: [0.0, -0.16]
+- id: drum_kit
+  name: "Drum Kit"
+  behaviour: decoration
+  capacity: 1
+  model: "models/appliances/d810_drum_kit.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  placement: multi
+  footprint: [2, 1]
+  patience_pct: 9
+  price: 950
+  particles: music_notes
+  instrument:
+    part: drums
+    pose: drums
+    seat: [0.0, -0.2]
+    seat_h: 0.3
+- id: percussion_pads
+  name: "Percussion Pads"
+  behaviour: decoration
+  capacity: 1
+  model: "models/appliances/d811_percussion_pads.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  placement: tile
+  patience_pct: 5
+  price: 420
+  particles: music_notes
+  instrument:
+    part: pads
+    pose: pads
+    seat: [0.0, -0.2]
+- id: stone_fountain
+  name: "Stone Fountain"
+  behaviour: decoration
+  capacity: 1
+  model: "models/appliances/d531_stone_fountain.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  placement: multi
+  footprint: [2, 2]
+  patience_pct: 12
+  price: 1400
+  animation: water_shimmer
+- id: retro_radio
+  name: "Retro Radio"
+  behaviour: decoration
+  capacity: 1
+  model: "models/appliances/d532_retro_radio.glb"
+  particles: music_notes
+  core: false
+  tiers: 1
+  service_mode: both
+  placement: surface
+  patience_pct: 5
+  price: 300
+  display_scale: 1.65
+  animation: bounce_music
+  switch_s: 60
+  process_icon: music
+  sounds:
+    start: sfx_ui_toggle
+    loop: sfx_loop_radio
+- id: crt_television
+  name: "CRT Television"
+  behaviour: decoration
+  capacity: 1
+  model: "models/appliances/d533_crt_television.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  placement: tile
+  patience_pct: 7
+  price: 550
+  display_scale: 1.12
+  animation: tv_screen
+  switch_s: 60
+  process_icon: tv
+  sounds:
+    start: sfx_ui_toggle
+    loop: sfx_loop_tv
+- id: jukebox
+  name: "Jukebox"
+  behaviour: decoration
+  capacity: 1
+  model: "models/appliances/d534_jukebox.glb"
+  particles: music_notes
+  core: false
+  tiers: 1
+  service_mode: both
+  placement: tile
+  patience_pct: 9
+  price: 750
+  display_scale: 1.1
+  animation: groove_glow
+  switch_s: 60
+  process_icon: music
+  sounds:
+    start: sfx_ui_toggle
+    loop: sfx_loop_jukebox
+- id: red_silk_lantern
+  name: "Red Silk Lantern"
+  behaviour: decoration
+  capacity: 1
+  model: "models/appliances/d586_red_silk_lantern.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  placement: wall
+  footprint: [1, 1]
+  patience_pct: 3
+  price: 240
+- id: porcelain_ginger_jar
+  name: "Porcelain Ginger Jar"
+  behaviour: decoration
+  capacity: 1
+  model: "models/appliances/d587_porcelain_ginger_jar.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  placement: tile
+  patience_pct: 5
+  price: 380
+  display_scale: 1.05
+- id: lucky_bamboo
+  name: "Lucky Bamboo"
+  behaviour: decoration
+  capacity: 1
+  model: "models/appliances/d588_lucky_bamboo.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  placement: surface
+  patience_pct: 2
+  price: 130
+  display_scale: 1.4
+- id: folding_fan
+  name: "Folding Fan"
+  behaviour: decoration
+  capacity: 1
+  model: "models/appliances/d589_folding_fan.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  placement: wall
+  footprint: [1, 1]
+  patience_pct: 3
+  price: 220
+- id: clay_teapot_set
+  name: "Clay Teapot Set"
+  behaviour: decoration
+  capacity: 1
+  model: "models/appliances/d590_clay_teapot_set.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  placement: surface
+  patience_pct: 2
+  price: 140
+  display_scale: 1.4
+- id: brass_hanging_lantern
+  name: "Brass Hanging Lantern"
+  behaviour: decoration
+  capacity: 1
+  model: "models/appliances/d591_brass_hanging_lantern.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  placement: wall
+  footprint: [1, 1]
+  patience_pct: 3
+  price: 250
+- id: painted_elephant
+  name: "Painted Elephant"
+  behaviour: decoration
+  capacity: 1
+  model: "models/appliances/d592_painted_elephant.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  placement: tile
+  patience_pct: 5
+  price: 440
+  display_scale: 1.1
+- id: diya_lamp_tray
+  name: "Diya Lamp Tray"
+  behaviour: decoration
+  capacity: 1
+  model: "models/appliances/d593_diya_lamp_tray.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  placement: surface
+  patience_pct: 2
+  price: 150
+  display_scale: 1.4
+- id: jharokha_mirror
+  name: "Jharokha Mirror"
+  behaviour: decoration
+  capacity: 1
+  model: "models/appliances/d594_jharokha_mirror.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  placement: wall
+  footprint: [1, 1]
+  patience_pct: 3
+  price: 270
+- id: brass_urn_marigolds
+  name: "Brass Urn with Marigolds"
+  behaviour: decoration
+  capacity: 1
+  model: "models/appliances/d595_brass_urn_marigolds.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  placement: tile
+  patience_pct: 4
+  price: 360
+- id: stone_garden_lantern
+  name: "Stone Garden Lantern"
+  behaviour: decoration
+  capacity: 1
+  model: "models/appliances/d596_stone_garden_lantern.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  placement: tile
+  patience_pct: 5
+  price: 400
+  display_scale: 1.05
+- id: kokeshi_dolls
+  name: "Kokeshi Dolls"
+  behaviour: decoration
+  capacity: 1
+  model: "models/appliances/d597_kokeshi_dolls.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  placement: surface
+  patience_pct: 2
+  price: 130
+  display_scale: 1.4
+- id: hanging_scroll
+  name: "Hanging Scroll"
+  behaviour: decoration
+  capacity: 1
+  model: "models/appliances/d598_hanging_scroll.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  placement: wall
+  footprint: [1, 1]
+  patience_pct: 3
+  price: 230
+- id: bamboo_water_basin
+  name: "Bamboo Water Basin"
+  behaviour: decoration
+  capacity: 1
+  model: "models/appliances/d599_bamboo_water_basin.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  placement: tile
+  patience_pct: 4
+  price: 380
+- id: paper_umbrella
+  name: "Paper Umbrella"
+  behaviour: decoration
+  capacity: 1
+  model: "models/appliances/d600_paper_umbrella.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  placement: wall
+  footprint: [1, 1]
+  patience_pct: 3
+  price: 240
+- id: wine_barrel_bottles
+  name: "Wine Barrel"
+  behaviour: decoration
+  capacity: 1
+  model: "models/appliances/d601_wine_barrel_bottles.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  placement: tile
+  patience_pct: 4
+  price: 340
+- id: copper_pot_rail
+  name: "Copper Pot Rail"
+  behaviour: decoration
+  capacity: 1
+  model: "models/appliances/d602_copper_pot_rail.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  placement: wall
+  footprint: [1, 1]
+  patience_pct: 3
+  price: 260
+- id: chianti_candle
+  name: "Chianti Candle"
+  behaviour: decoration
+  capacity: 1
+  model: "models/appliances/d603_chianti_candle.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  placement: surface
+  patience_pct: 2
+  price: 120
+  display_scale: 1.4
+- id: olive_tree
+  name: "Olive Tree"
+  behaviour: decoration
+  capacity: 1
+  model: "models/appliances/d604_olive_tree.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  placement: tile
+  patience_pct: 4
+  price: 320
+- id: hanging_cutting_boards
+  name: "Hanging Cutting Boards"
+  behaviour: decoration
+  capacity: 1
+  model: "models/appliances/d605_hanging_cutting_boards.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  placement: wall
+  footprint: [1, 1]
+  patience_pct: 2
+  price: 200
+- id: saguaro_talavera
+  name: "Saguaro in Talavera Pot"
+  behaviour: decoration
+  capacity: 1
+  model: "models/appliances/d606_saguaro_talavera.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  placement: tile
+  patience_pct: 4
+  price: 330
+- id: wall_sombrero
+  name: "Wall Sombrero"
+  behaviour: decoration
+  capacity: 1
+  model: "models/appliances/d607_wall_sombrero.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  placement: wall
+  footprint: [1, 1]
+  patience_pct: 3
+  price: 220
+- id: molcajete_guacamole
+  name: "Molcajete"
+  behaviour: decoration
+  capacity: 1
+  model: "models/appliances/d608_molcajete_guacamole.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  placement: surface
+  patience_pct: 2
+  price: 130
+  display_scale: 1.4
+- id: tin_sun_face
+  name: "Tin Sun"
+  behaviour: decoration
+  capacity: 1
+  model: "models/appliances/d609_tin_sun_face.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  placement: wall
+  footprint: [1, 1]
+  patience_pct: 3
+  price: 250
+- id: clay_pot_stack
+  name: "Clay Pot Stack"
+  behaviour: decoration
+  capacity: 1
+  model: "models/appliances/d610_clay_pot_stack.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  placement: tile
+  patience_pct: 4
+  price: 320
+- id: moroccan_floor_lantern
+  name: "Moroccan Floor Lantern"
+  behaviour: decoration
+  capacity: 1
+  model: "models/appliances/d611_moroccan_floor_lantern.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  placement: tile
+  patience_pct: 5
+  price: 380
+  display_scale: 1.05
+- id: tagine_pot
+  name: "Tagine"
+  behaviour: decoration
+  capacity: 1
+  model: "models/appliances/d612_tagine_pot.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  placement: surface
+  patience_pct: 2
+  price: 140
+  display_scale: 1.4
+- id: zellij_wall_plate
+  name: "Zellij Wall Plate"
+  behaviour: decoration
+  capacity: 1
+  model: "models/appliances/d613_zellij_wall_plate.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  placement: wall
+  footprint: [1, 1]
+  patience_pct: 3
+  price: 240
+- id: leather_poufs
+  name: "Leather Poufs"
+  behaviour: decoration
+  capacity: 1
+  model: "models/appliances/d614_leather_poufs.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  placement: tile
+  patience_pct: 4
+  price: 340
+- id: mint_tea_set
+  name: "Mint Tea Set"
+  behaviour: decoration
+  capacity: 1
+  model: "models/appliances/d615_mint_tea_set.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  placement: surface
+  patience_pct: 2
+  price: 150
+  display_scale: 1.4
+- id: lanna_paper_lantern
+  name: "Lanna Paper Lantern"
+  behaviour: decoration
+  capacity: 1
+  model: "models/appliances/d616_lanna_paper_lantern.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  placement: wall
+  footprint: [1, 1]
+  patience_pct: 3
+  price: 250
+- id: spirit_house
+  name: "Spirit House"
+  behaviour: decoration
+  capacity: 1
+  model: "models/appliances/d617_spirit_house.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  placement: tile
+  patience_pct: 5
+  price: 450
+  display_scale: 1.05
+- id: lotus_bowl
+  name: "Lotus Bowl"
+  behaviour: decoration
+  capacity: 1
+  model: "models/appliances/d618_lotus_bowl.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  placement: surface
+  patience_pct: 2
+  price: 140
+  display_scale: 1.35
+- id: woven_rattan_trays
+  name: "Woven Rattan Trays"
+  behaviour: decoration
+  capacity: 1
+  model: "models/appliances/d619_woven_rattan_trays.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  placement: wall
+  footprint: [1, 1]
+  patience_pct: 3
+  price: 210
+- id: temple_gong
+  name: "Temple Gong"
+  behaviour: decoration
+  capacity: 1
+  model: "models/appliances/d620_temple_gong.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  placement: tile
+  patience_pct: 5
+  price: 420
+  display_scale: 1.05
+- id: eiffel_tower_model
+  name: "Eiffel Tower Model"
+  behaviour: decoration
+  capacity: 1
+  model: "models/appliances/d621_eiffel_tower_model.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  placement: tile
+  patience_pct: 5
+  price: 420
+  display_scale: 1.05
+- id: baguette_wall_basket
+  name: "Baguette Basket"
+  behaviour: decoration
+  capacity: 1
+  model: "models/appliances/d622_baguette_wall_basket.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  placement: wall
+  footprint: [1, 1]
+  patience_pct: 3
+  price: 220
+- id: macaron_tower
+  name: "Macaron Tower"
+  behaviour: decoration
+  capacity: 1
+  model: "models/appliances/d623_macaron_tower.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  placement: surface
+  patience_pct: 2
+  price: 150
+  display_scale: 1.4
+- id: paris_street_lamp
+  name: "Paris Street Lamp"
+  behaviour: decoration
+  capacity: 1
+  model: "models/appliances/d624_paris_street_lamp.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  placement: tile
+  patience_pct: 4
+  price: 360
+- id: cheese_cloche
+  name: "Cheese Cloche"
+  behaviour: decoration
+  capacity: 1
+  model: "models/appliances/d625_cheese_cloche.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  placement: surface
+  patience_pct: 2
+  price: 140
+  display_scale: 1.4
+- id: retro_gas_pump
+  name: "Retro Gas Pump"
+  behaviour: decoration
+  capacity: 1
+  model: "models/appliances/d626_retro_gas_pump.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  placement: tile
+  patience_pct: 5
+  price: 420
+  display_scale: 1.05
+- id: vinyl_records
+  name: "Vinyl Records"
+  behaviour: decoration
+  capacity: 1
+  model: "models/appliances/d627_vinyl_records.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  placement: wall
+  footprint: [1, 1]
+  patience_pct: 3
+  price: 230
+- id: strawberry_milkshake
+  name: "Giant Milkshake"
+  behaviour: decoration
+  capacity: 1
+  model: "models/appliances/d628_strawberry_milkshake.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  placement: surface
+  patience_pct: 2
+  price: 130
+  display_scale: 1.4
+- id: popcorn_cart
+  name: "Popcorn Cart"
+  behaviour: decoration
+  capacity: 1
+  model: "models/appliances/d629_popcorn_cart.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  placement: tile
+  patience_pct: 5
+  price: 400
+  display_scale: 1.05
+- id: neon_milkshake_sign
+  name: "Neon Milkshake Sign"
+  behaviour: decoration
+  capacity: 1
+  model: "models/appliances/d630_neon_milkshake_sign.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  placement: wall
+  footprint: [1, 1]
+  patience_pct: 3
+  price: 280
+  display_scale: 1.15
+- id: jamon_stand
+  name: "Jamón Stand"
+  behaviour: decoration
+  capacity: 1
+  model: "models/appliances/d631_jamon_stand.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  placement: surface
+  patience_pct: 2
+  price: 150
+  display_scale: 1.4
+- id: azulejo_tile_panel
+  name: "Azulejo Tile Panel"
+  behaviour: decoration
+  capacity: 1
+  model: "models/appliances/d632_azulejo_tile_panel.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  placement: wall
+  footprint: [1, 1]
+  patience_pct: 3
+  price: 250
+- id: seville_orange_tree
+  name: "Seville Orange Tree"
+  behaviour: decoration
+  capacity: 1
+  model: "models/appliances/d633_seville_orange_tree.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  placement: tile
+  patience_pct: 4
+  price: 340
+- id: botijo_and_olives
+  name: "Botijo and Olives"
+  behaviour: decoration
+  capacity: 1
+  model: "models/appliances/d634_botijo_and_olives.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  placement: surface
+  patience_pct: 2
+  price: 130
+  display_scale: 1.4
+- id: geranium_wall_pots
+  name: "Geranium Wall Pots"
+  behaviour: decoration
+  capacity: 1
+  model: "models/appliances/d635_geranium_wall_pots.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  placement: wall
+  footprint: [1, 1]
+  patience_pct: 3
+  price: 260
+- id: floor_rug_square_checker_mint
+  name: "Mint Checker Square Rug"
+  behaviour: decoration
+  capacity: 1
+  model: "models/appliances/floor_rug_square_checker_mint.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  placement: rug
+  footprint: [2, 2]
+  patience_pct: 0
+  price: 100
+- id: floor_rug_square_sunset_arcs
+  name: "Sunset Arcs Square Rug"
+  behaviour: decoration
+  capacity: 1
+  model: "models/appliances/floor_rug_square_sunset_arcs.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  placement: rug
+  footprint: [2, 2]
+  patience_pct: 0
+  price: 100
+- id: floor_rug_square_blue_compass
+  name: "Blue Compass Square Rug"
+  behaviour: decoration
+  capacity: 1
+  model: "models/appliances/floor_rug_square_blue_compass.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  placement: rug
+  footprint: [2, 2]
+  patience_pct: 0
+  price: 100
+- id: floor_rug_oval_checker_mint
+  name: "Mint Checker Oval Rug"
+  behaviour: decoration
+  capacity: 1
+  model: "models/appliances/floor_rug_oval_checker_mint.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  placement: rug
+  footprint: [3, 2]
+  patience_pct: 0
+  price: 100
+- id: floor_rug_oval_sunset_arcs
+  name: "Sunset Arcs Oval Rug"
+  behaviour: decoration
+  capacity: 1
+  model: "models/appliances/floor_rug_oval_sunset_arcs.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  placement: rug
+  footprint: [3, 2]
+  patience_pct: 0
+  price: 100
+- id: floor_rug_oval_blue_compass
+  name: "Blue Compass Oval Rug"
+  behaviour: decoration
+  capacity: 1
+  model: "models/appliances/floor_rug_oval_blue_compass.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  placement: rug
+  footprint: [3, 2]
+  patience_pct: 0
+  price: 100
+- id: floor_rug_rectangle_checker_mint
+  name: "Mint Checker Rectangle Rug"
+  behaviour: decoration
+  capacity: 1
+  model: "models/appliances/floor_rug_rectangle_checker_mint.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  placement: rug
+  footprint: [2, 3]
+  patience_pct: 0
+  price: 100
+- id: floor_rug_rectangle_sunset_arcs
+  name: "Sunset Arcs Rectangle Rug"
+  behaviour: decoration
+  capacity: 1
+  model: "models/appliances/floor_rug_rectangle_sunset_arcs.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  placement: rug
+  footprint: [2, 3]
+  patience_pct: 0
+  price: 100
+- id: floor_rug_rectangle_blue_compass
+  name: "Blue Compass Rectangle Rug"
+  behaviour: decoration
+  capacity: 1
+  model: "models/appliances/floor_rug_rectangle_blue_compass.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  placement: rug
+  footprint: [2, 3]
+  patience_pct: 0
+  price: 100
+- id: floor_rug_circle_checker_mint
+  name: "Mint Checker Circle Rug"
+  behaviour: decoration
+  capacity: 1
+  model: "models/appliances/floor_rug_circle_checker_mint.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  placement: rug
+  footprint: [3, 3]
+  patience_pct: 0
+  price: 100
+- id: floor_rug_circle_sunset_arcs
+  name: "Sunset Arcs Circle Rug"
+  behaviour: decoration
+  capacity: 1
+  model: "models/appliances/floor_rug_circle_sunset_arcs.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  placement: rug
+  footprint: [3, 3]
+  patience_pct: 0
+  price: 100
+- id: floor_rug_circle_blue_compass
+  name: "Blue Compass Circle Rug"
+  behaviour: decoration
+  capacity: 1
+  model: "models/appliances/floor_rug_circle_blue_compass.glb"
+  core: false
+  tiers: 1
+  service_mode: both
+  placement: rug
+  footprint: [3, 3]
+  patience_pct: 0
+  price: 100
+- id: box_depot
+  name: "Box Depot"
+  behaviour: dispenser
+  capacity: 1
+  model: "models/appliances/a715_box_depot.glb"
+  core: false
+  service_mode: factory
+  tiers: 1
+  items: [shipping_carton]
+- id: food_launcher
+  name: "Food Launcher"
+  behaviour: storage
+  capacity: 1
+  model: "models/appliances/a711_food_launcher.glb"
+  core: false
+  service_mode: factory
+  launches:
+    max_range_by_tier: [1, 2, 3, 4, 5, 6]
+    default_range: 1
+    charge_ms: 600
+    tile_ms: 220
+  tiers:
+    - level: 1
+      name: "Short Spring"
+      cost: 0
+      capacity: 1
+    - level: 2
+      name: "Double Spring"
+      cost: 150
+      capacity: 1
+    - level: 3
+      name: "Coil Stack"
+      cost: 250
+      capacity: 1
+    - level: 4
+      name: "Cam Spring"
+      cost: 400
+      capacity: 1
+    - level: 5
+      name: "Air Ram"
+      cost: 600
+      capacity: 1
+    - level: 6
+      name: "Long Shot"
+      cost: 900
+      capacity: 1
+- id: loading_dock
+  name: "Loading Dock"
+  behaviour: freight
+  freight: dock
+  capacity: 1
+  model: "models/appliances/a705_loading_dock.glb"
+  core: false
+  service_mode: factory
+  tiers: 1
+- id: dispatch_lever
+  name: "Dispatch Lever"
+  behaviour: freight
+  freight: lever
+  work_s: 0.6
+  working_model: "models/appliances/a706_dispatch_lever_pulled.glb"
+  process_icon: press
+  capacity: 1
+  model: "models/appliances/a706_dispatch_lever.glb"
+  core: false
+  service_mode: factory
+  tiers:
+    - level: 1
+      capacity: 12
+      cost: 0
+    - level: 2
+      capacity: 12
+      cost: 500
+    - level: 3
+      capacity: 15
+      cost: 1000
+    - level: 4
+      capacity: 15
+      cost: 2500
+    - level: 5
+      capacity: 18
+      cost: 3000
+    - level: 6
+      capacity: 18
+      cost: 5000
+    - level: 7
+      capacity: 24
+      cost: 9000
+    - level: 8
+      capacity: 24
+      cost: 14000
+    - level: 9
+      capacity: 30
+      cost: 25000
+    - level: 10
+      capacity: 30
+      cost: 28000
+- id: parcel_pad
+  name: "Parcel Pad"
+  behaviour: freight
+  freight: pad
+  work_s: 1.2
+  process_icon: bag
+  capacity: 1
+  model: "models/appliances/a707_parcel_pad.glb"
+  core: false
+  service_mode: factory
+  tiers:
+    - level: 1
+      name: "Single Pad"
+      capacity: 1
+      cost: 0
+    - level: 2
+      name: "Double Pad"
+      capacity: 2
+      cost: 500
+      model: "models/appliances/a920_parcel_pad_l2.glb"
+    - level: 3
+      name: "Triple Pad"
+      capacity: 3
+      cost: 2000
+      model: "models/appliances/a921_parcel_pad_l3.glb"
+    - level: 4
+      name: "Quad Pad"
+      capacity: 4
+      cost: 6000
+      model: "models/appliances/a922_parcel_pad_l4.glb"
+    - level: 5
+      name: "Parcel Tower"
+      capacity: 5
+      cost: 15000
+      model: "models/appliances/a923_parcel_pad_l5.glb"
+- id: electric_panel
+  name: "Electric Panel"
+  behaviour: freight
+  freight: panel
+  work_s: 3
+  process_icon: power
+  capacity: 1
+  model: "models/appliances/a642_electric_panel_l1.glb"
+  core: false
+  service_mode: factory
+  tiers:
+    - level: 1
+      name: "Single Cell Panel"
+      capacity: 18
+      cost: 0
+    - level: 2
+      name: "Twin Cell Panel"
+      capacity: 40
+      cost: 750
+    - level: 3
+      name: "Quad Cell Panel"
+      capacity: 80
+      cost: 4000
+    - level: 4
+      name: "Battery Wall"
+      capacity: 160
+      cost: 12000
+    - level: 5
+      name: "Power Core"
+      capacity: 500
+      cost: 50000

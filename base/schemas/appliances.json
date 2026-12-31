@@ -1,0 +1,5679 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "definitions": {
+    "entry": {
+      "oneOf": [
+        {
+          "additionalProperties": false,
+          "properties": {
+            "behaviour": {
+              "const": "dispenser"
+            },
+            "capacity": {
+              "description": "Items it holds at once (a trash takes everything: 1000000).",
+              "maximum": 1000000.0,
+              "minimum": 1.0,
+              "type": "integer"
+            },
+            "core": {
+              "description": "Counts for the Hardware Overlap Rule.",
+              "type": "boolean"
+            },
+            "follows_room_theme": {
+              "description": "Furniture that follows the room theme (#765): palette cells and the theme colour each takes.",
+              "items": {
+                "additionalProperties": false,
+                "properties": {
+                  "cell": {
+                    "description": "A cell of the appliance atlas palette (appliance_atlas_palette.json).",
+                    "type": "string"
+                  },
+                  "role": {
+                    "description": "The room theme's furniture role it takes: wood, top, upholstery, cloth...",
+                    "type": "string"
+                  },
+                  "shade": {
+                    "description": "Times the role's colour: below 1 a darker tone (default 1).",
+                    "maximum": 4.0,
+                    "minimum": 0.0,
+                    "type": "number"
+                  }
+                },
+                "required": [
+                  "cell",
+                  "role"
+                ],
+                "type": "object"
+              },
+              "type": "array"
+            },
+            "footprint": {
+              "description": "Grid cells it covers."
+            },
+            "icon": {
+              "description": "A PNG under icons/.",
+              "pattern": "^([a-z0-9_]+:)?icons/[a-z0-9_/.-]+\\.png$",
+              "type": "string"
+            },
+            "id": {
+              "description": "This entry's own id.",
+              "pattern": "^[a-z0-9_]{1,64}$",
+              "type": "string"
+            },
+            "items": {
+              "description": "What a dispenser hands out.",
+              "items": {
+                "description": "An id in items: bare, alias:id (base:griddle) or in full.",
+                "pattern": "^([a-z0-9_.-]+:)?[a-z0-9_/]+$",
+                "type": "string"
+              },
+              "type": "array"
+            },
+            "model": {
+              "description": "A glTF binary (.glb) under models/.",
+              "pattern": "^([a-z0-9_]+:)?models/[a-z0-9_/.-]+\\.glb$",
+              "type": "string"
+            },
+            "name": {
+              "description": "Plain text, or @key for a string in lang/.",
+              "type": "string"
+            },
+            "particles": {
+              "description": "The 2D particles it gives off while it works (core/work_particles): music_notes, aroma.",
+              "enum": [
+                "none",
+                "music_notes",
+                "aroma",
+                "hearts",
+                "sparkles",
+                "angry",
+                "stinky_gas"
+              ]
+            },
+            "process_icon": {
+              "description": "The picture over it while it works (core/process_icon).",
+              "enum": [
+                "flame",
+                "knife",
+                "whisk",
+                "blender",
+                "toast",
+                "microwave",
+                "press",
+                "sauce",
+                "piping_bag",
+                "sparkle",
+                "heat_waves",
+                "soft_serve",
+                "coffee",
+                "soda",
+                "teapot",
+                "bubbles",
+                "combine",
+                "split",
+                "bag",
+                "power",
+                "music",
+                "tv"
+              ]
+            },
+            "service_mode": {
+              "enum": [
+                "both",
+                "takeaway",
+                "dine_in",
+                "factory"
+              ]
+            },
+            "sounds": {
+              "additionalProperties": false,
+              "description": "Audio cue ids and pitch rules.",
+              "properties": {
+                "burn": {
+                  "type": "string"
+                },
+                "done": {
+                  "type": "string"
+                },
+                "done_pitch": {
+                  "maximum": 24.0,
+                  "minimum": -24.0,
+                  "type": "number"
+                },
+                "loop": {
+                  "type": "string"
+                },
+                "start": {
+                  "type": "string"
+                }
+              },
+              "type": "object"
+            },
+            "supplies_plates": {
+              "description": "Gives a dine-in day its clean plates.",
+              "type": "boolean"
+            },
+            "surface_top": {
+              "description": "A surface decoration may stand on its top (#571).",
+              "type": "boolean"
+            },
+            "texture": {
+              "description": "Optional texture atlas for this appliance.",
+              "pattern": "^([a-z0-9_]+:)?textures/[a-z0-9_/.-]+\\.png$",
+              "type": "string"
+            },
+            "tiers": {
+              "anyOf": [
+                {
+                  "maximum": 20,
+                  "minimum": 1,
+                  "type": "integer"
+                },
+                {
+                  "items": {
+                    "additionalProperties": false,
+                    "properties": {
+                      "cost": {
+                        "maximum": 1000000.0,
+                        "minimum": 0.0,
+                        "type": "integer"
+                      },
+                      "level": {
+                        "maximum": 20.0,
+                        "minimum": 1.0,
+                        "type": "integer"
+                      },
+                      "model": {
+                        "description": "A glTF binary (.glb) under models/.",
+                        "pattern": "^([a-z0-9_]+:)?models/[a-z0-9_/.-]+\\.glb$",
+                        "type": "string"
+                      },
+                      "name": {
+                        "description": "Plain text, or @key for a string in lang/.",
+                        "type": "string"
+                      },
+                      "visual": {
+                        "description": "What the level looks like (art direction).",
+                        "type": "string"
+                      }
+                    },
+                    "type": "object"
+                  },
+                  "type": "array"
+                }
+              ],
+              "description": "Upgrade levels: how many, or one object per level."
+            },
+            "variants": {
+              "description": "Flavours.",
+              "items": {},
+              "type": "array"
+            }
+          },
+          "required": [
+            "id",
+            "name",
+            "behaviour",
+            "capacity"
+          ],
+          "type": "object"
+        },
+        {
+          "additionalProperties": false,
+          "properties": {
+            "attended": {
+              "description": "Runs only while a chef works it.",
+              "type": "boolean"
+            },
+            "behaviour": {
+              "const": "machine"
+            },
+            "capacity": {
+              "description": "Items it holds at once (a trash takes everything: 1000000).",
+              "maximum": 1000000.0,
+              "minimum": 1.0,
+              "type": "integer"
+            },
+            "core": {
+              "description": "Counts for the Hardware Overlap Rule.",
+              "type": "boolean"
+            },
+            "cuts": {
+              "description": "The fast place for counter_cut; its board also takes counter_combine.",
+              "type": "boolean"
+            },
+            "follows_room_theme": {
+              "description": "Furniture that follows the room theme (#765): palette cells and the theme colour each takes.",
+              "items": {
+                "additionalProperties": false,
+                "properties": {
+                  "cell": {
+                    "description": "A cell of the appliance atlas palette (appliance_atlas_palette.json).",
+                    "type": "string"
+                  },
+                  "role": {
+                    "description": "The room theme's furniture role it takes: wood, top, upholstery, cloth...",
+                    "type": "string"
+                  },
+                  "shade": {
+                    "description": "Times the role's colour: below 1 a darker tone (default 1).",
+                    "maximum": 4.0,
+                    "minimum": 0.0,
+                    "type": "number"
+                  }
+                },
+                "required": [
+                  "cell",
+                  "role"
+                ],
+                "type": "object"
+              },
+              "type": "array"
+            },
+            "footprint": {
+              "description": "Grid cells it covers."
+            },
+            "hides_input": {
+              "description": "Does not draw what was put in: its model shows the work with its own parts (#1886).",
+              "type": "boolean"
+            },
+            "hot": {
+              "description": "Burns food; adds the burn window.",
+              "type": "boolean"
+            },
+            "icon": {
+              "description": "A PNG under icons/.",
+              "pattern": "^([a-z0-9_]+:)?icons/[a-z0-9_/.-]+\\.png$",
+              "type": "string"
+            },
+            "id": {
+              "description": "This entry's own id.",
+              "pattern": "^[a-z0-9_]{1,64}$",
+              "type": "string"
+            },
+            "mixes": {
+              "description": "Shows an input's `mix` look in its bowl while it works, not the item itself (#1199).",
+              "type": "boolean"
+            },
+            "model": {
+              "description": "A glTF binary (.glb) under models/.",
+              "pattern": "^([a-z0-9_]+:)?models/[a-z0-9_/.-]+\\.glb$",
+              "type": "string"
+            },
+            "name": {
+              "description": "Plain text, or @key for a string in lang/.",
+              "type": "string"
+            },
+            "particles": {
+              "description": "The 2D particles it gives off while it works (core/work_particles): music_notes, aroma.",
+              "enum": [
+                "none",
+                "music_notes",
+                "aroma",
+                "hearts",
+                "sparkles",
+                "angry",
+                "stinky_gas"
+              ]
+            },
+            "plate_placement": {
+              "additionalProperties": false,
+              "description": "Needs washes: true. Where and how dirty/clean plates are rendered (#1033).",
+              "properties": {
+                "cavity": {
+                  "description": "Washer cavity type: top_open (stacked in basin/deck) or front_open (racked inside front door).",
+                  "enum": [
+                    "top_open",
+                    "front_open"
+                  ]
+                },
+                "keep_door_open": {
+                  "description": "Keep the washer door/hood open while working so plates inside remain visible.",
+                  "type": "boolean"
+                },
+                "max_visible": {
+                  "description": "Maximum plates drawn per stack/rack (default 8).",
+                  "maximum": 64.0,
+                  "minimum": 1.0,
+                  "type": "integer"
+                },
+                "offset": {
+                  "description": "[x, y, z]: local metres from station origin (unturned) to the base of the stack/rack."
+                },
+                "scale": {
+                  "description": "Plate model scale.",
+                  "maximum": 5.0,
+                  "minimum": 0.05,
+                  "type": "number"
+                },
+                "stack_step": {
+                  "description": "Vertical stack step (top_open) or horizontal rack pitch (front_open), metres.",
+                  "maximum": 1.0,
+                  "minimum": 0.0,
+                  "type": "number"
+                }
+              },
+              "required": [
+                "cavity",
+                "offset",
+                "scale",
+                "stack_step"
+              ],
+              "type": "object"
+            },
+            "process_icon": {
+              "description": "The picture over it while it works (core/process_icon).",
+              "enum": [
+                "flame",
+                "knife",
+                "whisk",
+                "blender",
+                "toast",
+                "microwave",
+                "press",
+                "sauce",
+                "piping_bag",
+                "sparkle",
+                "heat_waves",
+                "soft_serve",
+                "coffee",
+                "soda",
+                "teapot",
+                "bubbles",
+                "combine",
+                "split",
+                "bag",
+                "power",
+                "music",
+                "tv"
+              ]
+            },
+            "service_mode": {
+              "enum": [
+                "both",
+                "takeaway",
+                "dine_in",
+                "factory"
+              ]
+            },
+            "sounds": {
+              "additionalProperties": false,
+              "description": "Audio cue ids and pitch rules.",
+              "properties": {
+                "burn": {
+                  "type": "string"
+                },
+                "done": {
+                  "type": "string"
+                },
+                "done_pitch": {
+                  "maximum": 24.0,
+                  "minimum": -24.0,
+                  "type": "number"
+                },
+                "loop": {
+                  "type": "string"
+                },
+                "start": {
+                  "type": "string"
+                }
+              },
+              "type": "object"
+            },
+            "spill_rate_pct": {
+              "description": "Base liquid spill rate percentage while active (#1112).",
+              "maximum": 100.0,
+              "minimum": 0.0,
+              "type": "number"
+            },
+            "spills": {
+              "description": "Liquid spill kind created while active (#1112).",
+              "enum": [
+                "oil",
+                "water"
+              ]
+            },
+            "surface_top": {
+              "description": "A surface decoration may stand on its top (#571).",
+              "type": "boolean"
+            },
+            "texture": {
+              "description": "Optional texture atlas for this appliance.",
+              "pattern": "^([a-z0-9_]+:)?textures/[a-z0-9_/.-]+\\.png$",
+              "type": "string"
+            },
+            "tiers": {
+              "anyOf": [
+                {
+                  "maximum": 20,
+                  "minimum": 1,
+                  "type": "integer"
+                },
+                {
+                  "items": {
+                    "additionalProperties": false,
+                    "properties": {
+                      "attended": {
+                        "type": "boolean"
+                      },
+                      "auto_notify": {
+                        "description": "Needs hot: true or washes: true. Notifies adjacent conveyors when finished; level 1 must be false and any burn_window_s: null (auto turn-off) tier must come strictly after the first auto_notify tier (#1087).",
+                        "type": "boolean"
+                      },
+                      "burn_window_s": {
+                        "anyOf": [
+                          {
+                            "maximum": 600.0,
+                            "minimum": 0.0,
+                            "type": "number"
+                          },
+                          {
+                            "type": "null"
+                          }
+                        ],
+                        "description": "Needs hot: true; null never burns at this level."
+                      },
+                      "cost": {
+                        "maximum": 1000000.0,
+                        "minimum": 0.0,
+                        "type": "integer"
+                      },
+                      "cut_speed_x": {
+                        "description": "Needs cuts: true.",
+                        "maximum": 100.0,
+                        "minimum": 0.0,
+                        "type": "number"
+                      },
+                      "level": {
+                        "maximum": 20.0,
+                        "minimum": 1.0,
+                        "type": "integer"
+                      },
+                      "model": {
+                        "description": "A glTF binary (.glb) under models/.",
+                        "pattern": "^([a-z0-9_]+:)?models/[a-z0-9_/.-]+\\.glb$",
+                        "type": "string"
+                      },
+                      "name": {
+                        "description": "Plain text, or @key for a string in lang/.",
+                        "type": "string"
+                      },
+                      "oil_spill_rate_pct": {
+                        "maximum": 100.0,
+                        "minimum": 0.0,
+                        "type": "number"
+                      },
+                      "plate_placement": {
+                        "additionalProperties": false,
+                        "description": "Needs washes: true. Optional per-level washer plate placement override (#1033).",
+                        "properties": {
+                          "cavity": {
+                            "description": "Washer cavity type: top_open (stacked in basin/deck) or front_open (racked inside front door).",
+                            "enum": [
+                              "top_open",
+                              "front_open"
+                            ]
+                          },
+                          "keep_door_open": {
+                            "description": "Keep the washer door/hood open while working so plates inside remain visible.",
+                            "type": "boolean"
+                          },
+                          "max_visible": {
+                            "description": "Maximum plates drawn per stack/rack (default 8).",
+                            "maximum": 64.0,
+                            "minimum": 1.0,
+                            "type": "integer"
+                          },
+                          "offset": {
+                            "description": "[x, y, z]: local metres from station origin (unturned) to the base of the stack/rack."
+                          },
+                          "scale": {
+                            "description": "Plate model scale.",
+                            "maximum": 5.0,
+                            "minimum": 0.05,
+                            "type": "number"
+                          },
+                          "stack_step": {
+                            "description": "Vertical stack step (top_open) or horizontal rack pitch (front_open), metres.",
+                            "maximum": 1.0,
+                            "minimum": 0.0,
+                            "type": "number"
+                          }
+                        },
+                        "required": [
+                          "cavity",
+                          "offset",
+                          "scale",
+                          "stack_step"
+                        ],
+                        "type": "object"
+                      },
+                      "plates_capacity": {
+                        "description": "Needs washes: true.",
+                        "maximum": 999.0,
+                        "minimum": 0.0,
+                        "type": "integer"
+                      },
+                      "speed_pct": {
+                        "maximum": 10000.0,
+                        "minimum": 1.0,
+                        "type": "number"
+                      },
+                      "visual": {
+                        "description": "What the level looks like (art direction).",
+                        "type": "string"
+                      },
+                      "wash_s_per_plate": {
+                        "description": "Needs washes: true.",
+                        "maximum": 600.0,
+                        "minimum": 0.0,
+                        "type": "number"
+                      }
+                    },
+                    "type": "object"
+                  },
+                  "type": "array"
+                }
+              ],
+              "description": "Upgrade levels: how many, or one object per level."
+            },
+            "variants": {
+              "description": "Flavours.",
+              "items": {},
+              "type": "array"
+            },
+            "washes": {
+              "description": "Takes dirty plates.",
+              "type": "boolean"
+            }
+          },
+          "required": [
+            "id",
+            "name",
+            "behaviour",
+            "capacity"
+          ],
+          "type": "object"
+        },
+        {
+          "additionalProperties": false,
+          "properties": {
+            "behaviour": {
+              "const": "counter"
+            },
+            "capacity": {
+              "description": "Items it holds at once (a trash takes everything: 1000000).",
+              "maximum": 1000000.0,
+              "minimum": 1.0,
+              "type": "integer"
+            },
+            "core": {
+              "description": "Counts for the Hardware Overlap Rule.",
+              "type": "boolean"
+            },
+            "follows_room_theme": {
+              "description": "Furniture that follows the room theme (#765): palette cells and the theme colour each takes.",
+              "items": {
+                "additionalProperties": false,
+                "properties": {
+                  "cell": {
+                    "description": "A cell of the appliance atlas palette (appliance_atlas_palette.json).",
+                    "type": "string"
+                  },
+                  "role": {
+                    "description": "The room theme's furniture role it takes: wood, top, upholstery, cloth...",
+                    "type": "string"
+                  },
+                  "shade": {
+                    "description": "Times the role's colour: below 1 a darker tone (default 1).",
+                    "maximum": 4.0,
+                    "minimum": 0.0,
+                    "type": "number"
+                  }
+                },
+                "required": [
+                  "cell",
+                  "role"
+                ],
+                "type": "object"
+              },
+              "type": "array"
+            },
+            "footprint": {
+              "description": "Grid cells it covers."
+            },
+            "icon": {
+              "description": "A PNG under icons/.",
+              "pattern": "^([a-z0-9_]+:)?icons/[a-z0-9_/.-]+\\.png$",
+              "type": "string"
+            },
+            "id": {
+              "description": "This entry's own id.",
+              "pattern": "^[a-z0-9_]{1,64}$",
+              "type": "string"
+            },
+            "model": {
+              "description": "A glTF binary (.glb) under models/.",
+              "pattern": "^([a-z0-9_]+:)?models/[a-z0-9_/.-]+\\.glb$",
+              "type": "string"
+            },
+            "name": {
+              "description": "Plain text, or @key for a string in lang/.",
+              "type": "string"
+            },
+            "particles": {
+              "description": "The 2D particles it gives off while it works (core/work_particles): music_notes, aroma.",
+              "enum": [
+                "none",
+                "music_notes",
+                "aroma",
+                "hearts",
+                "sparkles",
+                "angry",
+                "stinky_gas"
+              ]
+            },
+            "process_icon": {
+              "description": "The picture over it while it works (core/process_icon).",
+              "enum": [
+                "flame",
+                "knife",
+                "whisk",
+                "blender",
+                "toast",
+                "microwave",
+                "press",
+                "sauce",
+                "piping_bag",
+                "sparkle",
+                "heat_waves",
+                "soft_serve",
+                "coffee",
+                "soda",
+                "teapot",
+                "bubbles",
+                "combine",
+                "split",
+                "bag",
+                "power",
+                "music",
+                "tv"
+              ]
+            },
+            "service_mode": {
+              "enum": [
+                "both",
+                "takeaway",
+                "dine_in",
+                "factory"
+              ]
+            },
+            "sounds": {
+              "additionalProperties": false,
+              "description": "Audio cue ids and pitch rules.",
+              "properties": {
+                "burn": {
+                  "type": "string"
+                },
+                "done": {
+                  "type": "string"
+                },
+                "done_pitch": {
+                  "maximum": 24.0,
+                  "minimum": -24.0,
+                  "type": "number"
+                },
+                "loop": {
+                  "type": "string"
+                },
+                "start": {
+                  "type": "string"
+                }
+              },
+              "type": "object"
+            },
+            "surface_top": {
+              "description": "A surface decoration may stand on its top (#571).",
+              "type": "boolean"
+            },
+            "texture": {
+              "description": "Optional texture atlas for this appliance.",
+              "pattern": "^([a-z0-9_]+:)?textures/[a-z0-9_/.-]+\\.png$",
+              "type": "string"
+            },
+            "tiers": {
+              "anyOf": [
+                {
+                  "maximum": 20,
+                  "minimum": 1,
+                  "type": "integer"
+                },
+                {
+                  "items": {
+                    "additionalProperties": false,
+                    "properties": {
+                      "cost": {
+                        "maximum": 1000000.0,
+                        "minimum": 0.0,
+                        "type": "integer"
+                      },
+                      "level": {
+                        "maximum": 20.0,
+                        "minimum": 1.0,
+                        "type": "integer"
+                      },
+                      "model": {
+                        "description": "A glTF binary (.glb) under models/.",
+                        "pattern": "^([a-z0-9_]+:)?models/[a-z0-9_/.-]+\\.glb$",
+                        "type": "string"
+                      },
+                      "name": {
+                        "description": "Plain text, or @key for a string in lang/.",
+                        "type": "string"
+                      },
+                      "speed_pct": {
+                        "maximum": 10000.0,
+                        "minimum": 1.0,
+                        "type": "number"
+                      },
+                      "visual": {
+                        "description": "What the level looks like (art direction).",
+                        "type": "string"
+                      }
+                    },
+                    "type": "object"
+                  },
+                  "type": "array"
+                }
+              ],
+              "description": "Upgrade levels: how many, or one object per level."
+            }
+          },
+          "required": [
+            "id",
+            "name",
+            "behaviour",
+            "capacity"
+          ],
+          "type": "object"
+        },
+        {
+          "additionalProperties": false,
+          "properties": {
+            "behaviour": {
+              "const": "storage"
+            },
+            "capacity": {
+              "description": "Items it holds at once (a trash takes everything: 1000000).",
+              "maximum": 1000000.0,
+              "minimum": 1.0,
+              "type": "integer"
+            },
+            "core": {
+              "description": "Counts for the Hardware Overlap Rule.",
+              "type": "boolean"
+            },
+            "follows_room_theme": {
+              "description": "Furniture that follows the room theme (#765): palette cells and the theme colour each takes.",
+              "items": {
+                "additionalProperties": false,
+                "properties": {
+                  "cell": {
+                    "description": "A cell of the appliance atlas palette (appliance_atlas_palette.json).",
+                    "type": "string"
+                  },
+                  "role": {
+                    "description": "The room theme's furniture role it takes: wood, top, upholstery, cloth...",
+                    "type": "string"
+                  },
+                  "shade": {
+                    "description": "Times the role's colour: below 1 a darker tone (default 1).",
+                    "maximum": 4.0,
+                    "minimum": 0.0,
+                    "type": "number"
+                  }
+                },
+                "required": [
+                  "cell",
+                  "role"
+                ],
+                "type": "object"
+              },
+              "type": "array"
+            },
+            "footprint": {
+              "description": "Grid cells it covers."
+            },
+            "icon": {
+              "description": "A PNG under icons/.",
+              "pattern": "^([a-z0-9_]+:)?icons/[a-z0-9_/.-]+\\.png$",
+              "type": "string"
+            },
+            "id": {
+              "description": "This entry's own id.",
+              "pattern": "^[a-z0-9_]{1,64}$",
+              "type": "string"
+            },
+            "launches": {
+              "additionalProperties": false,
+              "description": "Storage-only launcher descriptor; does not enable the laboratory flight fixture.",
+              "properties": {
+                "charge_ms": {
+                  "description": "Fixed charge duration in milliseconds.",
+                  "maximum": 4294967295.0,
+                  "minimum": 1.0,
+                  "type": "integer"
+                },
+                "default_range": {
+                  "description": "Initial distance, at most the first tier's unlock.",
+                  "maximum": 255.0,
+                  "minimum": 1.0,
+                  "type": "integer"
+                },
+                "max_range_by_tier": {
+                  "description": "Nondecreasing distance unlocks, from tier 1.",
+                  "items": {
+                    "maximum": 255.0,
+                    "minimum": 1.0,
+                    "type": "integer"
+                  },
+                  "type": "array"
+                },
+                "tile_ms": {
+                  "description": "Fixed flight duration per tile in milliseconds.",
+                  "maximum": 4294967295.0,
+                  "minimum": 1.0,
+                  "type": "integer"
+                }
+              },
+              "required": [
+                "max_range_by_tier",
+                "default_range",
+                "charge_ms",
+                "tile_ms"
+              ],
+              "type": "object"
+            },
+            "model": {
+              "description": "A glTF binary (.glb) under models/.",
+              "pattern": "^([a-z0-9_]+:)?models/[a-z0-9_/.-]+\\.glb$",
+              "type": "string"
+            },
+            "name": {
+              "description": "Plain text, or @key for a string in lang/.",
+              "type": "string"
+            },
+            "particles": {
+              "description": "The 2D particles it gives off while it works (core/work_particles): music_notes, aroma.",
+              "enum": [
+                "none",
+                "music_notes",
+                "aroma",
+                "hearts",
+                "sparkles",
+                "angry",
+                "stinky_gas"
+              ]
+            },
+            "process_icon": {
+              "description": "The picture over it while it works (core/process_icon).",
+              "enum": [
+                "flame",
+                "knife",
+                "whisk",
+                "blender",
+                "toast",
+                "microwave",
+                "press",
+                "sauce",
+                "piping_bag",
+                "sparkle",
+                "heat_waves",
+                "soft_serve",
+                "coffee",
+                "soda",
+                "teapot",
+                "bubbles",
+                "combine",
+                "split",
+                "bag",
+                "power",
+                "music",
+                "tv"
+              ]
+            },
+            "service_mode": {
+              "enum": [
+                "both",
+                "takeaway",
+                "dine_in",
+                "factory"
+              ]
+            },
+            "sounds": {
+              "additionalProperties": false,
+              "description": "Audio cue ids and pitch rules.",
+              "properties": {
+                "burn": {
+                  "type": "string"
+                },
+                "done": {
+                  "type": "string"
+                },
+                "done_pitch": {
+                  "maximum": 24.0,
+                  "minimum": -24.0,
+                  "type": "number"
+                },
+                "loop": {
+                  "type": "string"
+                },
+                "start": {
+                  "type": "string"
+                }
+              },
+              "type": "object"
+            },
+            "surface_top": {
+              "description": "A surface decoration may stand on its top (#571).",
+              "type": "boolean"
+            },
+            "texture": {
+              "description": "Optional texture atlas for this appliance.",
+              "pattern": "^([a-z0-9_]+:)?textures/[a-z0-9_/.-]+\\.png$",
+              "type": "string"
+            },
+            "tiers": {
+              "anyOf": [
+                {
+                  "maximum": 20,
+                  "minimum": 1,
+                  "type": "integer"
+                },
+                {
+                  "items": {
+                    "additionalProperties": false,
+                    "properties": {
+                      "capacity": {
+                        "maximum": 1000000.0,
+                        "minimum": 1.0,
+                        "type": "integer"
+                      },
+                      "cost": {
+                        "maximum": 1000000.0,
+                        "minimum": 0.0,
+                        "type": "integer"
+                      },
+                      "level": {
+                        "maximum": 20.0,
+                        "minimum": 1.0,
+                        "type": "integer"
+                      },
+                      "model": {
+                        "description": "A glTF binary (.glb) under models/.",
+                        "pattern": "^([a-z0-9_]+:)?models/[a-z0-9_/.-]+\\.glb$",
+                        "type": "string"
+                      },
+                      "name": {
+                        "description": "Plain text, or @key for a string in lang/.",
+                        "type": "string"
+                      },
+                      "retain_across_days": {
+                        "anyOf": [
+                          {},
+                          {
+                            "type": "null"
+                          }
+                        ],
+                        "description": "Cross-Day Retention: a count or \"all\"."
+                      },
+                      "visual": {
+                        "description": "What the level looks like (art direction).",
+                        "type": "string"
+                      }
+                    },
+                    "type": "object"
+                  },
+                  "type": "array"
+                }
+              ],
+              "description": "Upgrade levels: how many, or one object per level."
+            }
+          },
+          "required": [
+            "id",
+            "name",
+            "behaviour",
+            "capacity"
+          ],
+          "type": "object"
+        },
+        {
+          "additionalProperties": false,
+          "properties": {
+            "behaviour": {
+              "const": "trash"
+            },
+            "capacity": {
+              "description": "Items it holds at once (a trash takes everything: 1000000).",
+              "maximum": 1000000.0,
+              "minimum": 1.0,
+              "type": "integer"
+            },
+            "core": {
+              "description": "Counts for the Hardware Overlap Rule.",
+              "type": "boolean"
+            },
+            "dine_in_scraper": {
+              "description": "Clears plates.",
+              "type": "boolean"
+            },
+            "follows_room_theme": {
+              "description": "Furniture that follows the room theme (#765): palette cells and the theme colour each takes.",
+              "items": {
+                "additionalProperties": false,
+                "properties": {
+                  "cell": {
+                    "description": "A cell of the appliance atlas palette (appliance_atlas_palette.json).",
+                    "type": "string"
+                  },
+                  "role": {
+                    "description": "The room theme's furniture role it takes: wood, top, upholstery, cloth...",
+                    "type": "string"
+                  },
+                  "shade": {
+                    "description": "Times the role's colour: below 1 a darker tone (default 1).",
+                    "maximum": 4.0,
+                    "minimum": 0.0,
+                    "type": "number"
+                  }
+                },
+                "required": [
+                  "cell",
+                  "role"
+                ],
+                "type": "object"
+              },
+              "type": "array"
+            },
+            "footprint": {
+              "description": "Grid cells it covers."
+            },
+            "icon": {
+              "description": "A PNG under icons/.",
+              "pattern": "^([a-z0-9_]+:)?icons/[a-z0-9_/.-]+\\.png$",
+              "type": "string"
+            },
+            "id": {
+              "description": "This entry's own id.",
+              "pattern": "^[a-z0-9_]{1,64}$",
+              "type": "string"
+            },
+            "model": {
+              "description": "A glTF binary (.glb) under models/.",
+              "pattern": "^([a-z0-9_]+:)?models/[a-z0-9_/.-]+\\.glb$",
+              "type": "string"
+            },
+            "name": {
+              "description": "Plain text, or @key for a string in lang/.",
+              "type": "string"
+            },
+            "particles": {
+              "description": "The 2D particles it gives off while it works (core/work_particles): music_notes, aroma.",
+              "enum": [
+                "none",
+                "music_notes",
+                "aroma",
+                "hearts",
+                "sparkles",
+                "angry",
+                "stinky_gas"
+              ]
+            },
+            "process_icon": {
+              "description": "The picture over it while it works (core/process_icon).",
+              "enum": [
+                "flame",
+                "knife",
+                "whisk",
+                "blender",
+                "toast",
+                "microwave",
+                "press",
+                "sauce",
+                "piping_bag",
+                "sparkle",
+                "heat_waves",
+                "soft_serve",
+                "coffee",
+                "soda",
+                "teapot",
+                "bubbles",
+                "combine",
+                "split",
+                "bag",
+                "power",
+                "music",
+                "tv"
+              ]
+            },
+            "service_mode": {
+              "enum": [
+                "both",
+                "takeaway",
+                "dine_in",
+                "factory"
+              ]
+            },
+            "sounds": {
+              "additionalProperties": false,
+              "description": "Audio cue ids and pitch rules.",
+              "properties": {
+                "burn": {
+                  "type": "string"
+                },
+                "done": {
+                  "type": "string"
+                },
+                "done_pitch": {
+                  "maximum": 24.0,
+                  "minimum": -24.0,
+                  "type": "number"
+                },
+                "loop": {
+                  "type": "string"
+                },
+                "start": {
+                  "type": "string"
+                }
+              },
+              "type": "object"
+            },
+            "surface_top": {
+              "description": "A surface decoration may stand on its top (#571).",
+              "type": "boolean"
+            },
+            "texture": {
+              "description": "Optional texture atlas for this appliance.",
+              "pattern": "^([a-z0-9_]+:)?textures/[a-z0-9_/.-]+\\.png$",
+              "type": "string"
+            },
+            "tiers": {
+              "anyOf": [
+                {
+                  "maximum": 20,
+                  "minimum": 1,
+                  "type": "integer"
+                },
+                {
+                  "items": {
+                    "additionalProperties": false,
+                    "properties": {
+                      "cost": {
+                        "maximum": 1000000.0,
+                        "minimum": 0.0,
+                        "type": "integer"
+                      },
+                      "level": {
+                        "maximum": 20.0,
+                        "minimum": 1.0,
+                        "type": "integer"
+                      },
+                      "model": {
+                        "description": "A glTF binary (.glb) under models/.",
+                        "pattern": "^([a-z0-9_]+:)?models/[a-z0-9_/.-]+\\.glb$",
+                        "type": "string"
+                      },
+                      "name": {
+                        "description": "Plain text, or @key for a string in lang/.",
+                        "type": "string"
+                      },
+                      "visual": {
+                        "description": "What the level looks like (art direction).",
+                        "type": "string"
+                      }
+                    },
+                    "type": "object"
+                  },
+                  "type": "array"
+                }
+              ],
+              "description": "Upgrade levels: how many, or one object per level."
+            }
+          },
+          "required": [
+            "id",
+            "name",
+            "behaviour",
+            "capacity"
+          ],
+          "type": "object"
+        },
+        {
+          "additionalProperties": false,
+          "properties": {
+            "behaviour": {
+              "const": "service_counter"
+            },
+            "capacity": {
+              "description": "Items it holds at once (a trash takes everything: 1000000).",
+              "maximum": 1000000.0,
+              "minimum": 1.0,
+              "type": "integer"
+            },
+            "core": {
+              "description": "Counts for the Hardware Overlap Rule.",
+              "type": "boolean"
+            },
+            "follows_room_theme": {
+              "description": "Furniture that follows the room theme (#765): palette cells and the theme colour each takes.",
+              "items": {
+                "additionalProperties": false,
+                "properties": {
+                  "cell": {
+                    "description": "A cell of the appliance atlas palette (appliance_atlas_palette.json).",
+                    "type": "string"
+                  },
+                  "role": {
+                    "description": "The room theme's furniture role it takes: wood, top, upholstery, cloth...",
+                    "type": "string"
+                  },
+                  "shade": {
+                    "description": "Times the role's colour: below 1 a darker tone (default 1).",
+                    "maximum": 4.0,
+                    "minimum": 0.0,
+                    "type": "number"
+                  }
+                },
+                "required": [
+                  "cell",
+                  "role"
+                ],
+                "type": "object"
+              },
+              "type": "array"
+            },
+            "footprint": {
+              "description": "Grid cells it covers."
+            },
+            "icon": {
+              "description": "A PNG under icons/.",
+              "pattern": "^([a-z0-9_]+:)?icons/[a-z0-9_/.-]+\\.png$",
+              "type": "string"
+            },
+            "id": {
+              "description": "This entry's own id.",
+              "pattern": "^[a-z0-9_]{1,64}$",
+              "type": "string"
+            },
+            "model": {
+              "description": "A glTF binary (.glb) under models/.",
+              "pattern": "^([a-z0-9_]+:)?models/[a-z0-9_/.-]+\\.glb$",
+              "type": "string"
+            },
+            "name": {
+              "description": "Plain text, or @key for a string in lang/.",
+              "type": "string"
+            },
+            "particles": {
+              "description": "The 2D particles it gives off while it works (core/work_particles): music_notes, aroma.",
+              "enum": [
+                "none",
+                "music_notes",
+                "aroma",
+                "hearts",
+                "sparkles",
+                "angry",
+                "stinky_gas"
+              ]
+            },
+            "process_icon": {
+              "description": "The picture over it while it works (core/process_icon).",
+              "enum": [
+                "flame",
+                "knife",
+                "whisk",
+                "blender",
+                "toast",
+                "microwave",
+                "press",
+                "sauce",
+                "piping_bag",
+                "sparkle",
+                "heat_waves",
+                "soft_serve",
+                "coffee",
+                "soda",
+                "teapot",
+                "bubbles",
+                "combine",
+                "split",
+                "bag",
+                "power",
+                "music",
+                "tv"
+              ]
+            },
+            "service_mode": {
+              "enum": [
+                "both",
+                "takeaway",
+                "dine_in",
+                "factory"
+              ]
+            },
+            "sounds": {
+              "additionalProperties": false,
+              "description": "Audio cue ids and pitch rules.",
+              "properties": {
+                "burn": {
+                  "type": "string"
+                },
+                "done": {
+                  "type": "string"
+                },
+                "done_pitch": {
+                  "maximum": 24.0,
+                  "minimum": -24.0,
+                  "type": "number"
+                },
+                "loop": {
+                  "type": "string"
+                },
+                "start": {
+                  "type": "string"
+                }
+              },
+              "type": "object"
+            },
+            "surface_top": {
+              "description": "A surface decoration may stand on its top (#571).",
+              "type": "boolean"
+            },
+            "texture": {
+              "description": "Optional texture atlas for this appliance.",
+              "pattern": "^([a-z0-9_]+:)?textures/[a-z0-9_/.-]+\\.png$",
+              "type": "string"
+            },
+            "tiers": {
+              "anyOf": [
+                {
+                  "maximum": 20,
+                  "minimum": 1,
+                  "type": "integer"
+                },
+                {
+                  "items": {
+                    "additionalProperties": false,
+                    "properties": {
+                      "cost": {
+                        "maximum": 1000000.0,
+                        "minimum": 0.0,
+                        "type": "integer"
+                      },
+                      "level": {
+                        "maximum": 20.0,
+                        "minimum": 1.0,
+                        "type": "integer"
+                      },
+                      "model": {
+                        "description": "A glTF binary (.glb) under models/.",
+                        "pattern": "^([a-z0-9_]+:)?models/[a-z0-9_/.-]+\\.glb$",
+                        "type": "string"
+                      },
+                      "name": {
+                        "description": "Plain text, or @key for a string in lang/.",
+                        "type": "string"
+                      },
+                      "queue_patience_decay_pct": {
+                        "maximum": 1000.0,
+                        "minimum": 0.0,
+                        "type": "number"
+                      },
+                      "visual": {
+                        "description": "What the level looks like (art direction).",
+                        "type": "string"
+                      }
+                    },
+                    "type": "object"
+                  },
+                  "type": "array"
+                }
+              ],
+              "description": "Upgrade levels: how many, or one object per level."
+            }
+          },
+          "required": [
+            "id",
+            "name",
+            "behaviour",
+            "capacity"
+          ],
+          "type": "object"
+        },
+        {
+          "additionalProperties": false,
+          "properties": {
+            "behaviour": {
+              "const": "dining_table"
+            },
+            "capacity": {
+              "description": "Items it holds at once (a trash takes everything: 1000000).",
+              "maximum": 1000000.0,
+              "minimum": 1.0,
+              "type": "integer"
+            },
+            "core": {
+              "description": "Counts for the Hardware Overlap Rule.",
+              "type": "boolean"
+            },
+            "follows_room_theme": {
+              "description": "Furniture that follows the room theme (#765): palette cells and the theme colour each takes.",
+              "items": {
+                "additionalProperties": false,
+                "properties": {
+                  "cell": {
+                    "description": "A cell of the appliance atlas palette (appliance_atlas_palette.json).",
+                    "type": "string"
+                  },
+                  "role": {
+                    "description": "The room theme's furniture role it takes: wood, top, upholstery, cloth...",
+                    "type": "string"
+                  },
+                  "shade": {
+                    "description": "Times the role's colour: below 1 a darker tone (default 1).",
+                    "maximum": 4.0,
+                    "minimum": 0.0,
+                    "type": "number"
+                  }
+                },
+                "required": [
+                  "cell",
+                  "role"
+                ],
+                "type": "object"
+              },
+              "type": "array"
+            },
+            "footprint": {
+              "description": "Grid cells it covers."
+            },
+            "icon": {
+              "description": "A PNG under icons/.",
+              "pattern": "^([a-z0-9_]+:)?icons/[a-z0-9_/.-]+\\.png$",
+              "type": "string"
+            },
+            "id": {
+              "description": "This entry's own id.",
+              "pattern": "^[a-z0-9_]{1,64}$",
+              "type": "string"
+            },
+            "model": {
+              "description": "A glTF binary (.glb) under models/.",
+              "pattern": "^([a-z0-9_]+:)?models/[a-z0-9_/.-]+\\.glb$",
+              "type": "string"
+            },
+            "name": {
+              "description": "Plain text, or @key for a string in lang/.",
+              "type": "string"
+            },
+            "particles": {
+              "description": "The 2D particles it gives off while it works (core/work_particles): music_notes, aroma.",
+              "enum": [
+                "none",
+                "music_notes",
+                "aroma",
+                "hearts",
+                "sparkles",
+                "angry",
+                "stinky_gas"
+              ]
+            },
+            "process_icon": {
+              "description": "The picture over it while it works (core/process_icon).",
+              "enum": [
+                "flame",
+                "knife",
+                "whisk",
+                "blender",
+                "toast",
+                "microwave",
+                "press",
+                "sauce",
+                "piping_bag",
+                "sparkle",
+                "heat_waves",
+                "soft_serve",
+                "coffee",
+                "soda",
+                "teapot",
+                "bubbles",
+                "combine",
+                "split",
+                "bag",
+                "power",
+                "music",
+                "tv"
+              ]
+            },
+            "service_mode": {
+              "enum": [
+                "both",
+                "takeaway",
+                "dine_in",
+                "factory"
+              ]
+            },
+            "sounds": {
+              "additionalProperties": false,
+              "description": "Audio cue ids and pitch rules.",
+              "properties": {
+                "burn": {
+                  "type": "string"
+                },
+                "done": {
+                  "type": "string"
+                },
+                "done_pitch": {
+                  "maximum": 24.0,
+                  "minimum": -24.0,
+                  "type": "number"
+                },
+                "loop": {
+                  "type": "string"
+                },
+                "start": {
+                  "type": "string"
+                }
+              },
+              "type": "object"
+            },
+            "surface_top": {
+              "description": "A surface decoration may stand on its top (#571).",
+              "type": "boolean"
+            },
+            "texture": {
+              "description": "Optional texture atlas for this appliance.",
+              "pattern": "^([a-z0-9_]+:)?textures/[a-z0-9_/.-]+\\.png$",
+              "type": "string"
+            },
+            "tiers": {
+              "anyOf": [
+                {
+                  "maximum": 20,
+                  "minimum": 1,
+                  "type": "integer"
+                },
+                {
+                  "items": {
+                    "additionalProperties": false,
+                    "properties": {
+                      "cost": {
+                        "maximum": 1000000.0,
+                        "minimum": 0.0,
+                        "type": "integer"
+                      },
+                      "level": {
+                        "maximum": 20.0,
+                        "minimum": 1.0,
+                        "type": "integer"
+                      },
+                      "model": {
+                        "description": "A glTF binary (.glb) under models/.",
+                        "pattern": "^([a-z0-9_]+:)?models/[a-z0-9_/.-]+\\.glb$",
+                        "type": "string"
+                      },
+                      "name": {
+                        "description": "Plain text, or @key for a string in lang/.",
+                        "type": "string"
+                      },
+                      "patience_boost_s": {
+                        "maximum": 600.0,
+                        "minimum": 0.0,
+                        "type": "number"
+                      },
+                      "tip_bonus_pct": {
+                        "maximum": 10000.0,
+                        "minimum": 0.0,
+                        "type": "number"
+                      },
+                      "visual": {
+                        "description": "What the level looks like (art direction).",
+                        "type": "string"
+                      }
+                    },
+                    "type": "object"
+                  },
+                  "type": "array"
+                }
+              ],
+              "description": "Upgrade levels: how many, or one object per level."
+            }
+          },
+          "required": [
+            "id",
+            "name",
+            "behaviour",
+            "capacity"
+          ],
+          "type": "object"
+        },
+        {
+          "additionalProperties": false,
+          "properties": {
+            "behaviour": {
+              "const": "conveyor"
+            },
+            "capacity": {
+              "description": "Items it holds at once (a trash takes everything: 1000000).",
+              "maximum": 1000000.0,
+              "minimum": 1.0,
+              "type": "integer"
+            },
+            "conveyor_mode": {
+              "description": "Conveyor junction mode: straight/auto-L, T-shaped 1->2 split, or 2->1 combine (#1084).",
+              "enum": [
+                "straight",
+                "split",
+                "combine"
+              ]
+            },
+            "core": {
+              "description": "Counts for the Hardware Overlap Rule.",
+              "type": "boolean"
+            },
+            "follows_room_theme": {
+              "description": "Furniture that follows the room theme (#765): palette cells and the theme colour each takes.",
+              "items": {
+                "additionalProperties": false,
+                "properties": {
+                  "cell": {
+                    "description": "A cell of the appliance atlas palette (appliance_atlas_palette.json).",
+                    "type": "string"
+                  },
+                  "role": {
+                    "description": "The room theme's furniture role it takes: wood, top, upholstery, cloth...",
+                    "type": "string"
+                  },
+                  "shade": {
+                    "description": "Times the role's colour: below 1 a darker tone (default 1).",
+                    "maximum": 4.0,
+                    "minimum": 0.0,
+                    "type": "number"
+                  }
+                },
+                "required": [
+                  "cell",
+                  "role"
+                ],
+                "type": "object"
+              },
+              "type": "array"
+            },
+            "footprint": {
+              "description": "Grid cells it covers."
+            },
+            "icon": {
+              "description": "A PNG under icons/.",
+              "pattern": "^([a-z0-9_]+:)?icons/[a-z0-9_/.-]+\\.png$",
+              "type": "string"
+            },
+            "id": {
+              "description": "This entry's own id.",
+              "pattern": "^[a-z0-9_]{1,64}$",
+              "type": "string"
+            },
+            "model": {
+              "description": "A glTF binary (.glb) under models/.",
+              "pattern": "^([a-z0-9_]+:)?models/[a-z0-9_/.-]+\\.glb$",
+              "type": "string"
+            },
+            "name": {
+              "description": "Plain text, or @key for a string in lang/.",
+              "type": "string"
+            },
+            "particles": {
+              "description": "The 2D particles it gives off while it works (core/work_particles): music_notes, aroma.",
+              "enum": [
+                "none",
+                "music_notes",
+                "aroma",
+                "hearts",
+                "sparkles",
+                "angry",
+                "stinky_gas"
+              ]
+            },
+            "process_icon": {
+              "description": "The picture over it while it works (core/process_icon).",
+              "enum": [
+                "flame",
+                "knife",
+                "whisk",
+                "blender",
+                "toast",
+                "microwave",
+                "press",
+                "sauce",
+                "piping_bag",
+                "sparkle",
+                "heat_waves",
+                "soft_serve",
+                "coffee",
+                "soda",
+                "teapot",
+                "bubbles",
+                "combine",
+                "split",
+                "bag",
+                "power",
+                "music",
+                "tv"
+              ]
+            },
+            "service_mode": {
+              "enum": [
+                "both",
+                "takeaway",
+                "dine_in",
+                "factory"
+              ]
+            },
+            "sounds": {
+              "additionalProperties": false,
+              "description": "Audio cue ids and pitch rules.",
+              "properties": {
+                "burn": {
+                  "type": "string"
+                },
+                "done": {
+                  "type": "string"
+                },
+                "done_pitch": {
+                  "maximum": 24.0,
+                  "minimum": -24.0,
+                  "type": "number"
+                },
+                "loop": {
+                  "type": "string"
+                },
+                "start": {
+                  "type": "string"
+                }
+              },
+              "type": "object"
+            },
+            "surface_top": {
+              "description": "A surface decoration may stand on its top (#571).",
+              "type": "boolean"
+            },
+            "texture": {
+              "description": "Optional texture atlas for this appliance.",
+              "pattern": "^([a-z0-9_]+:)?textures/[a-z0-9_/.-]+\\.png$",
+              "type": "string"
+            },
+            "tiers": {
+              "anyOf": [
+                {
+                  "maximum": 20,
+                  "minimum": 1,
+                  "type": "integer"
+                },
+                {
+                  "items": {
+                    "additionalProperties": false,
+                    "properties": {
+                      "cost": {
+                        "maximum": 1000000.0,
+                        "minimum": 0.0,
+                        "type": "integer"
+                      },
+                      "level": {
+                        "maximum": 20.0,
+                        "minimum": 1.0,
+                        "type": "integer"
+                      },
+                      "model": {
+                        "description": "A glTF binary (.glb) under models/.",
+                        "pattern": "^([a-z0-9_]+:)?models/[a-z0-9_/.-]+\\.glb$",
+                        "type": "string"
+                      },
+                      "name": {
+                        "description": "Plain text, or @key for a string in lang/.",
+                        "type": "string"
+                      },
+                      "visual": {
+                        "description": "What the level looks like (art direction).",
+                        "type": "string"
+                      }
+                    },
+                    "type": "object"
+                  },
+                  "type": "array"
+                }
+              ],
+              "description": "Upgrade levels: how many, or one object per level."
+            }
+          },
+          "required": [
+            "id",
+            "name",
+            "behaviour",
+            "capacity"
+          ],
+          "type": "object"
+        },
+        {
+          "additionalProperties": false,
+          "properties": {
+            "behaviour": {
+              "const": "sample_stand"
+            },
+            "capacity": {
+              "description": "Items it holds at once (a trash takes everything: 1000000).",
+              "maximum": 1000000.0,
+              "minimum": 1.0,
+              "type": "integer"
+            },
+            "core": {
+              "description": "Counts for the Hardware Overlap Rule.",
+              "type": "boolean"
+            },
+            "follows_room_theme": {
+              "description": "Furniture that follows the room theme (#765): palette cells and the theme colour each takes.",
+              "items": {
+                "additionalProperties": false,
+                "properties": {
+                  "cell": {
+                    "description": "A cell of the appliance atlas palette (appliance_atlas_palette.json).",
+                    "type": "string"
+                  },
+                  "role": {
+                    "description": "The room theme's furniture role it takes: wood, top, upholstery, cloth...",
+                    "type": "string"
+                  },
+                  "shade": {
+                    "description": "Times the role's colour: below 1 a darker tone (default 1).",
+                    "maximum": 4.0,
+                    "minimum": 0.0,
+                    "type": "number"
+                  }
+                },
+                "required": [
+                  "cell",
+                  "role"
+                ],
+                "type": "object"
+              },
+              "type": "array"
+            },
+            "footprint": {
+              "description": "Grid cells it covers."
+            },
+            "icon": {
+              "description": "A PNG under icons/.",
+              "pattern": "^([a-z0-9_]+:)?icons/[a-z0-9_/.-]+\\.png$",
+              "type": "string"
+            },
+            "id": {
+              "description": "This entry's own id.",
+              "pattern": "^[a-z0-9_]{1,64}$",
+              "type": "string"
+            },
+            "model": {
+              "description": "A glTF binary (.glb) under models/.",
+              "pattern": "^([a-z0-9_]+:)?models/[a-z0-9_/.-]+\\.glb$",
+              "type": "string"
+            },
+            "name": {
+              "description": "Plain text, or @key for a string in lang/.",
+              "type": "string"
+            },
+            "particles": {
+              "description": "The 2D particles it gives off while it works (core/work_particles): music_notes, aroma.",
+              "enum": [
+                "none",
+                "music_notes",
+                "aroma",
+                "hearts",
+                "sparkles",
+                "angry",
+                "stinky_gas"
+              ]
+            },
+            "process_icon": {
+              "description": "The picture over it while it works (core/process_icon).",
+              "enum": [
+                "flame",
+                "knife",
+                "whisk",
+                "blender",
+                "toast",
+                "microwave",
+                "press",
+                "sauce",
+                "piping_bag",
+                "sparkle",
+                "heat_waves",
+                "soft_serve",
+                "coffee",
+                "soda",
+                "teapot",
+                "bubbles",
+                "combine",
+                "split",
+                "bag",
+                "power",
+                "music",
+                "tv"
+              ]
+            },
+            "service_mode": {
+              "enum": [
+                "both",
+                "takeaway",
+                "dine_in",
+                "factory"
+              ]
+            },
+            "sounds": {
+              "additionalProperties": false,
+              "description": "Audio cue ids and pitch rules.",
+              "properties": {
+                "burn": {
+                  "type": "string"
+                },
+                "done": {
+                  "type": "string"
+                },
+                "done_pitch": {
+                  "maximum": 24.0,
+                  "minimum": -24.0,
+                  "type": "number"
+                },
+                "loop": {
+                  "type": "string"
+                },
+                "start": {
+                  "type": "string"
+                }
+              },
+              "type": "object"
+            },
+            "surface_top": {
+              "description": "A surface decoration may stand on its top (#571).",
+              "type": "boolean"
+            },
+            "texture": {
+              "description": "Optional texture atlas for this appliance.",
+              "pattern": "^([a-z0-9_]+:)?textures/[a-z0-9_/.-]+\\.png$",
+              "type": "string"
+            },
+            "tiers": {
+              "anyOf": [
+                {
+                  "maximum": 20,
+                  "minimum": 1,
+                  "type": "integer"
+                },
+                {
+                  "items": {
+                    "additionalProperties": false,
+                    "properties": {
+                      "cost": {
+                        "maximum": 1000000.0,
+                        "minimum": 0.0,
+                        "type": "integer"
+                      },
+                      "level": {
+                        "maximum": 20.0,
+                        "minimum": 1.0,
+                        "type": "integer"
+                      },
+                      "model": {
+                        "description": "A glTF binary (.glb) under models/.",
+                        "pattern": "^([a-z0-9_]+:)?models/[a-z0-9_/.-]+\\.glb$",
+                        "type": "string"
+                      },
+                      "name": {
+                        "description": "Plain text, or @key for a string in lang/.",
+                        "type": "string"
+                      },
+                      "visual": {
+                        "description": "What the level looks like (art direction).",
+                        "type": "string"
+                      }
+                    },
+                    "type": "object"
+                  },
+                  "type": "array"
+                }
+              ],
+              "description": "Upgrade levels: how many, or one object per level."
+            }
+          },
+          "required": [
+            "id",
+            "name",
+            "behaviour",
+            "capacity"
+          ],
+          "type": "object"
+        },
+        {
+          "additionalProperties": false,
+          "properties": {
+            "behaviour": {
+              "const": "menu_board"
+            },
+            "capacity": {
+              "description": "Items it holds at once (a trash takes everything: 1000000).",
+              "maximum": 1000000.0,
+              "minimum": 1.0,
+              "type": "integer"
+            },
+            "core": {
+              "description": "Counts for the Hardware Overlap Rule.",
+              "type": "boolean"
+            },
+            "follows_room_theme": {
+              "description": "Furniture that follows the room theme (#765): palette cells and the theme colour each takes.",
+              "items": {
+                "additionalProperties": false,
+                "properties": {
+                  "cell": {
+                    "description": "A cell of the appliance atlas palette (appliance_atlas_palette.json).",
+                    "type": "string"
+                  },
+                  "role": {
+                    "description": "The room theme's furniture role it takes: wood, top, upholstery, cloth...",
+                    "type": "string"
+                  },
+                  "shade": {
+                    "description": "Times the role's colour: below 1 a darker tone (default 1).",
+                    "maximum": 4.0,
+                    "minimum": 0.0,
+                    "type": "number"
+                  }
+                },
+                "required": [
+                  "cell",
+                  "role"
+                ],
+                "type": "object"
+              },
+              "type": "array"
+            },
+            "footprint": {
+              "description": "Grid cells it covers."
+            },
+            "icon": {
+              "description": "A PNG under icons/.",
+              "pattern": "^([a-z0-9_]+:)?icons/[a-z0-9_/.-]+\\.png$",
+              "type": "string"
+            },
+            "id": {
+              "description": "This entry's own id.",
+              "pattern": "^[a-z0-9_]{1,64}$",
+              "type": "string"
+            },
+            "model": {
+              "description": "A glTF binary (.glb) under models/.",
+              "pattern": "^([a-z0-9_]+:)?models/[a-z0-9_/.-]+\\.glb$",
+              "type": "string"
+            },
+            "name": {
+              "description": "Plain text, or @key for a string in lang/.",
+              "type": "string"
+            },
+            "particles": {
+              "description": "The 2D particles it gives off while it works (core/work_particles): music_notes, aroma.",
+              "enum": [
+                "none",
+                "music_notes",
+                "aroma",
+                "hearts",
+                "sparkles",
+                "angry",
+                "stinky_gas"
+              ]
+            },
+            "process_icon": {
+              "description": "The picture over it while it works (core/process_icon).",
+              "enum": [
+                "flame",
+                "knife",
+                "whisk",
+                "blender",
+                "toast",
+                "microwave",
+                "press",
+                "sauce",
+                "piping_bag",
+                "sparkle",
+                "heat_waves",
+                "soft_serve",
+                "coffee",
+                "soda",
+                "teapot",
+                "bubbles",
+                "combine",
+                "split",
+                "bag",
+                "power",
+                "music",
+                "tv"
+              ]
+            },
+            "service_mode": {
+              "enum": [
+                "both",
+                "takeaway",
+                "dine_in",
+                "factory"
+              ]
+            },
+            "sounds": {
+              "additionalProperties": false,
+              "description": "Audio cue ids and pitch rules.",
+              "properties": {
+                "burn": {
+                  "type": "string"
+                },
+                "done": {
+                  "type": "string"
+                },
+                "done_pitch": {
+                  "maximum": 24.0,
+                  "minimum": -24.0,
+                  "type": "number"
+                },
+                "loop": {
+                  "type": "string"
+                },
+                "start": {
+                  "type": "string"
+                }
+              },
+              "type": "object"
+            },
+            "surface_top": {
+              "description": "A surface decoration may stand on its top (#571).",
+              "type": "boolean"
+            },
+            "texture": {
+              "description": "Optional texture atlas for this appliance.",
+              "pattern": "^([a-z0-9_]+:)?textures/[a-z0-9_/.-]+\\.png$",
+              "type": "string"
+            },
+            "tiers": {
+              "anyOf": [
+                {
+                  "maximum": 20,
+                  "minimum": 1,
+                  "type": "integer"
+                },
+                {
+                  "items": {
+                    "additionalProperties": false,
+                    "properties": {
+                      "cost": {
+                        "maximum": 1000000.0,
+                        "minimum": 0.0,
+                        "type": "integer"
+                      },
+                      "level": {
+                        "maximum": 20.0,
+                        "minimum": 1.0,
+                        "type": "integer"
+                      },
+                      "model": {
+                        "description": "A glTF binary (.glb) under models/.",
+                        "pattern": "^([a-z0-9_]+:)?models/[a-z0-9_/.-]+\\.glb$",
+                        "type": "string"
+                      },
+                      "name": {
+                        "description": "Plain text, or @key for a string in lang/.",
+                        "type": "string"
+                      },
+                      "visual": {
+                        "description": "What the level looks like (art direction).",
+                        "type": "string"
+                      }
+                    },
+                    "type": "object"
+                  },
+                  "type": "array"
+                }
+              ],
+              "description": "Upgrade levels: how many, or one object per level."
+            }
+          },
+          "required": [
+            "id",
+            "name",
+            "behaviour",
+            "capacity"
+          ],
+          "type": "object"
+        },
+        {
+          "additionalProperties": false,
+          "properties": {
+            "behaviour": {
+              "const": "diffuser"
+            },
+            "capacity": {
+              "description": "Items it holds at once (a trash takes everything: 1000000).",
+              "maximum": 1000000.0,
+              "minimum": 1.0,
+              "type": "integer"
+            },
+            "core": {
+              "description": "Counts for the Hardware Overlap Rule.",
+              "type": "boolean"
+            },
+            "follows_room_theme": {
+              "description": "Furniture that follows the room theme (#765): palette cells and the theme colour each takes.",
+              "items": {
+                "additionalProperties": false,
+                "properties": {
+                  "cell": {
+                    "description": "A cell of the appliance atlas palette (appliance_atlas_palette.json).",
+                    "type": "string"
+                  },
+                  "role": {
+                    "description": "The room theme's furniture role it takes: wood, top, upholstery, cloth...",
+                    "type": "string"
+                  },
+                  "shade": {
+                    "description": "Times the role's colour: below 1 a darker tone (default 1).",
+                    "maximum": 4.0,
+                    "minimum": 0.0,
+                    "type": "number"
+                  }
+                },
+                "required": [
+                  "cell",
+                  "role"
+                ],
+                "type": "object"
+              },
+              "type": "array"
+            },
+            "footprint": {
+              "description": "Grid cells it covers."
+            },
+            "icon": {
+              "description": "A PNG under icons/.",
+              "pattern": "^([a-z0-9_]+:)?icons/[a-z0-9_/.-]+\\.png$",
+              "type": "string"
+            },
+            "id": {
+              "description": "This entry's own id.",
+              "pattern": "^[a-z0-9_]{1,64}$",
+              "type": "string"
+            },
+            "model": {
+              "description": "A glTF binary (.glb) under models/.",
+              "pattern": "^([a-z0-9_]+:)?models/[a-z0-9_/.-]+\\.glb$",
+              "type": "string"
+            },
+            "name": {
+              "description": "Plain text, or @key for a string in lang/.",
+              "type": "string"
+            },
+            "particles": {
+              "description": "The 2D particles it gives off while it works (core/work_particles): music_notes, aroma.",
+              "enum": [
+                "none",
+                "music_notes",
+                "aroma",
+                "hearts",
+                "sparkles",
+                "angry",
+                "stinky_gas"
+              ]
+            },
+            "process_icon": {
+              "description": "The picture over it while it works (core/process_icon).",
+              "enum": [
+                "flame",
+                "knife",
+                "whisk",
+                "blender",
+                "toast",
+                "microwave",
+                "press",
+                "sauce",
+                "piping_bag",
+                "sparkle",
+                "heat_waves",
+                "soft_serve",
+                "coffee",
+                "soda",
+                "teapot",
+                "bubbles",
+                "combine",
+                "split",
+                "bag",
+                "power",
+                "music",
+                "tv"
+              ]
+            },
+            "service_mode": {
+              "enum": [
+                "both",
+                "takeaway",
+                "dine_in",
+                "factory"
+              ]
+            },
+            "sounds": {
+              "additionalProperties": false,
+              "description": "Audio cue ids and pitch rules.",
+              "properties": {
+                "burn": {
+                  "type": "string"
+                },
+                "done": {
+                  "type": "string"
+                },
+                "done_pitch": {
+                  "maximum": 24.0,
+                  "minimum": -24.0,
+                  "type": "number"
+                },
+                "loop": {
+                  "type": "string"
+                },
+                "start": {
+                  "type": "string"
+                }
+              },
+              "type": "object"
+            },
+            "surface_top": {
+              "description": "A surface decoration may stand on its top (#571).",
+              "type": "boolean"
+            },
+            "texture": {
+              "description": "Optional texture atlas for this appliance.",
+              "pattern": "^([a-z0-9_]+:)?textures/[a-z0-9_/.-]+\\.png$",
+              "type": "string"
+            },
+            "tiers": {
+              "anyOf": [
+                {
+                  "maximum": 20,
+                  "minimum": 1,
+                  "type": "integer"
+                },
+                {
+                  "items": {
+                    "additionalProperties": false,
+                    "properties": {
+                      "cost": {
+                        "maximum": 1000000.0,
+                        "minimum": 0.0,
+                        "type": "integer"
+                      },
+                      "level": {
+                        "maximum": 20.0,
+                        "minimum": 1.0,
+                        "type": "integer"
+                      },
+                      "model": {
+                        "description": "A glTF binary (.glb) under models/.",
+                        "pattern": "^([a-z0-9_]+:)?models/[a-z0-9_/.-]+\\.glb$",
+                        "type": "string"
+                      },
+                      "name": {
+                        "description": "Plain text, or @key for a string in lang/.",
+                        "type": "string"
+                      },
+                      "visual": {
+                        "description": "What the level looks like (art direction).",
+                        "type": "string"
+                      }
+                    },
+                    "type": "object"
+                  },
+                  "type": "array"
+                }
+              ],
+              "description": "Upgrade levels: how many, or one object per level."
+            }
+          },
+          "required": [
+            "id",
+            "name",
+            "behaviour",
+            "capacity"
+          ],
+          "type": "object"
+        },
+        {
+          "additionalProperties": false,
+          "properties": {
+            "behaviour": {
+              "const": "impulse_counter"
+            },
+            "capacity": {
+              "description": "Items it holds at once (a trash takes everything: 1000000).",
+              "maximum": 1000000.0,
+              "minimum": 1.0,
+              "type": "integer"
+            },
+            "core": {
+              "description": "Counts for the Hardware Overlap Rule.",
+              "type": "boolean"
+            },
+            "follows_room_theme": {
+              "description": "Furniture that follows the room theme (#765): palette cells and the theme colour each takes.",
+              "items": {
+                "additionalProperties": false,
+                "properties": {
+                  "cell": {
+                    "description": "A cell of the appliance atlas palette (appliance_atlas_palette.json).",
+                    "type": "string"
+                  },
+                  "role": {
+                    "description": "The room theme's furniture role it takes: wood, top, upholstery, cloth...",
+                    "type": "string"
+                  },
+                  "shade": {
+                    "description": "Times the role's colour: below 1 a darker tone (default 1).",
+                    "maximum": 4.0,
+                    "minimum": 0.0,
+                    "type": "number"
+                  }
+                },
+                "required": [
+                  "cell",
+                  "role"
+                ],
+                "type": "object"
+              },
+              "type": "array"
+            },
+            "footprint": {
+              "description": "Grid cells it covers."
+            },
+            "icon": {
+              "description": "A PNG under icons/.",
+              "pattern": "^([a-z0-9_]+:)?icons/[a-z0-9_/.-]+\\.png$",
+              "type": "string"
+            },
+            "id": {
+              "description": "This entry's own id.",
+              "pattern": "^[a-z0-9_]{1,64}$",
+              "type": "string"
+            },
+            "model": {
+              "description": "A glTF binary (.glb) under models/.",
+              "pattern": "^([a-z0-9_]+:)?models/[a-z0-9_/.-]+\\.glb$",
+              "type": "string"
+            },
+            "name": {
+              "description": "Plain text, or @key for a string in lang/.",
+              "type": "string"
+            },
+            "particles": {
+              "description": "The 2D particles it gives off while it works (core/work_particles): music_notes, aroma.",
+              "enum": [
+                "none",
+                "music_notes",
+                "aroma",
+                "hearts",
+                "sparkles",
+                "angry",
+                "stinky_gas"
+              ]
+            },
+            "process_icon": {
+              "description": "The picture over it while it works (core/process_icon).",
+              "enum": [
+                "flame",
+                "knife",
+                "whisk",
+                "blender",
+                "toast",
+                "microwave",
+                "press",
+                "sauce",
+                "piping_bag",
+                "sparkle",
+                "heat_waves",
+                "soft_serve",
+                "coffee",
+                "soda",
+                "teapot",
+                "bubbles",
+                "combine",
+                "split",
+                "bag",
+                "power",
+                "music",
+                "tv"
+              ]
+            },
+            "service_mode": {
+              "enum": [
+                "both",
+                "takeaway",
+                "dine_in",
+                "factory"
+              ]
+            },
+            "sounds": {
+              "additionalProperties": false,
+              "description": "Audio cue ids and pitch rules.",
+              "properties": {
+                "burn": {
+                  "type": "string"
+                },
+                "done": {
+                  "type": "string"
+                },
+                "done_pitch": {
+                  "maximum": 24.0,
+                  "minimum": -24.0,
+                  "type": "number"
+                },
+                "loop": {
+                  "type": "string"
+                },
+                "start": {
+                  "type": "string"
+                }
+              },
+              "type": "object"
+            },
+            "surface_top": {
+              "description": "A surface decoration may stand on its top (#571).",
+              "type": "boolean"
+            },
+            "texture": {
+              "description": "Optional texture atlas for this appliance.",
+              "pattern": "^([a-z0-9_]+:)?textures/[a-z0-9_/.-]+\\.png$",
+              "type": "string"
+            },
+            "tiers": {
+              "anyOf": [
+                {
+                  "maximum": 20,
+                  "minimum": 1,
+                  "type": "integer"
+                },
+                {
+                  "items": {
+                    "additionalProperties": false,
+                    "properties": {
+                      "cost": {
+                        "maximum": 1000000.0,
+                        "minimum": 0.0,
+                        "type": "integer"
+                      },
+                      "level": {
+                        "maximum": 20.0,
+                        "minimum": 1.0,
+                        "type": "integer"
+                      },
+                      "model": {
+                        "description": "A glTF binary (.glb) under models/.",
+                        "pattern": "^([a-z0-9_]+:)?models/[a-z0-9_/.-]+\\.glb$",
+                        "type": "string"
+                      },
+                      "name": {
+                        "description": "Plain text, or @key for a string in lang/.",
+                        "type": "string"
+                      },
+                      "visual": {
+                        "description": "What the level looks like (art direction).",
+                        "type": "string"
+                      }
+                    },
+                    "type": "object"
+                  },
+                  "type": "array"
+                }
+              ],
+              "description": "Upgrade levels: how many, or one object per level."
+            }
+          },
+          "required": [
+            "id",
+            "name",
+            "behaviour",
+            "capacity"
+          ],
+          "type": "object"
+        },
+        {
+          "additionalProperties": false,
+          "properties": {
+            "behaviour": {
+              "const": "front_door"
+            },
+            "capacity": {
+              "description": "Items it holds at once (a trash takes everything: 1000000).",
+              "maximum": 1000000.0,
+              "minimum": 1.0,
+              "type": "integer"
+            },
+            "core": {
+              "description": "Counts for the Hardware Overlap Rule.",
+              "type": "boolean"
+            },
+            "follows_room_theme": {
+              "description": "Furniture that follows the room theme (#765): palette cells and the theme colour each takes.",
+              "items": {
+                "additionalProperties": false,
+                "properties": {
+                  "cell": {
+                    "description": "A cell of the appliance atlas palette (appliance_atlas_palette.json).",
+                    "type": "string"
+                  },
+                  "role": {
+                    "description": "The room theme's furniture role it takes: wood, top, upholstery, cloth...",
+                    "type": "string"
+                  },
+                  "shade": {
+                    "description": "Times the role's colour: below 1 a darker tone (default 1).",
+                    "maximum": 4.0,
+                    "minimum": 0.0,
+                    "type": "number"
+                  }
+                },
+                "required": [
+                  "cell",
+                  "role"
+                ],
+                "type": "object"
+              },
+              "type": "array"
+            },
+            "footprint": {
+              "description": "Grid cells it covers."
+            },
+            "icon": {
+              "description": "A PNG under icons/.",
+              "pattern": "^([a-z0-9_]+:)?icons/[a-z0-9_/.-]+\\.png$",
+              "type": "string"
+            },
+            "id": {
+              "description": "This entry's own id.",
+              "pattern": "^[a-z0-9_]{1,64}$",
+              "type": "string"
+            },
+            "model": {
+              "description": "A glTF binary (.glb) under models/.",
+              "pattern": "^([a-z0-9_]+:)?models/[a-z0-9_/.-]+\\.glb$",
+              "type": "string"
+            },
+            "name": {
+              "description": "Plain text, or @key for a string in lang/.",
+              "type": "string"
+            },
+            "particles": {
+              "description": "The 2D particles it gives off while it works (core/work_particles): music_notes, aroma.",
+              "enum": [
+                "none",
+                "music_notes",
+                "aroma",
+                "hearts",
+                "sparkles",
+                "angry",
+                "stinky_gas"
+              ]
+            },
+            "process_icon": {
+              "description": "The picture over it while it works (core/process_icon).",
+              "enum": [
+                "flame",
+                "knife",
+                "whisk",
+                "blender",
+                "toast",
+                "microwave",
+                "press",
+                "sauce",
+                "piping_bag",
+                "sparkle",
+                "heat_waves",
+                "soft_serve",
+                "coffee",
+                "soda",
+                "teapot",
+                "bubbles",
+                "combine",
+                "split",
+                "bag",
+                "power",
+                "music",
+                "tv"
+              ]
+            },
+            "service_mode": {
+              "enum": [
+                "both",
+                "takeaway",
+                "dine_in",
+                "factory"
+              ]
+            },
+            "sounds": {
+              "additionalProperties": false,
+              "description": "Audio cue ids and pitch rules.",
+              "properties": {
+                "burn": {
+                  "type": "string"
+                },
+                "done": {
+                  "type": "string"
+                },
+                "done_pitch": {
+                  "maximum": 24.0,
+                  "minimum": -24.0,
+                  "type": "number"
+                },
+                "loop": {
+                  "type": "string"
+                },
+                "start": {
+                  "type": "string"
+                }
+              },
+              "type": "object"
+            },
+            "surface_top": {
+              "description": "A surface decoration may stand on its top (#571).",
+              "type": "boolean"
+            },
+            "texture": {
+              "description": "Optional texture atlas for this appliance.",
+              "pattern": "^([a-z0-9_]+:)?textures/[a-z0-9_/.-]+\\.png$",
+              "type": "string"
+            },
+            "tiers": {
+              "anyOf": [
+                {
+                  "maximum": 20,
+                  "minimum": 1,
+                  "type": "integer"
+                },
+                {
+                  "items": {
+                    "additionalProperties": false,
+                    "properties": {
+                      "cost": {
+                        "maximum": 1000000.0,
+                        "minimum": 0.0,
+                        "type": "integer"
+                      },
+                      "level": {
+                        "maximum": 20.0,
+                        "minimum": 1.0,
+                        "type": "integer"
+                      },
+                      "model": {
+                        "description": "A glTF binary (.glb) under models/.",
+                        "pattern": "^([a-z0-9_]+:)?models/[a-z0-9_/.-]+\\.glb$",
+                        "type": "string"
+                      },
+                      "name": {
+                        "description": "Plain text, or @key for a string in lang/.",
+                        "type": "string"
+                      },
+                      "visual": {
+                        "description": "What the level looks like (art direction).",
+                        "type": "string"
+                      }
+                    },
+                    "type": "object"
+                  },
+                  "type": "array"
+                }
+              ],
+              "description": "Upgrade levels: how many, or one object per level."
+            }
+          },
+          "required": [
+            "id",
+            "name",
+            "behaviour",
+            "capacity"
+          ],
+          "type": "object"
+        },
+        {
+          "additionalProperties": false,
+          "properties": {
+            "behaviour": {
+              "const": "combiner"
+            },
+            "capacity": {
+              "description": "Items it holds at once (a trash takes everything: 1000000).",
+              "maximum": 1000000.0,
+              "minimum": 1.0,
+              "type": "integer"
+            },
+            "core": {
+              "description": "Counts for the Hardware Overlap Rule.",
+              "type": "boolean"
+            },
+            "follows_room_theme": {
+              "description": "Furniture that follows the room theme (#765): palette cells and the theme colour each takes.",
+              "items": {
+                "additionalProperties": false,
+                "properties": {
+                  "cell": {
+                    "description": "A cell of the appliance atlas palette (appliance_atlas_palette.json).",
+                    "type": "string"
+                  },
+                  "role": {
+                    "description": "The room theme's furniture role it takes: wood, top, upholstery, cloth...",
+                    "type": "string"
+                  },
+                  "shade": {
+                    "description": "Times the role's colour: below 1 a darker tone (default 1).",
+                    "maximum": 4.0,
+                    "minimum": 0.0,
+                    "type": "number"
+                  }
+                },
+                "required": [
+                  "cell",
+                  "role"
+                ],
+                "type": "object"
+              },
+              "type": "array"
+            },
+            "footprint": {
+              "description": "Grid cells it covers."
+            },
+            "icon": {
+              "description": "A PNG under icons/.",
+              "pattern": "^([a-z0-9_]+:)?icons/[a-z0-9_/.-]+\\.png$",
+              "type": "string"
+            },
+            "id": {
+              "description": "This entry's own id.",
+              "pattern": "^[a-z0-9_]{1,64}$",
+              "type": "string"
+            },
+            "model": {
+              "description": "A glTF binary (.glb) under models/.",
+              "pattern": "^([a-z0-9_]+:)?models/[a-z0-9_/.-]+\\.glb$",
+              "type": "string"
+            },
+            "name": {
+              "description": "Plain text, or @key for a string in lang/.",
+              "type": "string"
+            },
+            "particles": {
+              "description": "The 2D particles it gives off while it works (core/work_particles): music_notes, aroma.",
+              "enum": [
+                "none",
+                "music_notes",
+                "aroma",
+                "hearts",
+                "sparkles",
+                "angry",
+                "stinky_gas"
+              ]
+            },
+            "process_icon": {
+              "description": "The picture over it while it works (core/process_icon).",
+              "enum": [
+                "flame",
+                "knife",
+                "whisk",
+                "blender",
+                "toast",
+                "microwave",
+                "press",
+                "sauce",
+                "piping_bag",
+                "sparkle",
+                "heat_waves",
+                "soft_serve",
+                "coffee",
+                "soda",
+                "teapot",
+                "bubbles",
+                "combine",
+                "split",
+                "bag",
+                "power",
+                "music",
+                "tv"
+              ]
+            },
+            "service_mode": {
+              "enum": [
+                "both",
+                "takeaway",
+                "dine_in",
+                "factory"
+              ]
+            },
+            "sounds": {
+              "additionalProperties": false,
+              "description": "Audio cue ids and pitch rules.",
+              "properties": {
+                "burn": {
+                  "type": "string"
+                },
+                "done": {
+                  "type": "string"
+                },
+                "done_pitch": {
+                  "maximum": 24.0,
+                  "minimum": -24.0,
+                  "type": "number"
+                },
+                "loop": {
+                  "type": "string"
+                },
+                "start": {
+                  "type": "string"
+                }
+              },
+              "type": "object"
+            },
+            "surface_top": {
+              "description": "A surface decoration may stand on its top (#571).",
+              "type": "boolean"
+            },
+            "texture": {
+              "description": "Optional texture atlas for this appliance.",
+              "pattern": "^([a-z0-9_]+:)?textures/[a-z0-9_/.-]+\\.png$",
+              "type": "string"
+            },
+            "tiers": {
+              "anyOf": [
+                {
+                  "maximum": 20,
+                  "minimum": 1,
+                  "type": "integer"
+                },
+                {
+                  "items": {
+                    "additionalProperties": false,
+                    "properties": {
+                      "auto_grab": {
+                        "description": "Combiner / Splitter: pulls eligible inputs directly from adjacent tiles without a conveyor (#1085).",
+                        "type": "boolean"
+                      },
+                      "cost": {
+                        "maximum": 1000000.0,
+                        "minimum": 0.0,
+                        "type": "integer"
+                      },
+                      "level": {
+                        "maximum": 20.0,
+                        "minimum": 1.0,
+                        "type": "integer"
+                      },
+                      "model": {
+                        "description": "A glTF binary (.glb) under models/.",
+                        "pattern": "^([a-z0-9_]+:)?models/[a-z0-9_/.-]+\\.glb$",
+                        "type": "string"
+                      },
+                      "name": {
+                        "description": "Plain text, or @key for a string in lang/.",
+                        "type": "string"
+                      },
+                      "speed_pct": {
+                        "maximum": 10000.0,
+                        "minimum": 1.0,
+                        "type": "number"
+                      },
+                      "visual": {
+                        "description": "What the level looks like (art direction).",
+                        "type": "string"
+                      }
+                    },
+                    "type": "object"
+                  },
+                  "type": "array"
+                }
+              ],
+              "description": "Upgrade levels: how many, or one object per level."
+            }
+          },
+          "required": [
+            "id",
+            "name",
+            "behaviour",
+            "capacity"
+          ],
+          "type": "object"
+        },
+        {
+          "additionalProperties": false,
+          "properties": {
+            "behaviour": {
+              "const": "splitter"
+            },
+            "capacity": {
+              "description": "Items it holds at once (a trash takes everything: 1000000).",
+              "maximum": 1000000.0,
+              "minimum": 1.0,
+              "type": "integer"
+            },
+            "core": {
+              "description": "Counts for the Hardware Overlap Rule.",
+              "type": "boolean"
+            },
+            "follows_room_theme": {
+              "description": "Furniture that follows the room theme (#765): palette cells and the theme colour each takes.",
+              "items": {
+                "additionalProperties": false,
+                "properties": {
+                  "cell": {
+                    "description": "A cell of the appliance atlas palette (appliance_atlas_palette.json).",
+                    "type": "string"
+                  },
+                  "role": {
+                    "description": "The room theme's furniture role it takes: wood, top, upholstery, cloth...",
+                    "type": "string"
+                  },
+                  "shade": {
+                    "description": "Times the role's colour: below 1 a darker tone (default 1).",
+                    "maximum": 4.0,
+                    "minimum": 0.0,
+                    "type": "number"
+                  }
+                },
+                "required": [
+                  "cell",
+                  "role"
+                ],
+                "type": "object"
+              },
+              "type": "array"
+            },
+            "footprint": {
+              "description": "Grid cells it covers."
+            },
+            "icon": {
+              "description": "A PNG under icons/.",
+              "pattern": "^([a-z0-9_]+:)?icons/[a-z0-9_/.-]+\\.png$",
+              "type": "string"
+            },
+            "id": {
+              "description": "This entry's own id.",
+              "pattern": "^[a-z0-9_]{1,64}$",
+              "type": "string"
+            },
+            "model": {
+              "description": "A glTF binary (.glb) under models/.",
+              "pattern": "^([a-z0-9_]+:)?models/[a-z0-9_/.-]+\\.glb$",
+              "type": "string"
+            },
+            "name": {
+              "description": "Plain text, or @key for a string in lang/.",
+              "type": "string"
+            },
+            "particles": {
+              "description": "The 2D particles it gives off while it works (core/work_particles): music_notes, aroma.",
+              "enum": [
+                "none",
+                "music_notes",
+                "aroma",
+                "hearts",
+                "sparkles",
+                "angry",
+                "stinky_gas"
+              ]
+            },
+            "process_icon": {
+              "description": "The picture over it while it works (core/process_icon).",
+              "enum": [
+                "flame",
+                "knife",
+                "whisk",
+                "blender",
+                "toast",
+                "microwave",
+                "press",
+                "sauce",
+                "piping_bag",
+                "sparkle",
+                "heat_waves",
+                "soft_serve",
+                "coffee",
+                "soda",
+                "teapot",
+                "bubbles",
+                "combine",
+                "split",
+                "bag",
+                "power",
+                "music",
+                "tv"
+              ]
+            },
+            "service_mode": {
+              "enum": [
+                "both",
+                "takeaway",
+                "dine_in",
+                "factory"
+              ]
+            },
+            "sounds": {
+              "additionalProperties": false,
+              "description": "Audio cue ids and pitch rules.",
+              "properties": {
+                "burn": {
+                  "type": "string"
+                },
+                "done": {
+                  "type": "string"
+                },
+                "done_pitch": {
+                  "maximum": 24.0,
+                  "minimum": -24.0,
+                  "type": "number"
+                },
+                "loop": {
+                  "type": "string"
+                },
+                "start": {
+                  "type": "string"
+                }
+              },
+              "type": "object"
+            },
+            "surface_top": {
+              "description": "A surface decoration may stand on its top (#571).",
+              "type": "boolean"
+            },
+            "texture": {
+              "description": "Optional texture atlas for this appliance.",
+              "pattern": "^([a-z0-9_]+:)?textures/[a-z0-9_/.-]+\\.png$",
+              "type": "string"
+            },
+            "tiers": {
+              "anyOf": [
+                {
+                  "maximum": 20,
+                  "minimum": 1,
+                  "type": "integer"
+                },
+                {
+                  "items": {
+                    "additionalProperties": false,
+                    "properties": {
+                      "auto_grab": {
+                        "description": "Combiner / Splitter: pulls eligible inputs directly from adjacent tiles without a conveyor (#1085).",
+                        "type": "boolean"
+                      },
+                      "cost": {
+                        "maximum": 1000000.0,
+                        "minimum": 0.0,
+                        "type": "integer"
+                      },
+                      "level": {
+                        "maximum": 20.0,
+                        "minimum": 1.0,
+                        "type": "integer"
+                      },
+                      "model": {
+                        "description": "A glTF binary (.glb) under models/.",
+                        "pattern": "^([a-z0-9_]+:)?models/[a-z0-9_/.-]+\\.glb$",
+                        "type": "string"
+                      },
+                      "name": {
+                        "description": "Plain text, or @key for a string in lang/.",
+                        "type": "string"
+                      },
+                      "speed_pct": {
+                        "maximum": 10000.0,
+                        "minimum": 1.0,
+                        "type": "number"
+                      },
+                      "visual": {
+                        "description": "What the level looks like (art direction).",
+                        "type": "string"
+                      }
+                    },
+                    "type": "object"
+                  },
+                  "type": "array"
+                }
+              ],
+              "description": "Upgrade levels: how many, or one object per level."
+            }
+          },
+          "required": [
+            "id",
+            "name",
+            "behaviour",
+            "capacity"
+          ],
+          "type": "object"
+        },
+        {
+          "additionalProperties": false,
+          "properties": {
+            "behaviour": {
+              "const": "robot_hand"
+            },
+            "capacity": {
+              "description": "Items it holds at once (a trash takes everything: 1000000).",
+              "maximum": 1000000.0,
+              "minimum": 1.0,
+              "type": "integer"
+            },
+            "core": {
+              "description": "Counts for the Hardware Overlap Rule.",
+              "type": "boolean"
+            },
+            "follows_room_theme": {
+              "description": "Furniture that follows the room theme (#765): palette cells and the theme colour each takes.",
+              "items": {
+                "additionalProperties": false,
+                "properties": {
+                  "cell": {
+                    "description": "A cell of the appliance atlas palette (appliance_atlas_palette.json).",
+                    "type": "string"
+                  },
+                  "role": {
+                    "description": "The room theme's furniture role it takes: wood, top, upholstery, cloth...",
+                    "type": "string"
+                  },
+                  "shade": {
+                    "description": "Times the role's colour: below 1 a darker tone (default 1).",
+                    "maximum": 4.0,
+                    "minimum": 0.0,
+                    "type": "number"
+                  }
+                },
+                "required": [
+                  "cell",
+                  "role"
+                ],
+                "type": "object"
+              },
+              "type": "array"
+            },
+            "footprint": {
+              "description": "Grid cells it covers."
+            },
+            "icon": {
+              "description": "A PNG under icons/.",
+              "pattern": "^([a-z0-9_]+:)?icons/[a-z0-9_/.-]+\\.png$",
+              "type": "string"
+            },
+            "id": {
+              "description": "This entry's own id.",
+              "pattern": "^[a-z0-9_]{1,64}$",
+              "type": "string"
+            },
+            "model": {
+              "description": "A glTF binary (.glb) under models/.",
+              "pattern": "^([a-z0-9_]+:)?models/[a-z0-9_/.-]+\\.glb$",
+              "type": "string"
+            },
+            "name": {
+              "description": "Plain text, or @key for a string in lang/.",
+              "type": "string"
+            },
+            "particles": {
+              "description": "The 2D particles it gives off while it works (core/work_particles): music_notes, aroma.",
+              "enum": [
+                "none",
+                "music_notes",
+                "aroma",
+                "hearts",
+                "sparkles",
+                "angry",
+                "stinky_gas"
+              ]
+            },
+            "process_icon": {
+              "description": "The picture over it while it works (core/process_icon).",
+              "enum": [
+                "flame",
+                "knife",
+                "whisk",
+                "blender",
+                "toast",
+                "microwave",
+                "press",
+                "sauce",
+                "piping_bag",
+                "sparkle",
+                "heat_waves",
+                "soft_serve",
+                "coffee",
+                "soda",
+                "teapot",
+                "bubbles",
+                "combine",
+                "split",
+                "bag",
+                "power",
+                "music",
+                "tv"
+              ]
+            },
+            "service_mode": {
+              "enum": [
+                "both",
+                "takeaway",
+                "dine_in",
+                "factory"
+              ]
+            },
+            "sounds": {
+              "additionalProperties": false,
+              "description": "Audio cue ids and pitch rules.",
+              "properties": {
+                "burn": {
+                  "type": "string"
+                },
+                "done": {
+                  "type": "string"
+                },
+                "done_pitch": {
+                  "maximum": 24.0,
+                  "minimum": -24.0,
+                  "type": "number"
+                },
+                "loop": {
+                  "type": "string"
+                },
+                "start": {
+                  "type": "string"
+                }
+              },
+              "type": "object"
+            },
+            "surface_top": {
+              "description": "A surface decoration may stand on its top (#571).",
+              "type": "boolean"
+            },
+            "texture": {
+              "description": "Optional texture atlas for this appliance.",
+              "pattern": "^([a-z0-9_]+:)?textures/[a-z0-9_/.-]+\\.png$",
+              "type": "string"
+            },
+            "tiers": {
+              "anyOf": [
+                {
+                  "maximum": 20,
+                  "minimum": 1,
+                  "type": "integer"
+                },
+                {
+                  "items": {
+                    "additionalProperties": false,
+                    "properties": {
+                      "cost": {
+                        "maximum": 1000000.0,
+                        "minimum": 0.0,
+                        "type": "integer"
+                      },
+                      "level": {
+                        "maximum": 20.0,
+                        "minimum": 1.0,
+                        "type": "integer"
+                      },
+                      "model": {
+                        "description": "A glTF binary (.glb) under models/.",
+                        "pattern": "^([a-z0-9_]+:)?models/[a-z0-9_/.-]+\\.glb$",
+                        "type": "string"
+                      },
+                      "name": {
+                        "description": "Plain text, or @key for a string in lang/.",
+                        "type": "string"
+                      },
+                      "reach_dirs": {
+                        "description": "Robot Hand: the neighbours it works: 1 (the tile it faces), 4 (its sides) or 8.",
+                        "maximum": 8.0,
+                        "minimum": 1.0,
+                        "type": "integer"
+                      },
+                      "speed_pct": {
+                        "maximum": 10000.0,
+                        "minimum": 1.0,
+                        "type": "number"
+                      },
+                      "visual": {
+                        "description": "What the level looks like (art direction).",
+                        "type": "string"
+                      }
+                    },
+                    "type": "object"
+                  },
+                  "type": "array"
+                }
+              ],
+              "description": "Upgrade levels: how many, or one object per level."
+            }
+          },
+          "required": [
+            "id",
+            "name",
+            "behaviour",
+            "capacity"
+          ],
+          "type": "object"
+        },
+        {
+          "additionalProperties": false,
+          "properties": {
+            "behaviour": {
+              "const": "robot_butler"
+            },
+            "capacity": {
+              "description": "Items it holds at once (a trash takes everything: 1000000).",
+              "maximum": 1000000.0,
+              "minimum": 1.0,
+              "type": "integer"
+            },
+            "core": {
+              "description": "Counts for the Hardware Overlap Rule.",
+              "type": "boolean"
+            },
+            "follows_room_theme": {
+              "description": "Furniture that follows the room theme (#765): palette cells and the theme colour each takes.",
+              "items": {
+                "additionalProperties": false,
+                "properties": {
+                  "cell": {
+                    "description": "A cell of the appliance atlas palette (appliance_atlas_palette.json).",
+                    "type": "string"
+                  },
+                  "role": {
+                    "description": "The room theme's furniture role it takes: wood, top, upholstery, cloth...",
+                    "type": "string"
+                  },
+                  "shade": {
+                    "description": "Times the role's colour: below 1 a darker tone (default 1).",
+                    "maximum": 4.0,
+                    "minimum": 0.0,
+                    "type": "number"
+                  }
+                },
+                "required": [
+                  "cell",
+                  "role"
+                ],
+                "type": "object"
+              },
+              "type": "array"
+            },
+            "footprint": {
+              "description": "Grid cells it covers."
+            },
+            "icon": {
+              "description": "A PNG under icons/.",
+              "pattern": "^([a-z0-9_]+:)?icons/[a-z0-9_/.-]+\\.png$",
+              "type": "string"
+            },
+            "id": {
+              "description": "This entry's own id.",
+              "pattern": "^[a-z0-9_]{1,64}$",
+              "type": "string"
+            },
+            "model": {
+              "description": "A glTF binary (.glb) under models/.",
+              "pattern": "^([a-z0-9_]+:)?models/[a-z0-9_/.-]+\\.glb$",
+              "type": "string"
+            },
+            "name": {
+              "description": "Plain text, or @key for a string in lang/.",
+              "type": "string"
+            },
+            "particles": {
+              "description": "The 2D particles it gives off while it works (core/work_particles): music_notes, aroma.",
+              "enum": [
+                "none",
+                "music_notes",
+                "aroma",
+                "hearts",
+                "sparkles",
+                "angry",
+                "stinky_gas"
+              ]
+            },
+            "process_icon": {
+              "description": "The picture over it while it works (core/process_icon).",
+              "enum": [
+                "flame",
+                "knife",
+                "whisk",
+                "blender",
+                "toast",
+                "microwave",
+                "press",
+                "sauce",
+                "piping_bag",
+                "sparkle",
+                "heat_waves",
+                "soft_serve",
+                "coffee",
+                "soda",
+                "teapot",
+                "bubbles",
+                "combine",
+                "split",
+                "bag",
+                "power",
+                "music",
+                "tv"
+              ]
+            },
+            "service_mode": {
+              "enum": [
+                "both",
+                "takeaway",
+                "dine_in",
+                "factory"
+              ]
+            },
+            "sounds": {
+              "additionalProperties": false,
+              "description": "Audio cue ids and pitch rules.",
+              "properties": {
+                "burn": {
+                  "type": "string"
+                },
+                "done": {
+                  "type": "string"
+                },
+                "done_pitch": {
+                  "maximum": 24.0,
+                  "minimum": -24.0,
+                  "type": "number"
+                },
+                "loop": {
+                  "type": "string"
+                },
+                "start": {
+                  "type": "string"
+                }
+              },
+              "type": "object"
+            },
+            "surface_top": {
+              "description": "A surface decoration may stand on its top (#571).",
+              "type": "boolean"
+            },
+            "texture": {
+              "description": "Optional texture atlas for this appliance.",
+              "pattern": "^([a-z0-9_]+:)?textures/[a-z0-9_/.-]+\\.png$",
+              "type": "string"
+            },
+            "tiers": {
+              "anyOf": [
+                {
+                  "maximum": 20,
+                  "minimum": 1,
+                  "type": "integer"
+                },
+                {
+                  "items": {
+                    "additionalProperties": false,
+                    "properties": {
+                      "battery_s": {
+                        "description": "A robot's station: seconds its robot runs on a full charge.",
+                        "maximum": 3600.0,
+                        "minimum": 1.0,
+                        "type": "number"
+                      },
+                      "cost": {
+                        "maximum": 1000000.0,
+                        "minimum": 0.0,
+                        "type": "integer"
+                      },
+                      "level": {
+                        "maximum": 20.0,
+                        "minimum": 1.0,
+                        "type": "integer"
+                      },
+                      "model": {
+                        "description": "A glTF binary (.glb) under models/.",
+                        "pattern": "^([a-z0-9_]+:)?models/[a-z0-9_/.-]+\\.glb$",
+                        "type": "string"
+                      },
+                      "name": {
+                        "description": "Plain text, or @key for a string in lang/.",
+                        "type": "string"
+                      },
+                      "visual": {
+                        "description": "What the level looks like (art direction).",
+                        "type": "string"
+                      },
+                      "walk_pct": {
+                        "description": "Robot Butler Station: how fast its butler walks.",
+                        "maximum": 10000.0,
+                        "minimum": 1.0,
+                        "type": "number"
+                      },
+                      "wrap_takeout": {
+                        "description": "Robot Butler: can wrap handed-over Takeout orders.",
+                        "type": "boolean"
+                      }
+                    },
+                    "type": "object"
+                  },
+                  "type": "array"
+                }
+              ],
+              "description": "Upgrade levels: how many, or one object per level."
+            }
+          },
+          "required": [
+            "id",
+            "name",
+            "behaviour",
+            "capacity"
+          ],
+          "type": "object"
+        },
+        {
+          "additionalProperties": false,
+          "properties": {
+            "animation": {
+              "description": "Decoration: the motion it plays (bounce_music, tv_screen and groove_glow while switched on).",
+              "enum": [
+                "none",
+                "bounce_music",
+                "tv_screen",
+                "groove_glow",
+                "paw_wave",
+                "candle_flicker",
+                "neon_pulse",
+                "lamp_glow",
+                "water_shimmer",
+                "tank_shimmer"
+              ]
+            },
+            "behaviour": {
+              "const": "decoration"
+            },
+            "capacity": {
+              "description": "Items it holds at once (a trash takes everything: 1000000).",
+              "maximum": 1000000.0,
+              "minimum": 1.0,
+              "type": "integer"
+            },
+            "core": {
+              "description": "Counts for the Hardware Overlap Rule.",
+              "type": "boolean"
+            },
+            "display_scale": {
+              "description": "Decoration: how much bigger than authored it is drawn (default 1).",
+              "maximum": 10.0,
+              "minimum": 0.1,
+              "type": "number"
+            },
+            "follows_room_theme": {
+              "description": "Furniture that follows the room theme (#765): palette cells and the theme colour each takes.",
+              "items": {
+                "additionalProperties": false,
+                "properties": {
+                  "cell": {
+                    "description": "A cell of the appliance atlas palette (appliance_atlas_palette.json).",
+                    "type": "string"
+                  },
+                  "role": {
+                    "description": "The room theme's furniture role it takes: wood, top, upholstery, cloth...",
+                    "type": "string"
+                  },
+                  "shade": {
+                    "description": "Times the role's colour: below 1 a darker tone (default 1).",
+                    "maximum": 4.0,
+                    "minimum": 0.0,
+                    "type": "number"
+                  }
+                },
+                "required": [
+                  "cell",
+                  "role"
+                ],
+                "type": "object"
+              },
+              "type": "array"
+            },
+            "footprint": {
+              "description": "Grid cells it covers."
+            },
+            "icon": {
+              "description": "A PNG under icons/.",
+              "pattern": "^([a-z0-9_]+:)?icons/[a-z0-9_/.-]+\\.png$",
+              "type": "string"
+            },
+            "id": {
+              "description": "This entry's own id.",
+              "pattern": "^[a-z0-9_]{1,64}$",
+              "type": "string"
+            },
+            "instrument": {
+              "additionalProperties": false,
+              "description": "Decoration: a playable instrument (#958).",
+              "properties": {
+                "part": {
+                  "description": "The band song part it plays (economy band.songs stems), #958.",
+                  "type": "string"
+                },
+                "pose": {
+                  "description": "How a chef or customer plays it (render/animal_rig).",
+                  "enum": [
+                    "none",
+                    "keys",
+                    "guitar",
+                    "bass",
+                    "upright_bass",
+                    "cello",
+                    "violin",
+                    "horn",
+                    "mic",
+                    "drums",
+                    "pads"
+                  ]
+                },
+                "seat": {
+                  "description": "[x, y]: where the musician is, tiles from its centre (+y its front)."
+                },
+                "seat_h": {
+                  "description": "Metres a seated musician sits up.",
+                  "maximum": 2.0,
+                  "minimum": 0.0,
+                  "type": "number"
+                },
+                "seat_turn": {
+                  "description": "The musician's facing, degrees from facing out (180: the instrument).",
+                  "maximum": 360.0,
+                  "minimum": -360.0,
+                  "type": "number"
+                }
+              },
+              "required": [
+                "part",
+                "pose"
+              ],
+              "type": "object"
+            },
+            "model": {
+              "description": "A glTF binary (.glb) under models/.",
+              "pattern": "^([a-z0-9_]+:)?models/[a-z0-9_/.-]+\\.glb$",
+              "type": "string"
+            },
+            "name": {
+              "description": "Plain text, or @key for a string in lang/.",
+              "type": "string"
+            },
+            "particles": {
+              "description": "The 2D particles it gives off while it works (core/work_particles): music_notes, aroma.",
+              "enum": [
+                "none",
+                "music_notes",
+                "aroma",
+                "hearts",
+                "sparkles",
+                "angry",
+                "stinky_gas"
+              ]
+            },
+            "patience_pct": {
+              "description": "Decoration: how much slower customer patience runs while it counts.",
+              "maximum": 100.0,
+              "minimum": 0.0,
+              "type": "number"
+            },
+            "placement": {
+              "description": "Decoration: where it goes (#115).",
+              "enum": [
+                "wall",
+                "surface",
+                "tile",
+                "multi",
+                "rug"
+              ]
+            },
+            "price": {
+              "description": "Decoration: its price in run cash.",
+              "maximum": 1000000.0,
+              "minimum": 0.0,
+              "type": "integer"
+            },
+            "process_icon": {
+              "description": "The picture over it while it works (core/process_icon).",
+              "enum": [
+                "flame",
+                "knife",
+                "whisk",
+                "blender",
+                "toast",
+                "microwave",
+                "press",
+                "sauce",
+                "piping_bag",
+                "sparkle",
+                "heat_waves",
+                "soft_serve",
+                "coffee",
+                "soda",
+                "teapot",
+                "bubbles",
+                "combine",
+                "split",
+                "bag",
+                "power",
+                "music",
+                "tv"
+              ]
+            },
+            "service_mode": {
+              "enum": [
+                "both",
+                "takeaway",
+                "dine_in",
+                "factory"
+              ]
+            },
+            "sounds": {
+              "additionalProperties": false,
+              "description": "Audio cue ids and pitch rules.",
+              "properties": {
+                "burn": {
+                  "type": "string"
+                },
+                "done": {
+                  "type": "string"
+                },
+                "done_pitch": {
+                  "maximum": 24.0,
+                  "minimum": -24.0,
+                  "type": "number"
+                },
+                "loop": {
+                  "type": "string"
+                },
+                "start": {
+                  "type": "string"
+                }
+              },
+              "type": "object"
+            },
+            "surface_top": {
+              "description": "A surface decoration may stand on its top (#571).",
+              "type": "boolean"
+            },
+            "switch_s": {
+              "description": "Decoration: seconds one switch-on plays (radio, TV, jukebox); 0 always counts.",
+              "maximum": 3600.0,
+              "minimum": 0.0,
+              "type": "number"
+            },
+            "texture": {
+              "description": "Optional texture atlas for this appliance.",
+              "pattern": "^([a-z0-9_]+:)?textures/[a-z0-9_/.-]+\\.png$",
+              "type": "string"
+            },
+            "tiers": {
+              "anyOf": [
+                {
+                  "maximum": 20,
+                  "minimum": 1,
+                  "type": "integer"
+                },
+                {
+                  "items": {
+                    "additionalProperties": false,
+                    "properties": {
+                      "cost": {
+                        "maximum": 1000000.0,
+                        "minimum": 0.0,
+                        "type": "integer"
+                      },
+                      "level": {
+                        "maximum": 20.0,
+                        "minimum": 1.0,
+                        "type": "integer"
+                      },
+                      "model": {
+                        "description": "A glTF binary (.glb) under models/.",
+                        "pattern": "^([a-z0-9_]+:)?models/[a-z0-9_/.-]+\\.glb$",
+                        "type": "string"
+                      },
+                      "name": {
+                        "description": "Plain text, or @key for a string in lang/.",
+                        "type": "string"
+                      },
+                      "visual": {
+                        "description": "What the level looks like (art direction).",
+                        "type": "string"
+                      }
+                    },
+                    "type": "object"
+                  },
+                  "type": "array"
+                }
+              ],
+              "description": "Upgrade levels: how many, or one object per level."
+            }
+          },
+          "required": [
+            "id",
+            "name",
+            "behaviour",
+            "capacity"
+          ],
+          "type": "object"
+        },
+        {
+          "additionalProperties": false,
+          "properties": {
+            "behaviour": {
+              "const": "robot_cleaner"
+            },
+            "capacity": {
+              "description": "Items it holds at once (a trash takes everything: 1000000).",
+              "maximum": 1000000.0,
+              "minimum": 1.0,
+              "type": "integer"
+            },
+            "core": {
+              "description": "Counts for the Hardware Overlap Rule.",
+              "type": "boolean"
+            },
+            "follows_room_theme": {
+              "description": "Furniture that follows the room theme (#765): palette cells and the theme colour each takes.",
+              "items": {
+                "additionalProperties": false,
+                "properties": {
+                  "cell": {
+                    "description": "A cell of the appliance atlas palette (appliance_atlas_palette.json).",
+                    "type": "string"
+                  },
+                  "role": {
+                    "description": "The room theme's furniture role it takes: wood, top, upholstery, cloth...",
+                    "type": "string"
+                  },
+                  "shade": {
+                    "description": "Times the role's colour: below 1 a darker tone (default 1).",
+                    "maximum": 4.0,
+                    "minimum": 0.0,
+                    "type": "number"
+                  }
+                },
+                "required": [
+                  "cell",
+                  "role"
+                ],
+                "type": "object"
+              },
+              "type": "array"
+            },
+            "footprint": {
+              "description": "Grid cells it covers."
+            },
+            "icon": {
+              "description": "A PNG under icons/.",
+              "pattern": "^([a-z0-9_]+:)?icons/[a-z0-9_/.-]+\\.png$",
+              "type": "string"
+            },
+            "id": {
+              "description": "This entry's own id.",
+              "pattern": "^[a-z0-9_]{1,64}$",
+              "type": "string"
+            },
+            "model": {
+              "description": "A glTF binary (.glb) under models/.",
+              "pattern": "^([a-z0-9_]+:)?models/[a-z0-9_/.-]+\\.glb$",
+              "type": "string"
+            },
+            "name": {
+              "description": "Plain text, or @key for a string in lang/.",
+              "type": "string"
+            },
+            "particles": {
+              "description": "The 2D particles it gives off while it works (core/work_particles): music_notes, aroma.",
+              "enum": [
+                "none",
+                "music_notes",
+                "aroma",
+                "hearts",
+                "sparkles",
+                "angry",
+                "stinky_gas"
+              ]
+            },
+            "process_icon": {
+              "description": "The picture over it while it works (core/process_icon).",
+              "enum": [
+                "flame",
+                "knife",
+                "whisk",
+                "blender",
+                "toast",
+                "microwave",
+                "press",
+                "sauce",
+                "piping_bag",
+                "sparkle",
+                "heat_waves",
+                "soft_serve",
+                "coffee",
+                "soda",
+                "teapot",
+                "bubbles",
+                "combine",
+                "split",
+                "bag",
+                "power",
+                "music",
+                "tv"
+              ]
+            },
+            "service_mode": {
+              "enum": [
+                "both",
+                "takeaway",
+                "dine_in",
+                "factory"
+              ]
+            },
+            "sounds": {
+              "additionalProperties": false,
+              "description": "Audio cue ids and pitch rules.",
+              "properties": {
+                "burn": {
+                  "type": "string"
+                },
+                "done": {
+                  "type": "string"
+                },
+                "done_pitch": {
+                  "maximum": 24.0,
+                  "minimum": -24.0,
+                  "type": "number"
+                },
+                "loop": {
+                  "type": "string"
+                },
+                "start": {
+                  "type": "string"
+                }
+              },
+              "type": "object"
+            },
+            "surface_top": {
+              "description": "A surface decoration may stand on its top (#571).",
+              "type": "boolean"
+            },
+            "texture": {
+              "description": "Optional texture atlas for this appliance.",
+              "pattern": "^([a-z0-9_]+:)?textures/[a-z0-9_/.-]+\\.png$",
+              "type": "string"
+            },
+            "tiers": {
+              "anyOf": [
+                {
+                  "maximum": 20,
+                  "minimum": 1,
+                  "type": "integer"
+                },
+                {
+                  "items": {
+                    "additionalProperties": false,
+                    "properties": {
+                      "battery_s": {
+                        "description": "A robot's station: seconds its robot runs on a full charge.",
+                        "maximum": 3600.0,
+                        "minimum": 1.0,
+                        "type": "number"
+                      },
+                      "cost": {
+                        "maximum": 1000000.0,
+                        "minimum": 0.0,
+                        "type": "integer"
+                      },
+                      "detect_tiles": {
+                        "description": "Roomba Station: how many tiles round it the roomba spots a mess; 0 roams at random.",
+                        "maximum": 20.0,
+                        "minimum": 0.0,
+                        "type": "integer"
+                      },
+                      "level": {
+                        "maximum": 20.0,
+                        "minimum": 1.0,
+                        "type": "integer"
+                      },
+                      "model": {
+                        "description": "A glTF binary (.glb) under models/.",
+                        "pattern": "^([a-z0-9_]+:)?models/[a-z0-9_/.-]+\\.glb$",
+                        "type": "string"
+                      },
+                      "name": {
+                        "description": "Plain text, or @key for a string in lang/.",
+                        "type": "string"
+                      },
+                      "visual": {
+                        "description": "What the level looks like (art direction).",
+                        "type": "string"
+                      },
+                      "walk_pct": {
+                        "description": "Robot Butler Station: how fast its butler walks.",
+                        "maximum": 10000.0,
+                        "minimum": 1.0,
+                        "type": "number"
+                      }
+                    },
+                    "type": "object"
+                  },
+                  "type": "array"
+                }
+              ],
+              "description": "Upgrade levels: how many, or one object per level."
+            }
+          },
+          "required": [
+            "id",
+            "name",
+            "behaviour",
+            "capacity"
+          ],
+          "type": "object"
+        },
+        {
+          "additionalProperties": false,
+          "properties": {
+            "behaviour": {
+              "const": "stool"
+            },
+            "capacity": {
+              "description": "Items it holds at once (a trash takes everything: 1000000).",
+              "maximum": 1000000.0,
+              "minimum": 1.0,
+              "type": "integer"
+            },
+            "core": {
+              "description": "Counts for the Hardware Overlap Rule.",
+              "type": "boolean"
+            },
+            "follows_room_theme": {
+              "description": "Furniture that follows the room theme (#765): palette cells and the theme colour each takes.",
+              "items": {
+                "additionalProperties": false,
+                "properties": {
+                  "cell": {
+                    "description": "A cell of the appliance atlas palette (appliance_atlas_palette.json).",
+                    "type": "string"
+                  },
+                  "role": {
+                    "description": "The room theme's furniture role it takes: wood, top, upholstery, cloth...",
+                    "type": "string"
+                  },
+                  "shade": {
+                    "description": "Times the role's colour: below 1 a darker tone (default 1).",
+                    "maximum": 4.0,
+                    "minimum": 0.0,
+                    "type": "number"
+                  }
+                },
+                "required": [
+                  "cell",
+                  "role"
+                ],
+                "type": "object"
+              },
+              "type": "array"
+            },
+            "footprint": {
+              "description": "Grid cells it covers."
+            },
+            "icon": {
+              "description": "A PNG under icons/.",
+              "pattern": "^([a-z0-9_]+:)?icons/[a-z0-9_/.-]+\\.png$",
+              "type": "string"
+            },
+            "id": {
+              "description": "This entry's own id.",
+              "pattern": "^[a-z0-9_]{1,64}$",
+              "type": "string"
+            },
+            "model": {
+              "description": "A glTF binary (.glb) under models/.",
+              "pattern": "^([a-z0-9_]+:)?models/[a-z0-9_/.-]+\\.glb$",
+              "type": "string"
+            },
+            "name": {
+              "description": "Plain text, or @key for a string in lang/.",
+              "type": "string"
+            },
+            "particles": {
+              "description": "The 2D particles it gives off while it works (core/work_particles): music_notes, aroma.",
+              "enum": [
+                "none",
+                "music_notes",
+                "aroma",
+                "hearts",
+                "sparkles",
+                "angry",
+                "stinky_gas"
+              ]
+            },
+            "process_icon": {
+              "description": "The picture over it while it works (core/process_icon).",
+              "enum": [
+                "flame",
+                "knife",
+                "whisk",
+                "blender",
+                "toast",
+                "microwave",
+                "press",
+                "sauce",
+                "piping_bag",
+                "sparkle",
+                "heat_waves",
+                "soft_serve",
+                "coffee",
+                "soda",
+                "teapot",
+                "bubbles",
+                "combine",
+                "split",
+                "bag",
+                "power",
+                "music",
+                "tv"
+              ]
+            },
+            "seat_h": {
+              "description": "Stool: metres a customer sitting on it is drawn up (#965).",
+              "maximum": 2.0,
+              "minimum": 0.0,
+              "type": "number"
+            },
+            "service_mode": {
+              "enum": [
+                "both",
+                "takeaway",
+                "dine_in",
+                "factory"
+              ]
+            },
+            "sounds": {
+              "additionalProperties": false,
+              "description": "Audio cue ids and pitch rules.",
+              "properties": {
+                "burn": {
+                  "type": "string"
+                },
+                "done": {
+                  "type": "string"
+                },
+                "done_pitch": {
+                  "maximum": 24.0,
+                  "minimum": -24.0,
+                  "type": "number"
+                },
+                "loop": {
+                  "type": "string"
+                },
+                "start": {
+                  "type": "string"
+                }
+              },
+              "type": "object"
+            },
+            "surface_top": {
+              "description": "A surface decoration may stand on its top (#571).",
+              "type": "boolean"
+            },
+            "texture": {
+              "description": "Optional texture atlas for this appliance.",
+              "pattern": "^([a-z0-9_]+:)?textures/[a-z0-9_/.-]+\\.png$",
+              "type": "string"
+            },
+            "tiers": {
+              "anyOf": [
+                {
+                  "maximum": 20,
+                  "minimum": 1,
+                  "type": "integer"
+                },
+                {
+                  "items": {
+                    "additionalProperties": false,
+                    "properties": {
+                      "cost": {
+                        "maximum": 1000000.0,
+                        "minimum": 0.0,
+                        "type": "integer"
+                      },
+                      "level": {
+                        "maximum": 20.0,
+                        "minimum": 1.0,
+                        "type": "integer"
+                      },
+                      "model": {
+                        "description": "A glTF binary (.glb) under models/.",
+                        "pattern": "^([a-z0-9_]+:)?models/[a-z0-9_/.-]+\\.glb$",
+                        "type": "string"
+                      },
+                      "name": {
+                        "description": "Plain text, or @key for a string in lang/.",
+                        "type": "string"
+                      },
+                      "visual": {
+                        "description": "What the level looks like (art direction).",
+                        "type": "string"
+                      }
+                    },
+                    "type": "object"
+                  },
+                  "type": "array"
+                }
+              ],
+              "description": "Upgrade levels: how many, or one object per level."
+            }
+          },
+          "required": [
+            "id",
+            "name",
+            "behaviour",
+            "capacity"
+          ],
+          "type": "object"
+        },
+        {
+          "additionalProperties": false,
+          "properties": {
+            "behaviour": {
+              "const": "pickup_counter"
+            },
+            "capacity": {
+              "description": "Items it holds at once (a trash takes everything: 1000000).",
+              "maximum": 1000000.0,
+              "minimum": 1.0,
+              "type": "integer"
+            },
+            "core": {
+              "description": "Counts for the Hardware Overlap Rule.",
+              "type": "boolean"
+            },
+            "follows_room_theme": {
+              "description": "Furniture that follows the room theme (#765): palette cells and the theme colour each takes.",
+              "items": {
+                "additionalProperties": false,
+                "properties": {
+                  "cell": {
+                    "description": "A cell of the appliance atlas palette (appliance_atlas_palette.json).",
+                    "type": "string"
+                  },
+                  "role": {
+                    "description": "The room theme's furniture role it takes: wood, top, upholstery, cloth...",
+                    "type": "string"
+                  },
+                  "shade": {
+                    "description": "Times the role's colour: below 1 a darker tone (default 1).",
+                    "maximum": 4.0,
+                    "minimum": 0.0,
+                    "type": "number"
+                  }
+                },
+                "required": [
+                  "cell",
+                  "role"
+                ],
+                "type": "object"
+              },
+              "type": "array"
+            },
+            "footprint": {
+              "description": "Grid cells it covers."
+            },
+            "icon": {
+              "description": "A PNG under icons/.",
+              "pattern": "^([a-z0-9_]+:)?icons/[a-z0-9_/.-]+\\.png$",
+              "type": "string"
+            },
+            "id": {
+              "description": "This entry's own id.",
+              "pattern": "^[a-z0-9_]{1,64}$",
+              "type": "string"
+            },
+            "model": {
+              "description": "A glTF binary (.glb) under models/.",
+              "pattern": "^([a-z0-9_]+:)?models/[a-z0-9_/.-]+\\.glb$",
+              "type": "string"
+            },
+            "name": {
+              "description": "Plain text, or @key for a string in lang/.",
+              "type": "string"
+            },
+            "particles": {
+              "description": "The 2D particles it gives off while it works (core/work_particles): music_notes, aroma.",
+              "enum": [
+                "none",
+                "music_notes",
+                "aroma",
+                "hearts",
+                "sparkles",
+                "angry",
+                "stinky_gas"
+              ]
+            },
+            "process_icon": {
+              "description": "The picture over it while it works (core/process_icon).",
+              "enum": [
+                "flame",
+                "knife",
+                "whisk",
+                "blender",
+                "toast",
+                "microwave",
+                "press",
+                "sauce",
+                "piping_bag",
+                "sparkle",
+                "heat_waves",
+                "soft_serve",
+                "coffee",
+                "soda",
+                "teapot",
+                "bubbles",
+                "combine",
+                "split",
+                "bag",
+                "power",
+                "music",
+                "tv"
+              ]
+            },
+            "service_mode": {
+              "enum": [
+                "both",
+                "takeaway",
+                "dine_in",
+                "factory"
+              ]
+            },
+            "sounds": {
+              "additionalProperties": false,
+              "description": "Audio cue ids and pitch rules.",
+              "properties": {
+                "burn": {
+                  "type": "string"
+                },
+                "done": {
+                  "type": "string"
+                },
+                "done_pitch": {
+                  "maximum": 24.0,
+                  "minimum": -24.0,
+                  "type": "number"
+                },
+                "loop": {
+                  "type": "string"
+                },
+                "start": {
+                  "type": "string"
+                }
+              },
+              "type": "object"
+            },
+            "surface_top": {
+              "description": "A surface decoration may stand on its top (#571).",
+              "type": "boolean"
+            },
+            "texture": {
+              "description": "Optional texture atlas for this appliance.",
+              "pattern": "^([a-z0-9_]+:)?textures/[a-z0-9_/.-]+\\.png$",
+              "type": "string"
+            },
+            "tiers": {
+              "anyOf": [
+                {
+                  "maximum": 20,
+                  "minimum": 1,
+                  "type": "integer"
+                },
+                {
+                  "items": {
+                    "additionalProperties": false,
+                    "properties": {
+                      "cost": {
+                        "maximum": 1000000.0,
+                        "minimum": 0.0,
+                        "type": "integer"
+                      },
+                      "level": {
+                        "maximum": 20.0,
+                        "minimum": 1.0,
+                        "type": "integer"
+                      },
+                      "model": {
+                        "description": "A glTF binary (.glb) under models/.",
+                        "pattern": "^([a-z0-9_]+:)?models/[a-z0-9_/.-]+\\.glb$",
+                        "type": "string"
+                      },
+                      "name": {
+                        "description": "Plain text, or @key for a string in lang/.",
+                        "type": "string"
+                      },
+                      "pickup_portions": {
+                        "description": "Lets diners take one portion from a batch.",
+                        "type": "boolean"
+                      },
+                      "pickup_tip_pct": {
+                        "maximum": 100.0,
+                        "minimum": 0.0,
+                        "type": "number"
+                      },
+                      "visual": {
+                        "description": "What the level looks like (art direction).",
+                        "type": "string"
+                      }
+                    },
+                    "type": "object"
+                  },
+                  "type": "array"
+                }
+              ],
+              "description": "Upgrade levels: how many, or one object per level."
+            }
+          },
+          "required": [
+            "id",
+            "name",
+            "behaviour",
+            "capacity"
+          ],
+          "type": "object"
+        },
+        {
+          "additionalProperties": false,
+          "properties": {
+            "behaviour": {
+              "const": "dish_return"
+            },
+            "capacity": {
+              "description": "Items it holds at once (a trash takes everything: 1000000).",
+              "maximum": 1000000.0,
+              "minimum": 1.0,
+              "type": "integer"
+            },
+            "core": {
+              "description": "Counts for the Hardware Overlap Rule.",
+              "type": "boolean"
+            },
+            "follows_room_theme": {
+              "description": "Furniture that follows the room theme (#765): palette cells and the theme colour each takes.",
+              "items": {
+                "additionalProperties": false,
+                "properties": {
+                  "cell": {
+                    "description": "A cell of the appliance atlas palette (appliance_atlas_palette.json).",
+                    "type": "string"
+                  },
+                  "role": {
+                    "description": "The room theme's furniture role it takes: wood, top, upholstery, cloth...",
+                    "type": "string"
+                  },
+                  "shade": {
+                    "description": "Times the role's colour: below 1 a darker tone (default 1).",
+                    "maximum": 4.0,
+                    "minimum": 0.0,
+                    "type": "number"
+                  }
+                },
+                "required": [
+                  "cell",
+                  "role"
+                ],
+                "type": "object"
+              },
+              "type": "array"
+            },
+            "footprint": {
+              "description": "Grid cells it covers."
+            },
+            "icon": {
+              "description": "A PNG under icons/.",
+              "pattern": "^([a-z0-9_]+:)?icons/[a-z0-9_/.-]+\\.png$",
+              "type": "string"
+            },
+            "id": {
+              "description": "This entry's own id.",
+              "pattern": "^[a-z0-9_]{1,64}$",
+              "type": "string"
+            },
+            "model": {
+              "description": "A glTF binary (.glb) under models/.",
+              "pattern": "^([a-z0-9_]+:)?models/[a-z0-9_/.-]+\\.glb$",
+              "type": "string"
+            },
+            "name": {
+              "description": "Plain text, or @key for a string in lang/.",
+              "type": "string"
+            },
+            "particles": {
+              "description": "The 2D particles it gives off while it works (core/work_particles): music_notes, aroma.",
+              "enum": [
+                "none",
+                "music_notes",
+                "aroma",
+                "hearts",
+                "sparkles",
+                "angry",
+                "stinky_gas"
+              ]
+            },
+            "process_icon": {
+              "description": "The picture over it while it works (core/process_icon).",
+              "enum": [
+                "flame",
+                "knife",
+                "whisk",
+                "blender",
+                "toast",
+                "microwave",
+                "press",
+                "sauce",
+                "piping_bag",
+                "sparkle",
+                "heat_waves",
+                "soft_serve",
+                "coffee",
+                "soda",
+                "teapot",
+                "bubbles",
+                "combine",
+                "split",
+                "bag",
+                "power",
+                "music",
+                "tv"
+              ]
+            },
+            "service_mode": {
+              "enum": [
+                "both",
+                "takeaway",
+                "dine_in",
+                "factory"
+              ]
+            },
+            "sounds": {
+              "additionalProperties": false,
+              "description": "Audio cue ids and pitch rules.",
+              "properties": {
+                "burn": {
+                  "type": "string"
+                },
+                "done": {
+                  "type": "string"
+                },
+                "done_pitch": {
+                  "maximum": 24.0,
+                  "minimum": -24.0,
+                  "type": "number"
+                },
+                "loop": {
+                  "type": "string"
+                },
+                "start": {
+                  "type": "string"
+                }
+              },
+              "type": "object"
+            },
+            "surface_top": {
+              "description": "A surface decoration may stand on its top (#571).",
+              "type": "boolean"
+            },
+            "texture": {
+              "description": "Optional texture atlas for this appliance.",
+              "pattern": "^([a-z0-9_]+:)?textures/[a-z0-9_/.-]+\\.png$",
+              "type": "string"
+            },
+            "tiers": {
+              "anyOf": [
+                {
+                  "maximum": 20,
+                  "minimum": 1,
+                  "type": "integer"
+                },
+                {
+                  "items": {
+                    "additionalProperties": false,
+                    "properties": {
+                      "capacity": {
+                        "maximum": 1000000.0,
+                        "minimum": 1.0,
+                        "type": "integer"
+                      },
+                      "cost": {
+                        "maximum": 1000000.0,
+                        "minimum": 0.0,
+                        "type": "integer"
+                      },
+                      "level": {
+                        "maximum": 20.0,
+                        "minimum": 1.0,
+                        "type": "integer"
+                      },
+                      "model": {
+                        "description": "A glTF binary (.glb) under models/.",
+                        "pattern": "^([a-z0-9_]+:)?models/[a-z0-9_/.-]+\\.glb$",
+                        "type": "string"
+                      },
+                      "name": {
+                        "description": "Plain text, or @key for a string in lang/.",
+                        "type": "string"
+                      },
+                      "visual": {
+                        "description": "What the level looks like (art direction).",
+                        "type": "string"
+                      }
+                    },
+                    "type": "object"
+                  },
+                  "type": "array"
+                }
+              ],
+              "description": "Upgrade levels: how many, or one object per level."
+            }
+          },
+          "required": [
+            "id",
+            "name",
+            "behaviour",
+            "capacity"
+          ],
+          "type": "object"
+        },
+        {
+          "additionalProperties": false,
+          "properties": {
+            "behaviour": {
+              "const": "sign"
+            },
+            "capacity": {
+              "description": "Items it holds at once (a trash takes everything: 1000000).",
+              "maximum": 1000000.0,
+              "minimum": 1.0,
+              "type": "integer"
+            },
+            "core": {
+              "description": "Counts for the Hardware Overlap Rule.",
+              "type": "boolean"
+            },
+            "follows_room_theme": {
+              "description": "Furniture that follows the room theme (#765): palette cells and the theme colour each takes.",
+              "items": {
+                "additionalProperties": false,
+                "properties": {
+                  "cell": {
+                    "description": "A cell of the appliance atlas palette (appliance_atlas_palette.json).",
+                    "type": "string"
+                  },
+                  "role": {
+                    "description": "The room theme's furniture role it takes: wood, top, upholstery, cloth...",
+                    "type": "string"
+                  },
+                  "shade": {
+                    "description": "Times the role's colour: below 1 a darker tone (default 1).",
+                    "maximum": 4.0,
+                    "minimum": 0.0,
+                    "type": "number"
+                  }
+                },
+                "required": [
+                  "cell",
+                  "role"
+                ],
+                "type": "object"
+              },
+              "type": "array"
+            },
+            "footprint": {
+              "description": "Grid cells it covers."
+            },
+            "icon": {
+              "description": "A PNG under icons/.",
+              "pattern": "^([a-z0-9_]+:)?icons/[a-z0-9_/.-]+\\.png$",
+              "type": "string"
+            },
+            "id": {
+              "description": "This entry's own id.",
+              "pattern": "^[a-z0-9_]{1,64}$",
+              "type": "string"
+            },
+            "keeps_out": {
+              "description": "Sign: what stays out of the restaurant while it stands there (#1422).",
+              "items": {
+                "enum": [
+                  "pets",
+                  "strays"
+                ]
+              },
+              "type": "array"
+            },
+            "model": {
+              "description": "A glTF binary (.glb) under models/.",
+              "pattern": "^([a-z0-9_]+:)?models/[a-z0-9_/.-]+\\.glb$",
+              "type": "string"
+            },
+            "name": {
+              "description": "Plain text, or @key for a string in lang/.",
+              "type": "string"
+            },
+            "particles": {
+              "description": "The 2D particles it gives off while it works (core/work_particles): music_notes, aroma.",
+              "enum": [
+                "none",
+                "music_notes",
+                "aroma",
+                "hearts",
+                "sparkles",
+                "angry",
+                "stinky_gas"
+              ]
+            },
+            "process_icon": {
+              "description": "The picture over it while it works (core/process_icon).",
+              "enum": [
+                "flame",
+                "knife",
+                "whisk",
+                "blender",
+                "toast",
+                "microwave",
+                "press",
+                "sauce",
+                "piping_bag",
+                "sparkle",
+                "heat_waves",
+                "soft_serve",
+                "coffee",
+                "soda",
+                "teapot",
+                "bubbles",
+                "combine",
+                "split",
+                "bag",
+                "power",
+                "music",
+                "tv"
+              ]
+            },
+            "service_mode": {
+              "enum": [
+                "both",
+                "takeaway",
+                "dine_in",
+                "factory"
+              ]
+            },
+            "sounds": {
+              "additionalProperties": false,
+              "description": "Audio cue ids and pitch rules.",
+              "properties": {
+                "burn": {
+                  "type": "string"
+                },
+                "done": {
+                  "type": "string"
+                },
+                "done_pitch": {
+                  "maximum": 24.0,
+                  "minimum": -24.0,
+                  "type": "number"
+                },
+                "loop": {
+                  "type": "string"
+                },
+                "start": {
+                  "type": "string"
+                }
+              },
+              "type": "object"
+            },
+            "surface_top": {
+              "description": "A surface decoration may stand on its top (#571).",
+              "type": "boolean"
+            },
+            "texture": {
+              "description": "Optional texture atlas for this appliance.",
+              "pattern": "^([a-z0-9_]+:)?textures/[a-z0-9_/.-]+\\.png$",
+              "type": "string"
+            },
+            "tiers": {
+              "anyOf": [
+                {
+                  "maximum": 20,
+                  "minimum": 1,
+                  "type": "integer"
+                },
+                {
+                  "items": {
+                    "additionalProperties": false,
+                    "properties": {
+                      "cost": {
+                        "maximum": 1000000.0,
+                        "minimum": 0.0,
+                        "type": "integer"
+                      },
+                      "level": {
+                        "maximum": 20.0,
+                        "minimum": 1.0,
+                        "type": "integer"
+                      },
+                      "model": {
+                        "description": "A glTF binary (.glb) under models/.",
+                        "pattern": "^([a-z0-9_]+:)?models/[a-z0-9_/.-]+\\.glb$",
+                        "type": "string"
+                      },
+                      "name": {
+                        "description": "Plain text, or @key for a string in lang/.",
+                        "type": "string"
+                      },
+                      "visual": {
+                        "description": "What the level looks like (art direction).",
+                        "type": "string"
+                      }
+                    },
+                    "type": "object"
+                  },
+                  "type": "array"
+                }
+              ],
+              "description": "Upgrade levels: how many, or one object per level."
+            }
+          },
+          "required": [
+            "id",
+            "name",
+            "behaviour",
+            "capacity"
+          ],
+          "type": "object"
+        },
+        {
+          "additionalProperties": false,
+          "properties": {
+            "behaviour": {
+              "const": "freight"
+            },
+            "capacity": {
+              "description": "Items it holds at once (a trash takes everything: 1000000).",
+              "maximum": 1000000.0,
+              "minimum": 1.0,
+              "type": "integer"
+            },
+            "core": {
+              "description": "Counts for the Hardware Overlap Rule.",
+              "type": "boolean"
+            },
+            "follows_room_theme": {
+              "description": "Furniture that follows the room theme (#765): palette cells and the theme colour each takes.",
+              "items": {
+                "additionalProperties": false,
+                "properties": {
+                  "cell": {
+                    "description": "A cell of the appliance atlas palette (appliance_atlas_palette.json).",
+                    "type": "string"
+                  },
+                  "role": {
+                    "description": "The room theme's furniture role it takes: wood, top, upholstery, cloth...",
+                    "type": "string"
+                  },
+                  "shade": {
+                    "description": "Times the role's colour: below 1 a darker tone (default 1).",
+                    "maximum": 4.0,
+                    "minimum": 0.0,
+                    "type": "number"
+                  }
+                },
+                "required": [
+                  "cell",
+                  "role"
+                ],
+                "type": "object"
+              },
+              "type": "array"
+            },
+            "footprint": {
+              "description": "Grid cells it covers."
+            },
+            "freight": {
+              "description": "What a Food Factory's freight tile is (#1244).",
+              "enum": [
+                "dock",
+                "lever",
+                "pad",
+                "panel"
+              ]
+            },
+            "icon": {
+              "description": "A PNG under icons/.",
+              "pattern": "^([a-z0-9_]+:)?icons/[a-z0-9_/.-]+\\.png$",
+              "type": "string"
+            },
+            "id": {
+              "description": "This entry's own id.",
+              "pattern": "^[a-z0-9_]{1,64}$",
+              "type": "string"
+            },
+            "model": {
+              "description": "A glTF binary (.glb) under models/.",
+              "pattern": "^([a-z0-9_]+:)?models/[a-z0-9_/.-]+\\.glb$",
+              "type": "string"
+            },
+            "name": {
+              "description": "Plain text, or @key for a string in lang/.",
+              "type": "string"
+            },
+            "particles": {
+              "description": "The 2D particles it gives off while it works (core/work_particles): music_notes, aroma.",
+              "enum": [
+                "none",
+                "music_notes",
+                "aroma",
+                "hearts",
+                "sparkles",
+                "angry",
+                "stinky_gas"
+              ]
+            },
+            "process_icon": {
+              "description": "The picture over it while it works (core/process_icon).",
+              "enum": [
+                "flame",
+                "knife",
+                "whisk",
+                "blender",
+                "toast",
+                "microwave",
+                "press",
+                "sauce",
+                "piping_bag",
+                "sparkle",
+                "heat_waves",
+                "soft_serve",
+                "coffee",
+                "soda",
+                "teapot",
+                "bubbles",
+                "combine",
+                "split",
+                "bag",
+                "power",
+                "music",
+                "tv"
+              ]
+            },
+            "service_mode": {
+              "enum": [
+                "both",
+                "takeaway",
+                "dine_in",
+                "factory"
+              ]
+            },
+            "sounds": {
+              "additionalProperties": false,
+              "description": "Audio cue ids and pitch rules.",
+              "properties": {
+                "burn": {
+                  "type": "string"
+                },
+                "done": {
+                  "type": "string"
+                },
+                "done_pitch": {
+                  "maximum": 24.0,
+                  "minimum": -24.0,
+                  "type": "number"
+                },
+                "loop": {
+                  "type": "string"
+                },
+                "start": {
+                  "type": "string"
+                }
+              },
+              "type": "object"
+            },
+            "surface_top": {
+              "description": "A surface decoration may stand on its top (#571).",
+              "type": "boolean"
+            },
+            "texture": {
+              "description": "Optional texture atlas for this appliance.",
+              "pattern": "^([a-z0-9_]+:)?textures/[a-z0-9_/.-]+\\.png$",
+              "type": "string"
+            },
+            "tiers": {
+              "anyOf": [
+                {
+                  "maximum": 20,
+                  "minimum": 1,
+                  "type": "integer"
+                },
+                {
+                  "items": {
+                    "additionalProperties": false,
+                    "properties": {
+                      "capacity": {
+                        "maximum": 1000000.0,
+                        "minimum": 1.0,
+                        "type": "integer"
+                      },
+                      "cost": {
+                        "maximum": 1000000.0,
+                        "minimum": 0.0,
+                        "type": "integer"
+                      },
+                      "level": {
+                        "maximum": 20.0,
+                        "minimum": 1.0,
+                        "type": "integer"
+                      },
+                      "model": {
+                        "description": "A glTF binary (.glb) under models/.",
+                        "pattern": "^([a-z0-9_]+:)?models/[a-z0-9_/.-]+\\.glb$",
+                        "type": "string"
+                      },
+                      "name": {
+                        "description": "Plain text, or @key for a string in lang/.",
+                        "type": "string"
+                      },
+                      "visual": {
+                        "description": "What the level looks like (art direction).",
+                        "type": "string"
+                      }
+                    },
+                    "type": "object"
+                  },
+                  "type": "array"
+                }
+              ],
+              "description": "Upgrade levels: how many, or one object per level."
+            },
+            "work_s": {
+              "description": "Seconds of hand work a freight tile takes.",
+              "maximum": 600.0,
+              "minimum": 0.05,
+              "type": "number"
+            },
+            "working_model": {
+              "description": "The model drawn while a freight tile is worked.",
+              "type": "string"
+            }
+          },
+          "required": [
+            "id",
+            "name",
+            "behaviour",
+            "capacity"
+          ],
+          "type": "object"
+        },
+        {
+          "additionalProperties": false,
+          "properties": {
+            "behaviour": {
+              "const": "gate"
+            },
+            "capacity": {
+              "description": "Items it holds at once (a trash takes everything: 1000000).",
+              "maximum": 1000000.0,
+              "minimum": 1.0,
+              "type": "integer"
+            },
+            "core": {
+              "description": "Counts for the Hardware Overlap Rule.",
+              "type": "boolean"
+            },
+            "follows_room_theme": {
+              "description": "Furniture that follows the room theme (#765): palette cells and the theme colour each takes.",
+              "items": {
+                "additionalProperties": false,
+                "properties": {
+                  "cell": {
+                    "description": "A cell of the appliance atlas palette (appliance_atlas_palette.json).",
+                    "type": "string"
+                  },
+                  "role": {
+                    "description": "The room theme's furniture role it takes: wood, top, upholstery, cloth...",
+                    "type": "string"
+                  },
+                  "shade": {
+                    "description": "Times the role's colour: below 1 a darker tone (default 1).",
+                    "maximum": 4.0,
+                    "minimum": 0.0,
+                    "type": "number"
+                  }
+                },
+                "required": [
+                  "cell",
+                  "role"
+                ],
+                "type": "object"
+              },
+              "type": "array"
+            },
+            "footprint": {
+              "description": "Grid cells it covers."
+            },
+            "icon": {
+              "description": "A PNG under icons/.",
+              "pattern": "^([a-z0-9_]+:)?icons/[a-z0-9_/.-]+\\.png$",
+              "type": "string"
+            },
+            "id": {
+              "description": "This entry's own id.",
+              "pattern": "^[a-z0-9_]{1,64}$",
+              "type": "string"
+            },
+            "model": {
+              "description": "A glTF binary (.glb) under models/.",
+              "pattern": "^([a-z0-9_]+:)?models/[a-z0-9_/.-]+\\.glb$",
+              "type": "string"
+            },
+            "name": {
+              "description": "Plain text, or @key for a string in lang/.",
+              "type": "string"
+            },
+            "particles": {
+              "description": "The 2D particles it gives off while it works (core/work_particles): music_notes, aroma.",
+              "enum": [
+                "none",
+                "music_notes",
+                "aroma",
+                "hearts",
+                "sparkles",
+                "angry",
+                "stinky_gas"
+              ]
+            },
+            "process_icon": {
+              "description": "The picture over it while it works (core/process_icon).",
+              "enum": [
+                "flame",
+                "knife",
+                "whisk",
+                "blender",
+                "toast",
+                "microwave",
+                "press",
+                "sauce",
+                "piping_bag",
+                "sparkle",
+                "heat_waves",
+                "soft_serve",
+                "coffee",
+                "soda",
+                "teapot",
+                "bubbles",
+                "combine",
+                "split",
+                "bag",
+                "power",
+                "music",
+                "tv"
+              ]
+            },
+            "service_mode": {
+              "enum": [
+                "both",
+                "takeaway",
+                "dine_in",
+                "factory"
+              ]
+            },
+            "sounds": {
+              "additionalProperties": false,
+              "description": "Audio cue ids and pitch rules.",
+              "properties": {
+                "burn": {
+                  "type": "string"
+                },
+                "done": {
+                  "type": "string"
+                },
+                "done_pitch": {
+                  "maximum": 24.0,
+                  "minimum": -24.0,
+                  "type": "number"
+                },
+                "loop": {
+                  "type": "string"
+                },
+                "start": {
+                  "type": "string"
+                }
+              },
+              "type": "object"
+            },
+            "surface_top": {
+              "description": "A surface decoration may stand on its top (#571).",
+              "type": "boolean"
+            },
+            "texture": {
+              "description": "Optional texture atlas for this appliance.",
+              "pattern": "^([a-z0-9_]+:)?textures/[a-z0-9_/.-]+\\.png$",
+              "type": "string"
+            },
+            "tiers": {
+              "anyOf": [
+                {
+                  "maximum": 20,
+                  "minimum": 1,
+                  "type": "integer"
+                },
+                {
+                  "items": {
+                    "additionalProperties": false,
+                    "properties": {
+                      "cost": {
+                        "maximum": 1000000.0,
+                        "minimum": 0.0,
+                        "type": "integer"
+                      },
+                      "level": {
+                        "maximum": 20.0,
+                        "minimum": 1.0,
+                        "type": "integer"
+                      },
+                      "model": {
+                        "description": "A glTF binary (.glb) under models/.",
+                        "pattern": "^([a-z0-9_]+:)?models/[a-z0-9_/.-]+\\.glb$",
+                        "type": "string"
+                      },
+                      "name": {
+                        "description": "Plain text, or @key for a string in lang/.",
+                        "type": "string"
+                      },
+                      "visual": {
+                        "description": "What the level looks like (art direction).",
+                        "type": "string"
+                      }
+                    },
+                    "type": "object"
+                  },
+                  "type": "array"
+                }
+              ],
+              "description": "Upgrade levels: how many, or one object per level."
+            }
+          },
+          "required": [
+            "id",
+            "name",
+            "behaviour",
+            "capacity"
+          ],
+          "type": "object"
+        },
+        {
+          "additionalProperties": false,
+          "properties": {
+            "behaviour": {
+              "const": "chef_drink"
+            },
+            "capacity": {
+              "description": "Items it holds at once (a trash takes everything: 1000000).",
+              "maximum": 1000000.0,
+              "minimum": 1.0,
+              "type": "integer"
+            },
+            "core": {
+              "description": "Counts for the Hardware Overlap Rule.",
+              "type": "boolean"
+            },
+            "drink_model": {
+              "description": "Chef drink: the cup in the chef's hand (#1050).",
+              "pattern": "^([a-z0-9_]+:)?models/[a-z0-9_/.-]+\\.glb$",
+              "type": "string"
+            },
+            "drink_s": {
+              "description": "Chef drink: seconds one cup takes to drink.",
+              "maximum": 30.0,
+              "minimum": 0.1,
+              "type": "number"
+            },
+            "follows_room_theme": {
+              "description": "Furniture that follows the room theme (#765): palette cells and the theme colour each takes.",
+              "items": {
+                "additionalProperties": false,
+                "properties": {
+                  "cell": {
+                    "description": "A cell of the appliance atlas palette (appliance_atlas_palette.json).",
+                    "type": "string"
+                  },
+                  "role": {
+                    "description": "The room theme's furniture role it takes: wood, top, upholstery, cloth...",
+                    "type": "string"
+                  },
+                  "shade": {
+                    "description": "Times the role's colour: below 1 a darker tone (default 1).",
+                    "maximum": 4.0,
+                    "minimum": 0.0,
+                    "type": "number"
+                  }
+                },
+                "required": [
+                  "cell",
+                  "role"
+                ],
+                "type": "object"
+              },
+              "type": "array"
+            },
+            "footprint": {
+              "description": "Grid cells it covers."
+            },
+            "icon": {
+              "description": "A PNG under icons/.",
+              "pattern": "^([a-z0-9_]+:)?icons/[a-z0-9_/.-]+\\.png$",
+              "type": "string"
+            },
+            "id": {
+              "description": "This entry's own id.",
+              "pattern": "^[a-z0-9_]{1,64}$",
+              "type": "string"
+            },
+            "model": {
+              "description": "A glTF binary (.glb) under models/.",
+              "pattern": "^([a-z0-9_]+:)?models/[a-z0-9_/.-]+\\.glb$",
+              "type": "string"
+            },
+            "name": {
+              "description": "Plain text, or @key for a string in lang/.",
+              "type": "string"
+            },
+            "particles": {
+              "description": "The 2D particles it gives off while it works (core/work_particles): music_notes, aroma.",
+              "enum": [
+                "none",
+                "music_notes",
+                "aroma",
+                "hearts",
+                "sparkles",
+                "angry",
+                "stinky_gas"
+              ]
+            },
+            "process_icon": {
+              "description": "The picture over it while it works (core/process_icon).",
+              "enum": [
+                "flame",
+                "knife",
+                "whisk",
+                "blender",
+                "toast",
+                "microwave",
+                "press",
+                "sauce",
+                "piping_bag",
+                "sparkle",
+                "heat_waves",
+                "soft_serve",
+                "coffee",
+                "soda",
+                "teapot",
+                "bubbles",
+                "combine",
+                "split",
+                "bag",
+                "power",
+                "music",
+                "tv"
+              ]
+            },
+            "service_mode": {
+              "enum": [
+                "both",
+                "takeaway",
+                "dine_in",
+                "factory"
+              ]
+            },
+            "sounds": {
+              "additionalProperties": false,
+              "description": "Audio cue ids and pitch rules.",
+              "properties": {
+                "burn": {
+                  "type": "string"
+                },
+                "done": {
+                  "type": "string"
+                },
+                "done_pitch": {
+                  "maximum": 24.0,
+                  "minimum": -24.0,
+                  "type": "number"
+                },
+                "loop": {
+                  "type": "string"
+                },
+                "start": {
+                  "type": "string"
+                }
+              },
+              "type": "object"
+            },
+            "surface_top": {
+              "description": "A surface decoration may stand on its top (#571).",
+              "type": "boolean"
+            },
+            "texture": {
+              "description": "Optional texture atlas for this appliance.",
+              "pattern": "^([a-z0-9_]+:)?textures/[a-z0-9_/.-]+\\.png$",
+              "type": "string"
+            },
+            "tiers": {
+              "anyOf": [
+                {
+                  "maximum": 20,
+                  "minimum": 1,
+                  "type": "integer"
+                },
+                {
+                  "items": {
+                    "additionalProperties": false,
+                    "properties": {
+                      "brew_s": {
+                        "description": "Chef drink: seconds a brew takes.",
+                        "maximum": 600.0,
+                        "minimum": 0.1,
+                        "type": "number"
+                      },
+                      "buff_s": {
+                        "description": "Chef drink: seconds a cup works for.",
+                        "maximum": 600.0,
+                        "minimum": 0.1,
+                        "type": "number"
+                      },
+                      "cost": {
+                        "maximum": 1000000.0,
+                        "minimum": 0.0,
+                        "type": "integer"
+                      },
+                      "cups": {
+                        "description": "Chef drink: cups one brew fills (#1050).",
+                        "maximum": 20.0,
+                        "minimum": 1.0,
+                        "type": "integer"
+                      },
+                      "level": {
+                        "maximum": 20.0,
+                        "minimum": 1.0,
+                        "type": "integer"
+                      },
+                      "model": {
+                        "description": "A glTF binary (.glb) under models/.",
+                        "pattern": "^([a-z0-9_]+:)?models/[a-z0-9_/.-]+\\.glb$",
+                        "type": "string"
+                      },
+                      "move_pct": {
+                        "description": "Chef drink: how much faster the chef walks meanwhile.",
+                        "maximum": 1000.0,
+                        "minimum": 0.0,
+                        "type": "number"
+                      },
+                      "name": {
+                        "description": "Plain text, or @key for a string in lang/.",
+                        "type": "string"
+                      },
+                      "visual": {
+                        "description": "What the level looks like (art direction).",
+                        "type": "string"
+                      },
+                      "work_pct": {
+                        "description": "Chef drink: how much faster the chef works meanwhile.",
+                        "maximum": 1000.0,
+                        "minimum": 0.0,
+                        "type": "number"
+                      }
+                    },
+                    "type": "object"
+                  },
+                  "type": "array"
+                }
+              ],
+              "description": "Upgrade levels: how many, or one object per level."
+            }
+          },
+          "required": [
+            "id",
+            "name",
+            "behaviour",
+            "capacity"
+          ],
+          "type": "object"
+        }
+      ]
+    }
+  },
+  "oneOf": [
+    {
+      "$ref": "#/definitions/entry"
+    },
+    {
+      "items": {
+        "$ref": "#/definitions/entry"
+      },
+      "type": "array"
+    }
+  ]
+}

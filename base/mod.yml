@@ -1,0 +1,14 @@
+# Heavenly Kitchen base content 1.0.0, generated for modders. Do not edit: see README.md.
+format: 1
+group: "org.liblabgame"
+id: base
+version: "1.0.0"
+name: "Heavenly Kitchen"
+description: "The official dishes, appliances, cards and rooms."
+author: "LibLab Game"
+requires: {}
+parts:
+  cookoff: dlc
+  delivery: dlc
+  food_factory: included
+  food_truck: included

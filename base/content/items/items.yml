@@ -1,0 +1,1424 @@
+# Heavenly Kitchen base content 1.0.0, generated for modders. Do not edit: see README.md.
+- id: alfredo_sauce
+  name: "Alfredo Sauce"
+  kind: intermediate
+  model: "models/food/f362_alfredo_sauce.glb"
+- id: artisan_calzone_supreme
+  name: "Artisan Calzone Supreme"
+  kind: dish
+  model: "models/food/f173_artisan_calzone_supreme.glb"
+  burnable:
+    burnt_model: "models/food/f173_artisan_calzone_supreme_burnt.glb"
+- id: bacon_cooked
+  name: "Bacon Cooked"
+  kind: intermediate
+  model: "models/food/f154_bacon_cooked.glb"
+  burnable:
+    burnt_model: "models/food/f154_bacon_cooked_burnt.glb"
+- id: bacon_pressed
+  name: "Bacon Pressed"
+  kind: intermediate
+  model: "models/food/f363_bacon_pressed.glb"
+- id: bacon_raw
+  name: "Bacon Raw"
+  kind: raw
+  model: "models/food/f142_bacon_raw.glb"
+- id: baked_salmon
+  name: "Baked Salmon"
+  kind: dish
+  model: "models/food/f218_baked_salmon.glb"
+  burnable:
+    burnt_model: "models/food/f218_baked_salmon_burnt.glb"
+- id: batter_mixed
+  name: "Batter Mixed"
+  kind: intermediate
+  model: "models/food/f165_batter_mixed.glb"
+- id: bbq_sauce
+  name: "Bbq Sauce"
+  kind: raw
+  model: "models/food/f298_bbq_sauce.glb"
+- id: beef_burrito
+  name: "Beef Burrito"
+  kind: dish
+  model: "models/food/f244_beef_burrito.glb"
+- id: beef_diced
+  name: "Beef Diced"
+  kind: intermediate
+  model: "models/food/f364_beef_diced.glb"
+- id: beef_seared
+  name: "Beef Seared"
+  kind: intermediate
+  model: "models/food/f365_beef_seared.glb"
+  burnable:
+    burnt_model: "models/food/f365_beef_seared_burnt.glb"
+- id: beef_stew
+  name: "Beef Stew"
+  kind: dish
+  model: "models/food/f248_beef_stew.glb"
+  burnable:
+    burnt_model: "models/food/f248_beef_stew_burnt.glb"
+- id: beef_stir_fry
+  name: "Beef Stir Fry"
+  kind: dish
+  model: "models/food/f228_beef_stir_fry.glb"
+  burnable:
+    burnt_model: "models/food/f228_beef_stir_fry_burnt.glb"
+  no_plate: true
+- id: beef_strips
+  name: "Beef Strips"
+  kind: raw
+  model: "models/food/f299_beef_strips.glb"
+- id: beef_taco
+  name: "Beef Taco"
+  kind: dish
+  model: "models/food/f221_beef_tacos.glb"
+- id: belgian_waffles
+  name: "Belgian Waffles"
+  kind: dish
+  model: "models/food/f229_belgian_waffles.glb"
+- id: berries
+  name: "Berries"
+  kind: raw
+  model: "models/food/f300_berries.glb"
+- id: bread_slice
+  name: "Bread Slice"
+  kind: raw
+  model: "models/food/f301_bread_slice.glb"
+  mix:
+    model: "models/food/f785_mix_dough.glb"
+    start_color: "#E8C48C"
+    end_color: "#B9803F"
+- id: broccoli
+  name: "Broccoli"
+  kind: raw
+  model: "models/food/f302_broccoli.glb"
+- id: broccoli_sliced
+  name: "Broccoli Sliced"
+  kind: intermediate
+  model: "models/food/f366_broccoli_sliced.glb"
+- id: broth
+  name: "Broth"
+  kind: raw
+  model: "models/food/f303_broth.glb"
+- id: broth_blended
+  name: "Broth Blended"
+  kind: intermediate
+  model: "models/food/f367_broth_blended.glb"
+- id: bun
+  name: "Bun"
+  kind: raw
+  model: "models/food/f150_bun.glb"
+- id: burger_sauce
+  name: "Burger Sauce"
+  kind: intermediate
+  model: "models/food/f368_burger_sauce.glb"
+- id: burnt_food
+  name: "Burnt Food"
+  kind: waste
+- id: butter
+  name: "Butter"
+  kind: raw
+  model: "models/food/f304_butter.glb"
+- id: cabbage
+  name: "Cabbage"
+  kind: raw
+  model: "models/food/f305_cabbage.glb"
+- id: cabbage_shredded
+  name: "Cabbage Shredded"
+  kind: intermediate
+  model: "models/food/f158_cabbage_shredded.glb"
+- id: cake_batter
+  name: "Cake Batter"
+  kind: raw
+  model: "models/food/f306_cake_batter.glb"
+  mix:
+    model: "models/food/f786_mix_batter.glb"
+    start_color: "#FBE7B0"
+    end_color: "#F2C864"
+    stays: true
+- id: cake_decor_raw
+  name: "Cake Decor Raw"
+  kind: intermediate
+  model: "models/food/f369_cake_decor_raw.glb"
+- id: cake_tiers
+  name: "Cake Tiers"
+  kind: intermediate
+  model: "models/food/f370_cake_tiers.glb"
+  burnable:
+    burnt_model: "models/food/f370_cake_tiers_burnt.glb"
+- id: calzone_raw
+  name: "Calzone Raw"
+  kind: intermediate
+  model: "models/food/f371_calzone_raw.glb"
+- id: carrot
+  name: "Carrot"
+  kind: raw
+  model: "models/food/f307_carrot.glb"
+- id: carrot_diced
+  name: "Carrot Diced"
+  kind: intermediate
+  model: "models/food/f372_carrot_diced.glb"
+- id: cheddar
+  name: "Cheddar"
+  kind: raw
+  model: "models/food/f148_cheddar_wedge.glb"
+- id: cheddar_sliced
+  name: "Cheddar Sliced"
+  kind: intermediate
+  model: "models/food/f161_cheddar_sliced.glb"
+  stack_layers: cheddar
+- id: cheese_sandwich_raw
+  name: "Cheese Sandwich Raw"
+  kind: intermediate
+  model: "models/food/f373_cheese_sandwich_raw.glb"
+- id: chicken_battered
+  name: "Chicken Battered"
+  kind: intermediate
+  model: "models/food/f166_chicken_battered.glb"
+- id: chicken_cooked
+  name: "Chicken Cooked"
+  kind: intermediate
+  model: "models/food/f374_chicken_cooked.glb"
+  burnable:
+    burnt_model: "models/food/f374_chicken_cooked_burnt.glb"
+- id: chicken_diced
+  name: "Chicken Diced"
+  kind: intermediate
+  model: "models/food/f375_chicken_diced.glb"
+- id: chicken_nuggets_platter
+  name: "Chicken Nuggets Platter"
+  kind: dish
+  model: "models/food/f246_chicken_nuggets_platter.glb"
+  burnable:
+    burnt_model: "models/food/f246_chicken_nuggets_platter_burnt.glb"
+- id: chicken_parmigiana
+  name: "Chicken Parmigiana"
+  kind: dish
+  model: "models/food/f243_chicken_parmigiana.glb"
+  burnable:
+    burnt_model: "models/food/f243_chicken_parmigiana_burnt.glb"
+- id: chicken_quesadilla
+  name: "Chicken Quesadilla"
+  kind: dish
+  model: "models/food/f227_chicken_quesadilla.glb"
+  burnable:
+    burnt_model: "models/food/f227_chicken_quesadilla_burnt.glb"
+- id: chicken_raw
+  name: "Chicken Raw"
+  kind: raw
+  model: "models/food/f141_chicken_raw.glb"
+- id: chicken_sliced
+  name: "Chicken Sliced"
+  kind: intermediate
+  model: "models/food/f376_chicken_sliced.glb"
+- id: chocolate_soft_serve
+  name: "Chocolate Soft Serve"
+  kind: dish
+  model: "models/food/f548_chocolate_soft_serve.glb"
+  no_plate: true
+- id: chocolate_soft_serve_basket
+  name: "Chocolate Soft Serve Basket"
+  kind: intermediate
+  model: "models/food/f552_chocolate_soft_serve_basket.glb"
+- id: chow_mein
+  name: "Chow Mein"
+  kind: dish
+  model: "models/food/f251_chow_mein.glb"
+  burnable:
+    burnt_model: "models/food/f251_chow_mein_burnt.glb"
+- id: chow_mein_raw
+  name: "Chow Mein Raw"
+  kind: intermediate
+  model: "models/food/f377_chow_mein_raw.glb"
+- id: chowder_raw
+  name: "Chowder Raw"
+  kind: intermediate
+  model: "models/food/f378_chowder_raw.glb"
+- id: clam_chowder
+  name: "Clam Chowder"
+  kind: dish
+  model: "models/food/f254_clam_chowder.glb"
+  burnable:
+    burnt_model: "models/food/f254_clam_chowder_burnt.glb"
+  no_plate: true
+- id: clams
+  name: "Clams"
+  kind: raw
+  model: "models/food/f308_clams.glb"
+- id: classic_cheeseburger
+  name: "Classic Cheeseburger"
+  kind: dish
+  model: "models/food/f167_classic_cheeseburger.glb"
+- id: classic_omelette
+  name: "Classic Omelette"
+  kind: dish
+  model: "models/food/f225_classic_omelette.glb"
+- id: club_sandwich
+  name: "Club Sandwich"
+  kind: dish
+  model: "models/food/f226_club_sandwich.glb"
+- id: cocktail_sauce
+  name: "Cocktail Sauce"
+  kind: raw
+  model: "models/food/f309_cocktail_sauce.glb"
+- id: coleslaw
+  name: "Coleslaw"
+  kind: dish
+  model: "models/food/f266_coleslaw.glb"
+- id: coleslaw_basket
+  name: "Coleslaw Basket"
+  kind: intermediate
+  model: "models/food/f379_coleslaw_basket.glb"
+- id: corn
+  name: "Corn"
+  kind: raw
+  model: "models/food/f310_corn.glb"
+- id: corn_cob
+  name: "Corn Cob"
+  kind: raw
+  model: "models/food/f568_corn_cob.glb"
+- id: corn_on_the_cob
+  name: "Corn On The Cob"
+  kind: dish
+  model: "models/food/f269_corn_on_the_cob.glb"
+  burnable:
+    burnt_model: "models/food/f269_corn_on_the_cob_burnt.glb"
+- id: crab_cooked
+  name: "Crab Cooked"
+  kind: intermediate
+  model: "models/food/f381_crab_cooked.glb"
+  burnable:
+    burnt_model: "models/food/f381_crab_cooked_burnt.glb"
+- id: crab_legs
+  name: "Crab Legs"
+  kind: raw
+  model: "models/food/f311_crab_legs.glb"
+- id: cranberries
+  name: "Cranberries"
+  kind: raw
+  model: "models/food/f312_cranberries.glb"
+- id: cranberry_sauce
+  name: "Cranberry Sauce"
+  kind: intermediate
+  model: "models/food/f382_cranberry_sauce.glb"
+- id: cream
+  name: "Cream"
+  kind: raw
+  model: "models/food/f313_cream.glb"
+  mix:
+    model: "models/food/f786_mix_batter.glb"
+    start_color: "#FFFDF6"
+    end_color: "#F5E3B5"
+    stays: true
+- id: cream_sauce
+  name: "Cream Sauce"
+  kind: intermediate
+  model: "models/food/f383_cream_sauce.glb"
+- id: crispy_fries
+  name: "Crispy Fries"
+  kind: dish
+  model: "models/food/f174_crispy_fries.glb"
+  burnable:
+    burnt_model: "models/food/f174_crispy_fries_burnt.glb"
+- id: crispy_fries_basket
+  name: "Crispy Fries Basket"
+  kind: intermediate
+  model: "models/food/f384_crispy_fries_basket.glb"
+- id: dog_poop
+  name: "Dog Poop"
+  kind: waste
+  model: "models/food/f571_dog_poop.glb"
+  floor_mess: poop
+- id: dough
+  name: "Dough"
+  kind: intermediate
+  model: "models/food/f143_dough.glb"
+- id: dough_sheet
+  name: "Dough Sheet"
+  kind: intermediate
+  model: "models/food/f155_dough_sheet.glb"
+- id: dressing
+  name: "Dressing"
+  kind: raw
+  model: "models/food/f314_dressing.glb"
+- id: duck_carved
+  name: "Duck Carved"
+  kind: intermediate
+  model: "models/food/f385_duck_carved.glb"
+- id: duck_roasted
+  name: "Duck Roasted"
+  kind: intermediate
+  model: "models/food/f386_duck_roasted.glb"
+  burnable:
+    burnt_model: "models/food/f386_duck_roasted_burnt.glb"
+- id: duck_rubbed
+  name: "Duck Rubbed"
+  kind: intermediate
+  model: "models/food/f387_duck_rubbed.glb"
+- id: duck_whole
+  name: "Duck Whole"
+  kind: raw
+  model: "models/food/f315_duck_whole.glb"
+- id: dumpling_raw
+  name: "Dumpling Raw"
+  kind: intermediate
+  model: "models/food/f388_dumpling_raw.glb"
+- id: dumplings_steamed
+  name: "Dumplings Steamed"
+  kind: intermediate
+  model: "models/food/f389_dumplings_steamed.glb"
+  burnable:
+    burnt_model: "models/food/f389_dumplings_steamed_burnt.glb"
+- id: duxelles
+  name: "Duxelles"
+  kind: intermediate
+  model: "models/food/f390_duxelles.glb"
+- id: egg
+  name: "Egg"
+  kind: raw
+  model: "models/food/f151_egg.glb"
+  mix:
+    model: "models/food/f786_mix_batter.glb"
+    start_color: "#FCE6A0"
+    end_color: "#FDBF26"
+    stays: true
+- id: egg_mix
+  name: "Egg Mix"
+  kind: intermediate
+  model: "models/food/f391_egg_mix.glb"
+- id: eggs_benedict
+  name: "Eggs Benedict"
+  kind: dish
+  model: "models/food/f255_eggs_benedict.glb"
+- id: eggs_cooked
+  name: "Eggs Cooked"
+  kind: intermediate
+  model: "models/food/f392_eggs_cooked.glb"
+  burnable:
+    burnt_model: "models/food/f392_eggs_cooked_burnt.glb"
+- id: english_muffin
+  name: "English Muffin"
+  kind: raw
+  model: "models/food/f316_english_muffin.glb"
+- id: espresso_coffee
+  name: "Espresso Coffee"
+  kind: dish
+  model: "models/food/f177_espresso_coffee.glb"
+  no_plate: true
+- id: fettuccine_alfredo
+  name: "Fettuccine Alfredo"
+  kind: dish
+  model: "models/food/f258_fettuccine_alfredo.glb"
+- id: fettuccine_cooked
+  name: "Fettuccine Cooked"
+  kind: intermediate
+  model: "models/food/f393_fettuccine_cooked.glb"
+  burnable:
+    burnt_model: "models/food/f393_fettuccine_cooked_burnt.glb"
+- id: fettuccine_raw
+  name: "Fettuccine Raw"
+  kind: raw
+  model: "models/food/f317_fettuccine_raw.glb"
+- id: fish_and_chips
+  name: "Fish And Chips"
+  kind: dish
+  model: "models/food/f222_fish_and_chips.glb"
+- id: fish_battered
+  name: "Fish Battered"
+  kind: intermediate
+  model: "models/food/f394_fish_battered.glb"
+- id: fish_seared
+  name: "Fish Seared"
+  kind: intermediate
+  model: "models/food/f395_fish_seared.glb"
+  burnable:
+    burnt_model: "models/food/f395_fish_seared_burnt.glb"
+- id: fish_taco_platter
+  name: "Fish Taco Platter"
+  kind: dish
+  model: "models/food/f260_fish_taco_platter.glb"
+- id: flour
+  name: "Flour"
+  kind: raw
+  model: "models/food/f318_flour.glb"
+  mix:
+    model: "models/food/f785_mix_dough.glb"
+    start_color: "#FBF6EA"
+    end_color: "#EBCB94"
+- id: fountain_soda
+  name: "Fountain Soda"
+  kind: dish
+  model: "models/food/f178_fountain_soda.glb"
+  no_plate: true
+- id: french_onion_soup
+  name: "French Onion Soup"
+  kind: dish
+  model: "models/food/f253_french_onion_soup.glb"
+  burnable:
+    burnt_model: "models/food/f253_french_onion_soup_burnt.glb"
+- id: fried_chicken
+  name: "Fried Chicken"
+  kind: dish
+  model: "models/food/f220_fried_chicken.glb"
+  burnable:
+    burnt_model: "models/food/f220_fried_chicken_burnt.glb"
+- id: fried_fish
+  name: "Fried Fish"
+  kind: intermediate
+  model: "models/food/f396_fried_fish.glb"
+  burnable:
+    burnt_model: "models/food/f396_fried_fish_burnt.glb"
+- id: fries_cooked
+  name: "Fries Cooked"
+  kind: intermediate
+  model: "models/food/f397_fries_cooked.glb"
+  burnable:
+    burnt_model: "models/food/f397_fries_cooked_burnt.glb"
+- id: cupcake_base
+  name: "Cupcake Base"
+  kind: intermediate
+  model: "models/food/f570_cupcake_base.glb"
+  burnable:
+    burnt_model: "models/food/f570_cupcake_base_burnt.glb"
+- id: cupcake_batter
+  name: "Cupcake Batter"
+  kind: raw
+  model: "models/food/f569_cupcake_batter.glb"
+- id: frosted_cupcake
+  name: "Frosted Cupcake"
+  kind: dish
+  model: "models/food/f183_frosted_cupcake.glb"
+- id: frosted_tiers
+  name: "Frosted Tiers"
+  kind: intermediate
+  model: "models/food/f398_frosted_tiers.glb"
+- id: fruit_bowl
+  name: "Fruit Bowl"
+  kind: dish
+  model: "models/food/f272_fruit_bowl.glb"
+- id: fry_batter
+  name: "Fry Batter"
+  kind: raw
+  model: "models/food/f319_fry_batter.glb"
+- id: full_smoked_bbq_ribs
+  name: "Full Smoked Bbq Ribs"
+  kind: dish
+  model: "models/food/f233_full_smoked_bbq_ribs.glb"
+- id: garlic_knots
+  name: "Garlic Knots"
+  kind: dish
+  model: "models/food/f187_garlic_knots.glb"
+- id: garlic_knots_basket
+  name: "Garlic Knots Basket"
+  kind: intermediate
+  model: "models/food/f399_garlic_knots_basket.glb"
+- id: gourmet_bacon_burger
+  name: "Gourmet Bacon Burger"
+  kind: dish
+  model: "models/food/f184_gourmet_bacon_burger.glb"
+- id: gourmet_beef_wellington
+  name: "Gourmet Beef Wellington"
+  kind: dish
+  model: "models/food/f235_gourmet_beef_wellington.glb"
+  burnable:
+    burnt_model: "models/food/f235_gourmet_beef_wellington_burnt.glb"
+- id: grand_dim_sum_platter
+  name: "Grand Dim Sum Platter"
+  kind: dish
+  model: "models/food/f242_grand_dim_sum_platter.glb"
+- id: grand_lasagna_bolognese
+  name: "Grand Lasagna Bolognese"
+  kind: dish
+  model: "models/food/f231_grand_lasagna_bolognese.glb"
+  burnable:
+    burnt_model: "models/food/f231_grand_lasagna_bolognese_burnt.glb"
+- id: gravy
+  name: "Gravy"
+  kind: raw
+  model: "models/food/f320_gravy.glb"
+- id: grilled_cheese
+  name: "Grilled Cheese"
+  kind: dish
+  model: "models/food/f215_grilled_cheese.glb"
+  burnable:
+    burnt_model: "models/food/f215_grilled_cheese_burnt.glb"
+- id: ground_beef
+  name: "Ground Beef"
+  kind: raw
+  model: "models/food/f321_ground_beef.glb"
+- id: ground_beef_cooked
+  name: "Ground Beef Cooked"
+  kind: intermediate
+  model: "models/food/f400_ground_beef_cooked.glb"
+  burnable:
+    burnt_model: "models/food/f400_ground_beef_cooked_burnt.glb"
+- id: ham
+  name: "Ham"
+  kind: raw
+  model: "models/food/f322_ham.glb"
+- id: ham_sliced
+  name: "Ham Sliced"
+  kind: intermediate
+  model: "models/food/f401_ham_sliced.glb"
+- id: hashbrowns
+  name: "Hashbrowns"
+  kind: intermediate
+  model: "models/food/f402_hashbrowns.glb"
+  burnable:
+    burnt_model: "models/food/f402_hashbrowns_burnt.glb"
+- id: hoagie_roll
+  name: "Hoagie Roll"
+  kind: raw
+  model: "models/food/f323_hoagie_roll.glb"
+- id: hollandaise
+  name: "Hollandaise"
+  kind: raw
+  model: "models/food/f324_hollandaise.glb"
+- id: hot_dog
+  name: "Hot Dog"
+  kind: dish
+  model: "models/food/f216_hot_dog.glb"
+- id: iced_lemon_tea
+  name: "Iced Lemon Tea"
+  kind: dish
+  model: "models/food/f550_iced_lemon_tea.glb"
+  no_plate: true
+- id: iced_peach_tea
+  name: "Iced Peach Tea"
+  kind: dish
+  model: "models/food/f188_iced_peach_tea.glb"
+  no_plate: true
+- id: iced_raspberry_tea
+  name: "Iced Raspberry Tea"
+  kind: dish
+  model: "models/food/f551_iced_raspberry_tea.glb"
+  no_plate: true
+- id: jalapeno
+  name: "Jalapeno"
+  kind: raw
+  model: "models/food/f325_jalapeno.glb"
+- id: ketchup
+  name: "Ketchup"
+  kind: raw
+  model: "models/food/f326_ketchup.glb"
+  mix:
+    model: "models/food/f786_mix_batter.glb"
+    start_color: "#C62820"
+    end_color: "#E8905C"
+    stays: true
+- id: lasagna_raw
+  name: "Lasagna Raw"
+  kind: intermediate
+  model: "models/food/f403_lasagna_raw.glb"
+- id: lemon
+  name: "Lemon"
+  kind: raw
+  model: "models/food/f327_lemon.glb"
+- id: lemon_sliced
+  name: "Lemon Sliced"
+  kind: intermediate
+  model: "models/food/f404_lemon_sliced.glb"
+- id: lettuce
+  name: "Lettuce"
+  kind: raw
+  model: "models/food/f145_lettuce.glb"
+- id: lettuce_shredded
+  name: "Lettuce Shredded"
+  kind: intermediate
+  model: "models/food/f158_lettuce_shredded.glb"
+- id: lime
+  name: "Lime"
+  kind: raw
+  model: "models/food/f328_lime.glb"
+- id: lime_soda
+  name: "Lime Soda"
+  kind: dish
+  model: "models/food/f546_lime_soda.glb"
+  no_plate: true
+- id: loaded_nachos
+  name: "Loaded Nachos"
+  kind: dish
+  model: "models/food/f252_loaded_nachos.glb"
+  burnable:
+    burnt_model: "models/food/f252_loaded_nachos_burnt.glb"
+- id: lobster
+  name: "Lobster"
+  kind: raw
+  model: "models/food/f329_lobster.glb"
+- id: lobster_boiled
+  name: "Lobster Boiled"
+  kind: intermediate
+  model: "models/food/f405_lobster_boiled.glb"
+  burnable:
+    burnt_model: "models/food/f405_lobster_boiled_burnt.glb"
+- id: lobster_meat
+  name: "Lobster Meat"
+  kind: intermediate
+  model: "models/food/f406_lobster_meat.glb"
+- id: lobster_thermidor_feast
+  name: "Lobster Thermidor Feast"
+  kind: dish
+  model: "models/food/f238_lobster_thermidor_feast.glb"
+  burnable:
+    burnt_model: "models/food/f238_lobster_thermidor_feast_burnt.glb"
+- id: mac_and_cheese
+  name: "Mac And Cheese"
+  kind: dish
+  model: "models/food/f223_mac_and_cheese.glb"
+  burnable:
+    burnt_model: "models/food/f223_mac_and_cheese_burnt.glb"
+- id: mac_raw
+  name: "Mac Raw"
+  kind: intermediate
+  model: "models/food/f407_mac_raw.glb"
+- id: macaroni_cooked
+  name: "Macaroni Cooked"
+  kind: intermediate
+  model: "models/food/f408_macaroni_cooked.glb"
+  burnable:
+    burnt_model: "models/food/f408_macaroni_cooked_burnt.glb"
+- id: macaroni_raw
+  name: "Macaroni Raw"
+  kind: raw
+  model: "models/food/f330_macaroni_raw.glb"
+- id: mandarin_pancakes
+  name: "Mandarin Pancakes"
+  kind: intermediate
+  model: "models/food/f409_mandarin_pancakes.glb"
+  burnable:
+    burnt_model: "models/food/f409_mandarin_pancakes_burnt.glb"
+- id: margherita_pizza
+  name: "Margherita Pizza"
+  kind: dish
+  model: "models/food/f185_margherita_pizza.glb"
+  portion_model: "models/food/f186_margherita_pizza_slice.glb"
+  burnable:
+    burnt_model: "models/food/f185_margherita_pizza_burnt.glb"
+- id: margherita_raw
+  name: "Margherita Raw"
+  kind: intermediate
+  model: "models/food/f410_margherita_raw.glb"
+- id: marinara
+  name: "Marinara"
+  kind: raw
+  model: "models/food/f331_marinara.glb"
+- id: mashed_potato_side
+  name: "Mashed Potato Side"
+  kind: dish
+  model: "models/food/f265_mashed_potato_side.glb"
+  burnable:
+    burnt_model: "models/food/f265_mashed_potato_side_burnt.glb"
+- id: mashed_potato_side_basket
+  name: "Mashed Potato Side Basket"
+  kind: intermediate
+  model: "models/food/f411_mashed_potato_side_basket.glb"
+- id: mashed_potatoes
+  name: "Mashed Potatoes"
+  kind: intermediate
+  model: "models/food/f412_mashed_potatoes.glb"
+  burnable:
+    burnt_model: "models/food/f412_mashed_potatoes_burnt.glb"
+- id: master_charcuterie_board
+  name: "Master Charcuterie Board"
+  kind: dish
+  model: "models/food/f237_master_charcuterie_board.glb"
+- id: mayo
+  name: "Mayo"
+  kind: raw
+  model: "models/food/f332_mayo.glb"
+- id: meat_sauce
+  name: "Meat Sauce"
+  kind: intermediate
+  model: "models/food/f413_meat_sauce.glb"
+  burnable:
+    burnt_model: "models/food/f413_meat_sauce_burnt.glb"
+- id: meatball_raw
+  name: "Meatball Raw"
+  kind: raw
+  model: "models/food/f333_meatball_raw.glb"
+- id: meatball_sub
+  name: "Meatball Sub"
+  kind: dish
+  model: "models/food/f224_meatball_sub.glb"
+  burnable:
+    burnt_model: "models/food/f224_meatball_sub_burnt.glb"
+- id: meatballs_cooked
+  name: "Meatballs Cooked"
+  kind: intermediate
+  model: "models/food/f414_meatballs_cooked.glb"
+  burnable:
+    burnt_model: "models/food/f414_meatballs_cooked_burnt.glb"
+- id: melon
+  name: "Melon"
+  kind: raw
+  model: "models/food/f334_melon.glb"
+- id: mozzarella
+  name: "Mozzarella"
+  kind: raw
+  model: "models/food/f335_mozzarella.glb"
+- id: mozzarella_sliced
+  name: "Mozzarella Sliced"
+  kind: intermediate
+  model: "models/food/f161_mozzarella_sliced.glb"
+- id: mozzarella_sticks
+  name: "Mozzarella Sticks"
+  kind: dish
+  model: "models/food/f267_mozzarella_sticks.glb"
+  burnable:
+    burnt_model: "models/food/f267_mozzarella_sticks_burnt.glb"
+- id: mozzarella_sticks_basket
+  name: "Mozzarella Sticks Basket"
+  kind: intermediate
+  model: "models/food/f415_mozzarella_sticks_basket.glb"
+- id: muffin_toasted
+  name: "Muffin Toasted"
+  kind: intermediate
+  model: "models/food/f416_muffin_toasted.glb"
+- id: multi_tier_bento_box
+  name: "Multi Tier Bento Box"
+  kind: dish
+  model: "models/food/f236_multi_tier_bento_box.glb"
+- id: mushroom
+  name: "Mushroom"
+  kind: raw
+  model: "models/food/f336_mushroom.glb"
+- id: mussels
+  name: "Mussels"
+  kind: raw
+  model: "models/food/f337_mussels.glb"
+- id: mustard
+  name: "Mustard"
+  kind: raw
+  model: "models/food/f338_mustard.glb"
+- id: nacho_basket
+  name: "Nacho Basket"
+  kind: dish
+  model: "models/food/f271_nacho_basket.glb"
+- id: nachos_raw
+  name: "Nachos Raw"
+  kind: intermediate
+  model: "models/food/f417_nachos_raw.glb"
+- id: noodles
+  name: "Noodles"
+  kind: raw
+  model: "models/food/f339_noodles.glb"
+- id: noodles_cooked
+  name: "Noodles Cooked"
+  kind: intermediate
+  model: "models/food/f418_noodles_cooked.glb"
+  burnable:
+    burnt_model: "models/food/f418_noodles_cooked_burnt.glb"
+- id: nuggets_raw
+  name: "Nuggets Raw"
+  kind: intermediate
+  model: "models/food/f419_nuggets_raw.glb"
+- id: omelette_base
+  name: "Omelette Base"
+  kind: intermediate
+  model: "models/food/f420_omelette_base.glb"
+  burnable:
+    burnt_model: "models/food/f420_omelette_base_burnt.glb"
+- id: onion
+  name: "Onion"
+  kind: raw
+  model: "models/food/f147_onion.glb"
+- id: onion_gratin_raw
+  name: "Onion Gratin Raw"
+  kind: intermediate
+  model: "models/food/f421_onion_gratin_raw.glb"
+- id: onion_rings
+  name: "Onion Rings"
+  kind: dish
+  model: "models/food/f262_onion_rings.glb"
+  burnable:
+    burnt_model: "models/food/f262_onion_rings_burnt.glb"
+- id: onion_rings_basket
+  name: "Onion Rings Basket"
+  kind: intermediate
+  model: "models/food/f422_onion_rings_basket.glb"
+- id: onion_sliced
+  name: "Onion Sliced"
+  kind: intermediate
+  model: "models/food/f160_onion_sliced.glb"
+- id: onion_soup_base
+  name: "Onion Soup Base"
+  kind: intermediate
+  model: "models/food/f423_onion_soup_base.glb"
+  burnable:
+    burnt_model: "models/food/f423_onion_soup_base_burnt.glb"
+- id: onion_soup_raw
+  name: "Onion Soup Raw"
+  kind: intermediate
+  model: "models/food/f424_onion_soup_raw.glb"
+- id: orange_soda
+  name: "Orange Soda"
+  kind: dish
+  model: "models/food/f547_orange_soda.glb"
+  no_plate: true
+- id: oysters
+  name: "Oysters"
+  kind: raw
+  model: "models/food/f340_oysters.glb"
+- id: oysters_shucked
+  name: "Oysters Shucked"
+  kind: intermediate
+  model: "models/food/f425_oysters_shucked.glb"
+- id: paella_raw
+  name: "Paella Raw"
+  kind: intermediate
+  model: "models/food/f426_paella_raw.glb"
+- id: pancake_batter
+  name: "Pancake Batter"
+  kind: raw
+  model: "models/food/f341_pancake_batter.glb"
+  mix:
+    model: "models/food/f786_mix_batter.glb"
+    start_color: "#FBEFCB"
+    end_color: "#EBC777"
+    stays: true
+- id: pancake_mix
+  name: "Pancake Mix"
+  kind: intermediate
+  model: "models/food/f427_pancake_mix.glb"
+- id: pancake_stack
+  name: "Pancake Stack"
+  kind: intermediate
+  model: "models/food/f428_pancake_stack.glb"
+  burnable:
+    burnt_model: "models/food/f428_pancake_stack_burnt.glb"
+- id: pancakes
+  name: "Pancakes"
+  kind: dish
+  model: "models/food/f219_pancakes.glb"
+- id: parm_raw
+  name: "Parm Raw"
+  kind: intermediate
+  model: "models/food/f429_parm_raw.glb"
+- id: parmesan
+  name: "Parmesan"
+  kind: raw
+  model: "models/food/f342_parmesan.glb"
+- id: patty_cooked
+  name: "Patty Cooked"
+  kind: intermediate
+  model: "models/food/f153_patty_cooked.glb"
+  burnable:
+    burnt_model: "models/food/f153_patty_cooked_burnt.glb"
+- id: patty_raw
+  name: "Patty Raw"
+  kind: raw
+  model: "models/food/f139_patty_raw.glb"
+- id: peking_duck_banquet
+  name: "Peking Duck Banquet"
+  kind: dish
+  model: "models/food/f239_peking_duck_banquet.glb"
+- id: pepperoni_pizza
+  name: "Pepperoni Pizza"
+  kind: dish
+  model: "models/food/f168_pepperoni_pizza.glb"
+  portion_model: "models/food/f169_pepperoni_pizza_slice.glb"
+  burnable:
+    burnt_model: "models/food/f168_pepperoni_pizza_burnt.glb"
+- id: pepperoni_raw
+  name: "Pepperoni Raw"
+  kind: intermediate
+  model: "models/food/f430_pepperoni_raw.glb"
+- id: pepperoni_sliced
+  name: "Pepperoni Sliced"
+  kind: intermediate
+  model: "models/food/f162_pepperoni_sliced.glb"
+- id: pepperoni_stick
+  name: "Pepperoni Stick"
+  kind: raw
+  model: "models/food/f149_pepperoni_stick.glb"
+- id: pickles
+  name: "Pickles"
+  kind: raw
+  model: "models/food/f343_pickles.glb"
+- id: pie_raw
+  name: "Pie Raw"
+  kind: intermediate
+  model: "models/food/f431_pie_raw.glb"
+- id: pork_chop
+  name: "Pork Chop"
+  kind: dish
+  model: "models/food/f247_pork_chop.glb"
+  burnable:
+    burnt_model: "models/food/f247_pork_chop_burnt.glb"
+- id: pork_chop_raw
+  name: "Pork Chop Raw"
+  kind: raw
+  model: "models/food/f344_pork_chop_raw.glb"
+- id: pork_chop_seared
+  name: "Pork Chop Seared"
+  kind: intermediate
+  model: "models/food/f432_pork_chop_seared.glb"
+  burnable:
+    burnt_model: "models/food/f432_pork_chop_seared_burnt.glb"
+- id: pork_pulled
+  name: "Pork Pulled"
+  kind: intermediate
+  model: "models/food/f433_pork_pulled.glb"
+- id: pork_roasted
+  name: "Pork Roasted"
+  kind: intermediate
+  model: "models/food/f434_pork_roasted.glb"
+  burnable:
+    burnt_model: "models/food/f434_pork_roasted_burnt.glb"
+- id: pork_shoulder
+  name: "Pork Shoulder"
+  kind: raw
+  model: "models/food/f345_pork_shoulder.glb"
+- id: pork_sliced
+  name: "Pork Sliced"
+  kind: intermediate
+  model: "models/food/f435_pork_sliced.glb"
+- id: potato
+  name: "Potato"
+  kind: raw
+  model: "models/food/f146_potato.glb"
+- id: potato_sticks
+  name: "Potato Sticks"
+  kind: intermediate
+  model: "models/food/f159_potato_sticks.glb"
+- id: potato_wedges
+  name: "Potato Wedges"
+  kind: dish
+  model: "models/food/f270_potato_wedges.glb"
+  burnable:
+    burnt_model: "models/food/f270_potato_wedges_burnt.glb"
+- id: potato_wedges_basket
+  name: "Potato Wedges Basket"
+  kind: intermediate
+  model: "models/food/f436_potato_wedges_basket.glb"
+- id: pretzel_bread
+  name: "Pretzel Bread"
+  kind: intermediate
+  model: "models/food/f437_pretzel_bread.glb"
+  burnable:
+    burnt_model: "models/food/f437_pretzel_bread_burnt.glb"
+- id: pulled_pork_sandwich
+  name: "Pulled Pork Sandwich"
+  kind: dish
+  model: "models/food/f259_pulled_pork_sandwich.glb"
+- id: quesadilla_raw
+  name: "Quesadilla Raw"
+  kind: intermediate
+  model: "models/food/f438_quesadilla_raw.glb"
+- id: ramen_bowl
+  name: "Ramen Bowl"
+  kind: dish
+  model: "models/food/f230_ramen_bowl.glb"
+- id: ribs_raw
+  name: "Ribs Raw"
+  kind: raw
+  model: "models/food/f346_ribs_raw.glb"
+- id: ribs_roasted
+  name: "Ribs Roasted"
+  kind: intermediate
+  model: "models/food/f439_ribs_roasted.glb"
+  burnable:
+    burnt_model: "models/food/f439_ribs_roasted_burnt.glb"
+- id: ribs_rubbed
+  name: "Ribs Rubbed"
+  kind: intermediate
+  model: "models/food/f440_ribs_rubbed.glb"
+- id: ribs_sauced
+  name: "Ribs Sauced"
+  kind: intermediate
+  model: "models/food/f441_ribs_sauced.glb"
+- id: ribs_seared
+  name: "Ribs Seared"
+  kind: intermediate
+  model: "models/food/f442_ribs_seared.glb"
+  burnable:
+    burnt_model: "models/food/f442_ribs_seared_burnt.glb"
+- id: ribs_trimmed
+  name: "Ribs Trimmed"
+  kind: intermediate
+  model: "models/food/f443_ribs_trimmed.glb"
+- id: rice
+  name: "Rice"
+  kind: raw
+  model: "models/food/f347_rice.glb"
+- id: rice_cooked
+  name: "Rice Cooked"
+  kind: intermediate
+  model: "models/food/f444_rice_cooked.glb"
+  burnable:
+    burnt_model: "models/food/f444_rice_cooked_burnt.glb"
+- id: roasted_turkey_banquet
+  name: "Roasted Turkey Banquet"
+  kind: dish
+  model: "models/food/f241_roasted_turkey_banquet.glb"
+- id: roll_raw
+  name: "Roll Raw"
+  kind: intermediate
+  model: "models/food/f445_roll_raw.glb"
+- id: rolls_fried
+  name: "Rolls Fried"
+  kind: intermediate
+  model: "models/food/f446_rolls_fried.glb"
+  burnable:
+    burnt_model: "models/food/f446_rolls_fried_burnt.glb"
+- id: royal_wedding_cake
+  name: "Royal Wedding Cake"
+  kind: dish
+  model: "models/food/f170_royal_wedding_cake.glb"
+  portion_model: "models/food/f171_wedding_cake_slice.glb"
+- id: salmon_fillet
+  name: "Salmon Fillet"
+  kind: raw
+  model: "models/food/f152_salmon_fillet.glb"
+- id: salmon_prepped
+  name: "Salmon Prepped"
+  kind: intermediate
+  model: "models/food/f447_salmon_prepped.glb"
+- id: sausage_and_mash
+  name: "Sausage And Mash"
+  kind: dish
+  model: "models/food/f256_sausage_and_mash.glb"
+- id: sausage_cooked
+  name: "Sausage Cooked"
+  kind: intermediate
+  model: "models/food/f448_sausage_cooked.glb"
+  burnable:
+    burnt_model: "models/food/f448_sausage_cooked_burnt.glb"
+- id: sausage_raw
+  name: "Sausage Raw"
+  kind: raw
+  model: "models/food/f348_sausage_raw.glb"
+- id: sausage_sliced
+  name: "Sausage Sliced"
+  kind: intermediate
+  model: "models/food/f449_sausage_sliced.glb"
+- id: seafood_paella_fiesta
+  name: "Seafood Paella Fiesta"
+  kind: dish
+  model: "models/food/f234_seafood_paella_fiesta.glb"
+  burnable:
+    burnt_model: "models/food/f234_seafood_paella_fiesta_burnt.glb"
+- id: shepherds_pie
+  name: "Shepherds Pie"
+  kind: dish
+  model: "models/food/f249_shepherds_pie.glb"
+  burnable:
+    burnt_model: "models/food/f249_shepherds_pie_burnt.glb"
+- id: shrimp
+  name: "Shrimp"
+  kind: raw
+  model: "models/food/f349_shrimp.glb"
+- id: shrimp_fried
+  name: "Shrimp Fried"
+  kind: intermediate
+  model: "models/food/f450_shrimp_fried.glb"
+  burnable:
+    burnt_model: "models/food/f450_shrimp_fried_burnt.glb"
+- id: shrimp_prepped
+  name: "Shrimp Prepped"
+  kind: intermediate
+  model: "models/food/f451_shrimp_prepped.glb"
+- id: side_salad
+  name: "Side Salad"
+  kind: dish
+  model: "models/food/f264_side_salad.glb"
+- id: side_salad_basket
+  name: "Side Salad Basket"
+  kind: intermediate
+  model: "models/food/f452_side_salad_basket.glb"
+- id: soy_sauce
+  name: "Soy Sauce"
+  kind: raw
+  model: "models/food/f350_soy_sauce.glb"
+- id: spaghetti_bolognese
+  name: "Spaghetti Bolognese"
+  kind: dish
+  model: "models/food/f175_spaghetti_bolognese.glb"
+- id: spaghetti_cooked
+  name: "Spaghetti Cooked"
+  kind: intermediate
+  model: "models/food/f164_spaghetti_cooked.glb"
+  burnable:
+    burnt_model: "models/food/f164_spaghetti_cooked_burnt.glb"
+- id: spaghetti_raw
+  name: "Spaghetti Raw"
+  kind: raw
+  model: "models/food/f351_spaghetti_raw.glb"
+- id: spice_rub
+  name: "Spice Rub"
+  kind: raw
+  model: "models/food/f352_spice_rub.glb"
+- id: spinach
+  name: "Spinach"
+  kind: raw
+  model: "models/food/f353_spinach.glb"
+- id: sponge_slice
+  name: "Sponge Slice"
+  kind: dish
+  model: "models/food/f181_plain_sponge_cake.glb"
+  portion_model: "models/food/f182_sponge_cake_slice.glb"
+  burnable:
+    burnt_model: "models/food/f182_sponge_cake_slice_burnt.glb"
+- id: steak_and_fries
+  name: "Steak And Fries"
+  kind: dish
+  model: "models/food/f180_steak_and_fries.glb"
+- id: steak_raw
+  name: "Steak Raw"
+  kind: raw
+  model: "models/food/f140_steak_raw.glb"
+- id: steak_seared
+  name: "Steak Seared"
+  kind: intermediate
+  model: "models/food/f453_steak_seared.glb"
+  burnable:
+    burnt_model: "models/food/f453_steak_seared_burnt.glb"
+  doneness:
+    rare: steak_seared_rare
+    well_done: steak_seared_well_done
+- id: steak_seared_rare
+  name: "Rare Steak"
+  kind: intermediate
+  model: "models/food/f453_steak_seared_rare.glb"
+  burnable:
+    burnt_model: "models/food/f453_steak_seared_burnt.glb"
+- id: steak_seared_well_done
+  name: "Well-Done Steak"
+  kind: intermediate
+  model: "models/food/f453_steak_seared_well_done.glb"
+  burnable:
+    burnt_model: "models/food/f453_steak_seared_burnt.glb"
+- id: stew_raw
+  name: "Stew Raw"
+  kind: intermediate
+  model: "models/food/f454_stew_raw.glb"
+- id: stir_fry_raw
+  name: "Stir Fry Raw"
+  kind: intermediate
+  model: "models/food/f455_stir_fry_raw.glb"
+- id: strawberry_soft_serve
+  name: "Strawberry Soft Serve"
+  kind: dish
+  model: "models/food/f549_strawberry_soft_serve.glb"
+  no_plate: true
+- id: strawberry_soft_serve_basket
+  name: "Strawberry Soft Serve Basket"
+  kind: intermediate
+  model: "models/food/f553_strawberry_soft_serve_basket.glb"
+- id: stuffing
+  name: "Stuffing"
+  kind: intermediate
+  model: "models/food/f456_stuffing.glb"
+- id: sub_raw
+  name: "Sub Raw"
+  kind: intermediate
+  model: "models/food/f457_sub_raw.glb"
+- id: supreme_seafood_tower
+  name: "Supreme Seafood Tower"
+  kind: dish
+  model: "models/food/f240_supreme_seafood_tower.glb"
+- id: syrup
+  name: "Syrup"
+  kind: raw
+  model: "models/food/f354_syrup.glb"
+- id: tenderloin
+  name: "Tenderloin"
+  kind: raw
+  model: "models/food/f355_tenderloin.glb"
+- id: teriyaki_chicken_bowl
+  name: "Teriyaki Chicken Bowl"
+  kind: dish
+  model: "models/food/f245_teriyaki_chicken_bowl.glb"
+- id: teriyaki_pork
+  name: "Teriyaki Pork"
+  kind: intermediate
+  model: "models/food/f458_teriyaki_pork.glb"
+- id: teriyaki_sauce
+  name: "Teriyaki Sauce"
+  kind: raw
+  model: "models/food/f356_teriyaki_sauce.glb"
+- id: thermidor_raw
+  name: "Thermidor Raw"
+  kind: intermediate
+  model: "models/food/f459_thermidor_raw.glb"
+- id: toast
+  name: "Toast"
+  kind: intermediate
+  model: "models/food/f460_toast.glb"
+- id: tomato
+  name: "Tomato"
+  kind: raw
+  model: "models/food/f144_tomato.glb"
+  mix:
+    model: "models/food/f786_mix_batter.glb"
+    start_color: "#F0654F"
+    end_color: "#DC382B"
+    stays: true
+- id: tomato_puree
+  name: "Tomato Puree"
+  kind: intermediate
+  model: "models/food/f157_tomato_puree.glb"
+- id: tomato_sliced
+  name: "Tomato Sliced"
+  kind: intermediate
+  model: "models/food/f156_tomato_sliced.glb"
+- id: tomato_soup
+  name: "Tomato Soup"
+  kind: dish
+  model: "models/food/f176_tomato_soup.glb"
+  burnable:
+    burnt_model: "models/food/f176_tomato_soup_burnt.glb"
+  no_plate: true
+- id: tortilla
+  name: "Tortilla"
+  kind: raw
+  model: "models/food/f357_tortilla.glb"
+- id: tortilla_chips
+  name: "Tortilla Chips"
+  kind: intermediate
+  model: "models/food/f461_tortilla_chips.glb"
+  burnable:
+    burnt_model: "models/food/f461_tortilla_chips_burnt.glb"
+- id: triple_stack_burger_platter
+  name: "Triple Stack Burger Platter"
+  kind: dish
+  model: "models/food/f172_triple_stack_burger_platter.glb"
+- id: turkey_breast
+  name: "Turkey Breast"
+  kind: raw
+  model: "models/food/f358_turkey_breast.glb"
+- id: turkey_cooked
+  name: "Turkey Cooked"
+  kind: intermediate
+  model: "models/food/f462_turkey_cooked.glb"
+  burnable:
+    burnt_model: "models/food/f462_turkey_cooked_burnt.glb"
+- id: turkey_gravy
+  name: "Turkey Gravy"
+  kind: intermediate
+  model: "models/food/f463_turkey_gravy.glb"
+  burnable:
+    burnt_model: "models/food/f463_turkey_gravy_burnt.glb"
+- id: turkey_roasted
+  name: "Turkey Roasted"
+  kind: intermediate
+  model: "models/food/f464_turkey_roasted.glb"
+  burnable:
+    burnt_model: "models/food/f464_turkey_roasted_burnt.glb"
+- id: turkey_whole
+  name: "Turkey Whole"
+  kind: raw
+  model: "models/food/f359_turkey_whole.glb"
+- id: ultimate_breakfast_feast
+  name: "Ultimate Breakfast Feast"
+  kind: dish
+  model: "models/food/f232_ultimate_breakfast_feast.glb"
+- id: vanilla_soft_serve
+  name: "Vanilla Soft Serve"
+  kind: dish
+  model: "models/food/f179_vanilla_soft_serve.glb"
+  no_plate: true
+- id: vanilla_soft_serve_basket
+  name: "Vanilla Soft Serve Basket"
+  kind: intermediate
+  model: "models/food/f465_vanilla_soft_serve_basket.glb"
+- id: waffle
+  name: "Waffle"
+  kind: intermediate
+  model: "models/food/f466_waffle.glb"
+  burnable:
+    burnt_model: "models/food/f466_waffle_burnt.glb"
+- id: wellington_raw
+  name: "Wellington Raw"
+  kind: intermediate
+  model: "models/food/f467_wellington_raw.glb"
+- id: white_fish
+  name: "White Fish"
+  kind: raw
+  model: "models/food/f360_white_fish.glb"
+- id: wine
+  name: "Wine"
+  kind: raw
+  model: "models/food/f361_wine.glb"
+- id: soup_bowl
+  name: "Bowl"
+  kind: ware
+  model: "models/food/f787_soup_bowl.glb"
+  no_plate: true
+- id: clean_plate
+  name: "Clean Plate"
+  kind: ware
+  model: "models/food/f478_plate.glb"
+  serving_plate: true
+- id: dirty_plate
+  name: "Dirty Plate"
+  kind: ware
+  model: "models/food/f479_plate_dirty.glb"
+  used_plate: true
+- id: paper_takeout_bag
+  name: "Paper Takeout Bag"
+  kind: ware
+  model: "models/food/f648_paper_takeout_bag.glb"
+  takeout_bag: true
+- id: table_number_1
+  name: "Table Number 1"
+  kind: ware
+  model: "models/food/f558_table_number.glb"
+  texture: "textures/table_number_atlas.png"
+  table_number: 1
+- id: table_number_2
+  name: "Table Number 2"
+  kind: ware
+  model: "models/food/f558_table_number.glb"
+  texture: "textures/table_number_atlas.png"
+  table_number: 2
+- id: table_number_3
+  name: "Table Number 3"
+  kind: ware
+  model: "models/food/f558_table_number.glb"
+  texture: "textures/table_number_atlas.png"
+  table_number: 3
+- id: table_number_4
+  name: "Table Number 4"
+  kind: ware
+  model: "models/food/f558_table_number.glb"
+  texture: "textures/table_number_atlas.png"
+  table_number: 4
+- id: table_number_5
+  name: "Table Number 5"
+  kind: ware
+  model: "models/food/f558_table_number.glb"
+  texture: "textures/table_number_atlas.png"
+  table_number: 5
+- id: table_number_6
+  name: "Table Number 6"
+  kind: ware
+  model: "models/food/f558_table_number.glb"
+  texture: "textures/table_number_atlas.png"
+  table_number: 6
+- id: table_number_7
+  name: "Table Number 7"
+  kind: ware
+  model: "models/food/f558_table_number.glb"
+  texture: "textures/table_number_atlas.png"
+  table_number: 7
+- id: table_number_8
+  name: "Table Number 8"
+  kind: ware
+  model: "models/food/f558_table_number.glb"
+  texture: "textures/table_number_atlas.png"
+  table_number: 8
+- id: table_number_9
+  name: "Table Number 9"
+  kind: ware
+  model: "models/food/f558_table_number.glb"
+  texture: "textures/table_number_atlas.png"
+  table_number: 9
+- id: garden_salad
+  name: "Garden Salad"
+  kind: dish
+  model: "models/food/f750_garden_salad.glb"
+- id: shipping_carton
+  name: "Shipping Carton"
+  kind: ware
+  model: "models/food/f712_shipping_carton.glb"

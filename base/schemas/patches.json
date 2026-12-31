@@ -1,0 +1,89 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "definitions": {
+    "op": {
+      "oneOf": [
+        {
+          "additionalProperties": false,
+          "properties": {
+            "append": {
+              "additionalProperties": {
+                "type": "array"
+              },
+              "type": "object"
+            },
+            "in": {
+              "enum": [
+                "items",
+                "appliances",
+                "dishes",
+                "cards",
+                "quests",
+                "pass",
+                "challenges",
+                "awards",
+                "pins",
+                "styles",
+                "rooms",
+                "animals",
+                "clothing",
+                "films"
+              ]
+            },
+            "modify": {
+              "type": "string"
+            },
+            "set": {
+              "type": "object"
+            }
+          },
+          "required": [
+            "modify"
+          ],
+          "type": "object"
+        },
+        {
+          "additionalProperties": false,
+          "properties": {
+            "in": {
+              "enum": [
+                "items",
+                "appliances",
+                "dishes",
+                "cards",
+                "quests",
+                "pass",
+                "challenges",
+                "awards",
+                "pins",
+                "styles",
+                "rooms",
+                "animals",
+                "clothing",
+                "films"
+              ]
+            },
+            "remove": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "remove"
+          ],
+          "type": "object"
+        }
+      ]
+    }
+  },
+  "oneOf": [
+    {
+      "$ref": "#/definitions/op"
+    },
+    {
+      "items": {
+        "$ref": "#/definitions/op"
+      },
+      "type": "array"
+    }
+  ]
+}

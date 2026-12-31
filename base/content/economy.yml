@@ -1,0 +1,6365 @@
+# Heavenly Kitchen base content 1.0.0, generated for modders. Do not edit: see README.md.
+renamed:
+  combiner: dish_assembler
+  advancement_combiner: advancement_dish_assembler
+  combiner_contract: dish_assembler_contract
+version: 2
+shift_s: 240
+start_cash: 300
+arrivals:
+  day1: 21
+  daily_growth: 1.02
+  spread: 0.25
+  first_s: 2
+patience_s: 60
+patience_scaling:
+  decay_per_player: 0.15
+  takeaway_solo_bonus: 0.15
+  dine_in_solo_bonus: 0.3
+batch_cook_scale: 1.0
+cook_s:
+  griddle: 10
+  stove: 6
+  oven: 10
+  fryer: 8
+  cutlery_station: 3
+  mixer: 5
+  blender: 5
+  toaster: 4
+  microwave: 4
+  bacon_press: 5
+  press_unit: 3
+  sauce_station: 3
+  frosting_station: 3
+  decor_table: 4
+  garlic_knot_warmer: 8
+  soft_serve_dispenser: 3
+  espresso_brewer: 6
+  soda_fountain: 6
+  tea_dispenser: 6
+  chip_warmer: 6
+  dish_assembler: 4
+  splitter: 1.5
+  counter_combine: 3
+tip_tiers:
+  tiers:
+    - name: "PERFECT"
+      min_patience: 0.6
+      tip: 1.5
+    - name: "GREAT"
+      min_patience: 0.4
+      tip: 0.75
+    - name: "OK"
+      min_patience: 0.2
+      tip: 0.25
+food_quality:
+  by_level: [0, 0, 0.1, 0.2, 0.35, 0.4, 0.45, 0.5, 0.55, 0.6]
+upgrades:
+  appliance_speed: [1.0, 1.2, 1.65, 2.0, 2.5, 2.9, 3.3, 3.7, 4.1, 4.5]
+  appliance_cost: [0, 235, 740, 1000, 1770, 2350, 3130, 4160, 5540, 7370]
+  cutlery_speed: [1.0, 1.3, 2.0, 2.6, 3.5, 3.9, 4.3, 4.7, 5.1, 5.5]
+  cutlery_cost: [0, 210, 670, 900, 1590, 2110, 2810, 3740, 4970, 6610]
+  service_counter_decay: [1.0, 0.9, 0.75, 0.65, 0.5, 0.45, 0.41, 0.37, 0.33, 0.3]
+  service_counter_cost: [0, 235, 740, 1000, 1770, 2350, 3130, 4160, 5540, 7370]
+  chef_move_speed: [1.0, 1.05, 1.1, 1.16, 1.22, 1.28, 1.34, 1.4, 1.45, 1.5]
+  chef_move_cost: [0, 90, 120, 160, 220, 290, 390, 510, 680, 910]
+  chef_carry_effects:
+    - attribute: carry_capacity
+      op: add
+  chef_move_effects:
+    - attribute: move_speed
+      op: multiply
+  chef_work_effects:
+    - attribute: work_speed
+      op: multiply
+  chef_charm_effects:
+    - attribute: tip_chance
+      op: add
+  chef_agile_effects:
+    - attribute: spill_cut
+      op: add
+  chef_gear_models:
+    carry: g189_serving_tray_carry
+    move: g190_kitchen_sneakers
+    work: g191_chefs_knife
+    charm: g192_bow_tie
+    agile: g193_nonslip_clogs
+  chef_work_speed: [1.0, 1.05, 1.1, 1.16, 1.22, 1.28, 1.34, 1.4, 1.45, 1.5]
+  chef_work_cost: [0, 90, 120, 160, 220, 290, 390, 510, 680, 910]
+  chef_carry_capacity: [1, 2, 3]
+  chef_carry_cost: [0, 350, 900]
+  chef_charm_tip_chance: [0.0, 0.05, 0.1, 0.15, 0.2]
+  chef_charm_cost: [0, 120, 220, 390, 680]
+  chef_agile_spill_cut: [0.0, 0.2, 0.4, 0.6, 0.8]
+  chef_agile_cost: [0, 90, 160, 290, 510]
+menu_by_star:
+  "1":
+    - name: starter
+      price: 9
+      cook:
+        - [griddle, 10]
+        - [stove, 6]
+      cut_s: 3
+      walk_s: 6
+  "2":
+    - name: main_2
+      price: 11
+      cook:
+        - [griddle, 8]
+        - [oven, 10]
+      cut_s: 3
+      walk_s: 7
+  "3":
+    - name: main_3
+      price: 14
+      cook:
+        - [oven, 10]
+        - [fryer, 8]
+      cut_s: 4
+      walk_s: 7
+bill:
+  multiplier: [1.05, 1.3, 1.45]
+  endless_multiplier_growth: 1.1
+bailout:
+  ad_bonus_cash: 150
+rerolls:
+  prices: [40, 60, 80, 100, 120]
+  max_owned: 5
+  per_draft: 3
+interstitial:
+  enabled: 1
+  min_day: 3
+  every_days: 2
+  min_seconds: 240
+store_luck:
+  prices: [100, 200, 300]
+  max_owned: 3
+luck:
+  max_level: 7
+  cost: [0, 150, 300, 520, 820, 1250, 1800]
+  favored_roll_base_pct: 20
+  favored_roll_max_pct: 50
+  favored_roll_cooldown_drafts: 2
+star_rewards:
+  additional_dish: [0, 0, 1, 0, 1]
+  bonus_card_picks: [0, 1, 0, 2, 0]
+orders:
+  mixed_service: 1
+  dine_in_chance: 0.5
+  side_chance: [0.3, 0.4, 0.5]
+  snack_restore: 0.25
+  prewrapped_bonus: 1
+  takeout_bag_model: g_takeout_bag
+decor:
+  patience_cap_pct: 25
+  sell_drop_pct_per_day: 20
+hazards:
+  spills_per_minute: 0.5
+  water_spills_per_minute: 1.2
+  max_spills: 10
+  slow_factor: 0.5
+  slow_s: 2.0
+  water_speed_bonus: 0.25
+  pee_speed_bonus: 0.18
+  boost_s: 2.0
+  small_effect_scale: 0.55
+  agile_buff_scale: 0.6
+  patience_decay_bonus: 0.2
+  mop_s: 1.5
+  spill_tip_keep: 0.0
+  decor_penalty_pct:
+    pee: 10
+    poop: 8
+    oil: 6
+    water: 3
+    paper: 15
+  decor_penalty_max_pct: 50
+  spread_chance:
+    water: 0.55
+    pee: 0.55
+    oil: 0.25
+    poop: 0.0
+    paper: 0.0
+  models:
+    oil: a137_floor_oil_spill
+    oil_small: a137_floor_oil_spill_small
+    water: a137_floor_water_spill
+    water_small: a137_floor_water_spill_small
+    pee: a571_floor_pee_puddle
+    pee_small: a571_floor_pee_puddle_small
+    poop: a572_floor_poop
+    paper: a655_toilet_paper_draped
+kids:
+  family_chance: 0.07
+  friend_chance: 0.3
+  first_day: 3
+  max_in_room: 3
+  join_s: 2
+  run_mps: 2.6
+  chase_mps: 2.95
+  accel_mps2: 14
+  touch_m: 0.55
+  tag_pause_s: 1.2
+  safe_s: 3
+  safe_m: 4.2
+  wake_m: 2.4
+  kitchen_pull: 1.5
+  model: child_animals
+pets:
+  walker_chance: 0.06
+  walker_tip_bonus: 0.5
+  relief_s: 30
+  relief_act_s: 2.5
+  petted_s: 1.2
+  leash_m: 0.9
+  speed_mps: 2.6
+  reach_m: 1.3
+  leash_model: a575_pet_leash
+  species:
+    - id: pet_dog
+      model: pet_dog
+      walker: true
+      scale: 1.35
+      skins: [pet_dog_shiba, pet_dog_dalmatian, pet_dog_chocolate, pet_dog_cream, pet_dog_husky, pet_dog_corgi]
+    - id: pet_cat
+      model: pet_cat
+      walker: false
+      scale: 1.2
+      skins: [pet_cat_orange, pet_cat_grey_tabby, pet_cat_tuxedo, pet_cat_calico, pet_cat_white, pet_cat_black]
+band:
+  chef_patience_pct: 30
+  no_tune: [drums, pads]
+  musician_chance: 0.7
+  celebrity_musician_chance: 1
+  hesitate_min_s: 0.5
+  hesitate_max_s: 9
+  play_min_s: 20
+  play_max_s: 40
+  watch_min_s: 8
+  watch_max_s: 16
+  watch_min_tiles: 2
+  watch_max_tiles: 4
+  crowd_per_tile: 3
+  cheer_range_tiles: 8
+  heart_min_s: 2.5
+  heart_max_s: 6
+  tip_chance: 0.15
+  tip: 1
+  tip_day_cap: 3
+  songs:
+    - id: sunny_side_up
+      bpm: 108
+      seconds: 71.111
+      stems:
+        bass_guitar: "sounds/band/sunny_side_up/bass_guitar.ogg"
+        drums: "sounds/band/sunny_side_up/drums.ogg"
+        electric_guitar: "sounds/band/sunny_side_up/electric_guitar.ogg"
+        pads: "sounds/band/sunny_side_up/pads.ogg"
+        piano: "sounds/band/sunny_side_up/piano.ogg"
+        saxophone: "sounds/band/sunny_side_up/saxophone.ogg"
+        trumpet: "sounds/band/sunny_side_up/trumpet.ogg"
+    - id: patio_rush
+      bpm: 116
+      seconds: 66.207
+      stems:
+        classical_guitar: "sounds/band/patio_rush/classical_guitar.ogg"
+        double_bass: "sounds/band/patio_rush/double_bass.ogg"
+        drums: "sounds/band/patio_rush/drums.ogg"
+        piano: "sounds/band/patio_rush/piano.ogg"
+        saxophone: "sounds/band/patio_rush/saxophone.ogg"
+    - id: rush_hour_riff
+      bpm: 112
+      seconds: 68.571
+      stems:
+        bass_guitar: "sounds/band/rush_hour_riff/bass_guitar.ogg"
+        drums: "sounds/band/rush_hour_riff/drums.ogg"
+        electric_guitar: "sounds/band/rush_hour_riff/electric_guitar.ogg"
+        pads: "sounds/band/rush_hour_riff/pads.ogg"
+        piano: "sounds/band/rush_hour_riff/piano.ogg"
+    - id: window_seat_waltz
+      bpm: 160
+      seconds: 72.0
+      stems:
+        cello: "sounds/band/window_seat_waltz/cello.ogg"
+        classical_guitar: "sounds/band/window_seat_waltz/classical_guitar.ogg"
+        double_bass: "sounds/band/window_seat_waltz/double_bass.ogg"
+        piano: "sounds/band/window_seat_waltz/piano.ogg"
+        violin: "sounds/band/window_seat_waltz/violin.ogg"
+    - id: table_for_two
+      bpm: 120
+      seconds: 64.0
+      stems:
+        classical_guitar: "sounds/band/table_for_two/classical_guitar.ogg"
+        double_bass: "sounds/band/table_for_two/double_bass.ogg"
+        drums: "sounds/band/table_for_two/drums.ogg"
+        piano: "sounds/band/table_for_two/piano.ogg"
+        saxophone: "sounds/band/table_for_two/saxophone.ogg"
+        trumpet: "sounds/band/table_for_two/trumpet.ogg"
+    - id: last_call_shuffle
+      bpm: 120
+      seconds: 64.0
+      stems:
+        bass_guitar: "sounds/band/last_call_shuffle/bass_guitar.ogg"
+        drums: "sounds/band/last_call_shuffle/drums.ogg"
+        electric_guitar: "sounds/band/last_call_shuffle/electric_guitar.ogg"
+        pads: "sounds/band/last_call_shuffle/pads.ogg"
+        saxophone: "sounds/band/last_call_shuffle/saxophone.ogg"
+        trumpet: "sounds/band/last_call_shuffle/trumpet.ogg"
+    - id: string_along
+      bpm: 112
+      seconds: 68.571
+      stems:
+        bass_guitar: "sounds/band/string_along/bass_guitar.ogg"
+        cello: "sounds/band/string_along/cello.ogg"
+        classical_guitar: "sounds/band/string_along/classical_guitar.ogg"
+        double_bass: "sounds/band/string_along/double_bass.ogg"
+        pads: "sounds/band/string_along/pads.ogg"
+        violin: "sounds/band/string_along/violin.ogg"
+    - id: apron_ballroom
+      bpm: 168
+      seconds: 68.571
+      stems:
+        cello: "sounds/band/apron_ballroom/cello.ogg"
+        double_bass: "sounds/band/apron_ballroom/double_bass.ogg"
+        drums: "sounds/band/apron_ballroom/drums.ogg"
+        piano: "sounds/band/apron_ballroom/piano.ogg"
+        saxophone: "sounds/band/apron_ballroom/saxophone.ogg"
+        trumpet: "sounds/band/apron_ballroom/trumpet.ogg"
+        violin: "sounds/band/apron_ballroom/violin.ogg"
+    - id: surf_and_serve
+      bpm: 164
+      seconds: 70.244
+      stems:
+        cello: "sounds/band/surf_and_serve/cello.ogg"
+        classical_guitar: "sounds/band/surf_and_serve/classical_guitar.ogg"
+        double_bass: "sounds/band/surf_and_serve/double_bass.ogg"
+        drums: "sounds/band/surf_and_serve/drums.ogg"
+        electric_guitar: "sounds/band/surf_and_serve/electric_guitar.ogg"
+        trumpet: "sounds/band/surf_and_serve/trumpet.ogg"
+        violin: "sounds/band/surf_and_serve/violin.ogg"
+    - id: the_whole_house
+      bpm: 120
+      seconds: 64.0
+      stems:
+        bass_guitar: "sounds/band/the_whole_house/bass_guitar.ogg"
+        cello: "sounds/band/the_whole_house/cello.ogg"
+        classical_guitar: "sounds/band/the_whole_house/classical_guitar.ogg"
+        double_bass: "sounds/band/the_whole_house/double_bass.ogg"
+        drums: "sounds/band/the_whole_house/drums.ogg"
+        electric_guitar: "sounds/band/the_whole_house/electric_guitar.ogg"
+        pads: "sounds/band/the_whole_house/pads.ogg"
+        piano: "sounds/band/the_whole_house/piano.ogg"
+        saxophone: "sounds/band/the_whole_house/saxophone.ogg"
+        trumpet: "sounds/band/the_whole_house/trumpet.ogg"
+        violin: "sounds/band/the_whole_house/violin.ogg"
+    - id: solo_percussion
+      bpm: 112
+      seconds: 51.429
+      solo: true
+      stems:
+        drums: "sounds/band/solo_percussion/drums.ogg"
+        pads: "sounds/band/solo_percussion/pads.ogg"
+    - id: solo_piano
+      bpm: 132
+      seconds: 58.182
+      solo: true
+      stems:
+        piano: "sounds/band/solo_piano/piano.ogg"
+    - id: solo_electric_guitar
+      bpm: 126
+      seconds: 45.714
+      solo: true
+      stems:
+        electric_guitar: "sounds/band/solo_electric_guitar/electric_guitar.ogg"
+    - id: solo_classical_guitar
+      bpm: 104
+      seconds: 55.385
+      solo: true
+      stems:
+        classical_guitar: "sounds/band/solo_classical_guitar/classical_guitar.ogg"
+    - id: solo_bass_guitar
+      bpm: 108
+      seconds: 53.333
+      solo: true
+      stems:
+        bass_guitar: "sounds/band/solo_bass_guitar/bass_guitar.ogg"
+    - id: solo_double_bass
+      bpm: 152
+      seconds: 56.842
+      solo: true
+      stems:
+        double_bass: "sounds/band/solo_double_bass/double_bass.ogg"
+    - id: solo_cello
+      bpm: 108
+      seconds: 53.333
+      solo: true
+      stems:
+        cello: "sounds/band/solo_cello/cello.ogg"
+    - id: solo_violin
+      bpm: 116
+      seconds: 66.207
+      solo: true
+      stems:
+        violin: "sounds/band/solo_violin/violin.ogg"
+    - id: solo_trumpet
+      bpm: 132
+      seconds: 58.182
+      solo: true
+      stems:
+        trumpet: "sounds/band/solo_trumpet/trumpet.ogg"
+    - id: solo_saxophone
+      bpm: 104
+      seconds: 55.385
+      solo: true
+      stems:
+        saxophone: "sounds/band/solo_saxophone/saxophone.ogg"
+events:
+  schedule:
+    week_days: 7
+    first_day: 2
+    min_per_week: 1
+    max_per_week: 2
+  pool:
+    - id: rain_day
+      behaviour: rain
+      weight: 1
+      earliest_week: 1
+      behaviours: [rain]
+      post_effects: []
+      attributes:
+        - attribute: patience_decay
+          op: add
+          tuning: rain_decay
+    - id: lunch_rush_day
+      behaviour: lunch_rush
+      weight: 1
+      earliest_week: 1
+      behaviours: [surge_waves]
+      post_effects: []
+      attributes: []
+    - id: power_outage_day
+      behaviour: power_outage
+      weight: 1
+      earliest_week: 1
+      light_radius_tiles: 3.0
+      behaviours: [power_outage]
+      post_effects: []
+      attributes: []
+    - id: hurricane_day
+      behaviour: hurricane
+      weight: 1
+      earliest_week: 1
+      light_radius_tiles: 3.0
+      behaviours: [rain, power_outage, lightning]
+      post_effects: [storm]
+      attributes:
+        - attribute: patience_decay
+          op: add
+          tuning: rain_decay
+    - id: heatwave_day
+      behaviour: heatwave
+      weight: 1
+      earliest_week: 1
+      behaviours: []
+      post_effects: [heat_haze]
+      attributes:
+        - attribute: patience_decay
+          op: add
+          tuning: heatwave_decay
+    - id: shallow_flood_day
+      behaviour: shallow_flood
+      weight: 1
+      earliest_week: 1
+      behaviours: [no_liquid_spills]
+      post_effects: [shallow_water]
+      attributes:
+        - attribute: move_speed
+          op: add
+          tuning: shallow_flood_speed_bonus
+    - id: blizzard_day
+      behaviour: blizzard
+      weight: 1
+      earliest_week: 1
+      behaviours: [hide_patience]
+      post_effects: [winter]
+      attributes: []
+    - id: flood_day
+      behaviour: flood
+      weight: 1
+      earliest_week: 1
+      behaviours: [no_liquid_spills, floating_trash]
+      post_effects: [deep_water]
+      attributes:
+        - attribute: move_speed
+          op: add
+          tuning: flood_move_slow
+          scale: -1
+        - attribute: decor_stats
+          op: multiply
+          value: 0
+  rain_decay: 0.25
+  heatwave_decay: 0.2
+  heatwave_fade_in_s: 0.95
+  heatwave_fade_out_s: 0.7
+  shallow_flood_speed_bonus: 0.25
+  shallow_flood_move_slow: 0.1
+  shallow_flood_agility_max_offset: 1.0
+  shallow_flood_fade_in_s: 0.9
+  shallow_flood_fade_out_s: 0.7
+  blizzard_fade_in_s: 0.95
+  blizzard_fade_out_s: 0.7
+  flood_move_slow: 0.15
+  flood_agility_max_offset: 1.0
+  flood_fade_in_s: 1.05
+  flood_fade_out_s: 0.75
+  flood_trash_count: 8
+  flood_trash_models:
+    - model: "models/food/f479_plate_dirty.glb"
+      atlas: "models/food/food_atlas.png"
+      scale: 0.78
+      tilt: 0.12
+    - model: "models/food/f178_fountain_soda.glb"
+      atlas: "models/food/food_atlas.png"
+      scale: 0.72
+      tilt: 1.28
+    - model: "models/food/f236_multi_tier_bento_box_eaten_empty.glb"
+      atlas: "models/food/food_atlas.png"
+      scale: 0.72
+      tilt: 0.28
+    - model: "models/food/f230_ramen_bowl_eaten_empty.glb"
+      atlas: "models/food/food_atlas.png"
+      scale: 0.7
+      tilt: 0.36
+    - model: "models/appliances/g193_nonslip_clogs.glb"
+      atlas: "models/appliances/appliance_atlas.png"
+      scale: 0.78
+      tilt: 0.22
+  ghost_cooldown_min_s: 15.0
+  ghost_cooldown_max_s: 30.0
+  ghost_float_s: 2.6
+  ghost_reveal_s: 0.55
+  ghost_scare_jump_s: 0.48
+  ghost_flee_speed_mult: 1.85
+  ghost_darken_hold_s: 5.0
+  ghost_fade_in_s: 0.7
+  ghost_fade_out_s: 0.9
+  ghost_patience_decay: 2.0
+  rush_waves: 3
+  rush_group_min: 5
+  rush_group_max: 8
+  outage_light_radius_tiles: 3.0
+  outage_fade_in_s: 0.85
+  outage_fade_out_s: 0.65
+  hurricane_thunder_min_s: 5.0
+  hurricane_thunder_max_s: 11.0
+  hesitant_chance: 0.1
+  hesitant_scale: 2.0
+  impatient_chance: 0.2
+  slow_eater_chance: 0.1
+  slow_eater_scale: 1.5
+  messy_eater_chance: 0.1
+disruptions:
+  schedule:
+    first_day: 2
+    min_per_week: 3
+    max_per_week: 6
+    max_per_day: 2
+  window:
+    start_pct: 0.15
+    end_pct: 0.8
+  cooldown_s: 15
+  dialog_patience_relief: 0.5
+  approach_m: 1.5
+  stray_poop_s: 2
+  stray_eat_s: 2.5
+  stinky_decay: 1.5
+  noir_fade_in_s: 1.25
+  noir_fade_out_s: 1.25
+  noir_bar_height: 0.105
+  celebrity_patience_decay: 1.15
+  celebrity_tip_mult: 2.0
+  celebrity_perfect_bonus: 5
+  celebrity_max_photographers: 2
+  celebrity_photo_distance: 2.0
+  celebrity_photo_s: 2.6
+  celebrity_flash_at: 0.6
+  weekly_eligibility:
+    dirty_customer: 0.3
+  types:
+    - id: stinky_customer
+      behaviour: customer
+      behaviours:
+        - type: smell
+      weight: 1
+      earliest_week: 1
+      stay_s: 45
+    - id: beggar
+      behaviour: follow_ask
+      outfit:
+        clothes: naughty_patch_vest
+        clothes_color: "#7A6A52"
+        hat: naughty_hat_bucket
+        hat_color: "#6B6450"
+      dialog:
+        name: "npc.beggar.name"
+        lines: ["npc.beggar.line_1", "npc.beggar.line_2", "npc.beggar.line_3", "npc.beggar.line_4"]
+        timeout_s: 12
+      ask_cost: 20
+      outcomes:
+        - kind: more_customers
+          weight: 4
+          seconds: 40
+          mult: 1.6
+        - kind: come_again
+          weight: 3
+        - kind: send_type
+          weight: 2
+          type: busker
+      weight: 1
+      earliest_week: 1
+      stay_s: 40
+    - id: noir_detective
+      behaviour: customer
+      behaviours:
+        - type: play_post_effect
+          post_effect: noir
+      outfit:
+        clothes: naughty_panel_jacket
+        clothes_color: "#A69070"
+        hat: naughty_hat_noir
+        hat_color: "#2C2B30"
+      held_props:
+        right:
+          model: g_magnifying_glass
+          pose: inspect
+        left:
+          model: g_closed_umbrella
+          pose: carry_side
+      weight: 1
+      earliest_week: 1
+      stay_s: 45
+    - id: celebrity_customer
+      behaviour: customer
+      behaviours:
+        - type: aura
+          style: gold
+        - type: photo_fans
+        - type: patience
+        - type: tip
+      weight: 1
+      earliest_week: 1
+      stay_s: 45
+    - id: ghost_customer
+      behaviour: customer
+      behaviours:
+        - type: ghost
+      weight: 1
+      earliest_week: 1
+      stay_s: 30
+    - id: dirty_customer
+      behaviour: customer
+      behaviours:
+        - type: leave_oil_trail
+        - type: fur_overlay
+          style: dirt
+      weight: 1
+      earliest_week: 1
+      stay_s: 45
+    - id: busker
+      behaviour: approach_ask
+      spot: near_customer
+      spot_min_m: 1.0
+      spot_max_m: 2.0
+      outfit:
+        clothes: naughty_shoulder_wrap
+        clothes_color: "#8A5A9E"
+        hat: naughty_hat_beret
+        hat_color: "#B0413E"
+      held_props:
+        right:
+          model: g_ukulele
+          pose: strum
+      annoy:
+        radius_m: 2.6
+        patience_mult: 1.8
+      dialog:
+        name: "npc.busker.name"
+        lines: ["npc.busker.line_1", "npc.busker.line_2", "npc.busker.line_3", "npc.busker.line_4"]
+        timeout_s: 10
+      ask_cost: 15
+      weight: 1
+      earliest_week: 1
+      stay_s: 45
+    - id: food_stealer
+      behaviour: steal
+      outfit:
+        clothes: naughty_track_bolero
+        clothes_color: "#3B3F4A"
+        hat: naughty_hat_pixie
+        hat_color: "#2E3138"
+      steal:
+        wait_s: 2
+        hold_s: 4
+      dialog:
+        name: "npc.food_stealer.name"
+        lines: ["npc.food_stealer.line_1", "npc.food_stealer.line_2", "npc.food_stealer.line_3"]
+        timeout_s: 6
+      weight: 1
+      earliest_week: 1
+      stay_s: 12
+    - id: prankster
+      behaviour: litter
+      outfit:
+        clothes: naughty_split_tabard
+        clothes_color: "#D9A441"
+        hat: naughty_hat_fez
+        hat_color: "#C0392B"
+      held_props:
+        right:
+          model: g_toilet_paper_armful
+          pose: armful
+      litter:
+        min: 3
+        max: 6
+        throw_s: 0.8
+        roll_model: g_toilet_paper_roll
+      weight: 1
+      earliest_week: 1
+      stay_s: 30
+    - id: wild_cat
+      behaviour: stray
+      stray:
+        species: pet_cat
+        skins: [wild_cat_scruffy, wild_cat_alley]
+        wait_s: 8
+      weight: 0.5
+      earliest_week: 1
+      stay_s: 16
+    - id: wild_dog
+      behaviour: stray
+      stray:
+        species: pet_dog
+        skins: [wild_dog_mangy, wild_dog_street]
+        wait_s: 8
+      weight: 0.5
+      earliest_week: 1
+      stay_s: 16
+    - id: reporter
+      behaviour: interview
+      companion: camera_man
+      outfit:
+        clothes: naughty_crossbody
+        clothes_color: "#3F5D7D"
+        hat: naughty_hat_pillbox
+        hat_color: "#B03A3A"
+      held_props:
+        right:
+          model: g_microphone
+          pose: chest
+      interview:
+        work_s: 4
+        wait_s: 10
+        arrivals_mult: 1.25
+        done_text: "npc.reporter.done"
+      process_icon: tv
+      weight: 1
+      earliest_week: 1
+      stay_s: 20
+    - id: camera_man
+      behaviour: companion
+      outfit:
+        clothes: naughty_bib_overalls
+        clothes_color: "#5B6B4A"
+        hat: naughty_hat_helmet
+        hat_color: "#3C3F44"
+      held_props:
+        right:
+          model: g_shoulder_camera
+          pose: shoulder
+      weight: 0
+      earliest_week: 1
+      stay_s: 20
+dine_in:
+  group_min: 1
+  group_max: 4
+  eat_s: 15
+  messy_eater_spills_min: 1
+  messy_eater_spills_max: 2
+  eat_bites: 6
+  eat_bite_shrink: 0.12
+  plates: 8
+  bus_s_per_plate: 0.5
+  wash_s_per_plate: 1.0
+  shared_meal_chance: 0.15
+  shared_meal_price: 2.0
+  different_meal_chance: 0.4
+  seated_order_wait_s: 30
+  seat_wait_base_s: 90
+  seat_wait_per_member_s: 25
+  bill_on_tap: 1
+  dish_return_spill_chance: 0.05
+conveyor:
+  timer_steps: [15, 30, 45, 60]
+  carry_s: 1.0
+robot_hand:
+  work_speed: 0.8
+robot_butler:
+  walk_speed: 0.8
+robot_cleaner:
+  walk_speed: 0.6
+  roam_tiles: 4
+  clean_s: 1.2
+  suck_s: 0.6
+queue_stool:
+  order_delay_min_s: 2
+  order_delay_max_s: 5
+  order_chance: 0.75
+  snack_price: 4
+  snack_bonus_pct: 50
+  eat_s: 4
+robot_battery:
+  charge_per_s: 5
+utilities:
+  sample_share: 0.7
+  menu_board_s: 60
+  scent_regen_per_s: 0.5
+  candy_tip: 2
+skills:
+  novice: 1.6
+  typical: 1.25
+  strong: 1.0
+  expert: 0.85
+modes:
+  sandbox_unlock_level: 10
+  food_truck_unlock_level: 50
+quick_play:
+  days_per_star: 7
+  extra_copy_pct: 25
+  appliances:
+    stove:
+      star: 1
+      price: 90
+    oven:
+      star: 1
+      price: 90
+    griddle:
+      star: 1
+      price: 90
+    fryer:
+      star: 1
+      price: 90
+    mixer:
+      star: 1
+      price: 90
+    blender:
+      star: 1
+      price: 90
+    cutlery_station:
+      star: 1
+      price: 90
+    pantry:
+      star: 1
+      price: 85
+    kitchen_counter:
+      star: 1
+      price: 50
+    trash_can:
+      star: 1
+      price: 50
+    toaster:
+      star: 2
+      price: 120
+    microwave:
+      star: 2
+      price: 120
+    press_unit:
+      star: 2
+      price: 120
+    bacon_press:
+      star: 2
+      price: 120
+    sauce_station:
+      star: 2
+      price: 120
+    frosting_station:
+      star: 2
+      price: 120
+    decor_table:
+      star: 2
+      price: 120
+    garlic_knot_warmer:
+      star: 2
+      price: 120
+    soft_serve_dispenser:
+      star: 2
+      price: 120
+    espresso_brewer:
+      star: 2
+      price: 120
+    soda_fountain:
+      star: 2
+      price: 120
+    tea_dispenser:
+      star: 2
+      price: 120
+    chip_warmer:
+      star: 2
+      price: 120
+    side_dispenser:
+      star: 2
+      price: 75
+    onion_ring_dispenser:
+      star: 2
+      price: 75
+    garlic_knot_dispenser:
+      star: 2
+      price: 75
+    salad_basket_dispenser:
+      star: 2
+      price: 75
+    potato_basket_dispenser:
+      star: 2
+      price: 75
+    coleslaw_dispenser:
+      star: 2
+      price: 75
+    mozzarella_stick_dispenser:
+      star: 2
+      price: 75
+    vanilla_cone_dispenser:
+      star: 2
+      price: 75
+    chocolate_cone_dispenser:
+      star: 2
+      price: 75
+    strawberry_cone_dispenser:
+      star: 2
+      price: 75
+    wedge_basket_dispenser:
+      star: 2
+      price: 75
+    conveyor:
+      star: 3
+      price: 175
+    split_conveyor:
+      star: 3
+      price: 175
+    combine_conveyor:
+      star: 3
+      price: 175
+    dish_assembler:
+      star: 4
+      price: 350
+    splitter:
+      star: 4
+      price: 350
+    robot_hand:
+      star: 3
+      price: 275
+    robot_butler_station:
+      star: 5
+      price: 550
+    roomba_station:
+      star: 5
+      price: 550
+    queue_stool:
+      star: 2
+      price: 100
+    no_pets_sign:
+      star: 2
+      price: 75
+    staff_gate:
+      star: 2
+      price: 75
+    coffee_pot:
+      star: 2
+      price: 100
+    plate_depot:
+      star: 1
+      price: 40
+    dine_in_pickup_counter:
+      star: 2
+      price: 75
+    dish_return_rack:
+      star: 2
+      price: 75
+    takeout_bag_dispenser:
+      star: 2
+      price: 75
+    sink:
+      star: 1
+      price: 90
+    free_sample_stand:
+      star: 2
+      price: 100
+    digital_menu_board:
+      star: 2
+      price: 100
+    scent_diffuser:
+      star: 2
+      price: 100
+    impulse_candy_counter:
+      star: 2
+      price: 100
+    scraper_trash_tile:
+      star: 1
+      price: 50
+    service_counter:
+      star: 1
+      price: 85
+    service_counter_takeaway:
+      star: 1
+      price: 85
+    service_counter_dine_in:
+      star: 1
+      price: 85
+    dining_table:
+      star: 2
+      price: 100
+    dishwasher:
+      star: 4
+      price: 350
+    patty_crate:
+      star: 1
+      price: 40
+    ground_meat_bin:
+      star: 1
+      price: 40
+    poultry_crate:
+      star: 1
+      price: 40
+    turkey_breast_crate:
+      star: 1
+      price: 40
+    whole_turkey_crate:
+      star: 1
+      price: 40
+    duck_crate:
+      star: 1
+      price: 40
+    pork_rib_rack:
+      star: 1
+      price: 40
+    rib_tray:
+      star: 1
+      price: 40
+    bacon_tray:
+      star: 1
+      price: 40
+    ham_board:
+      star: 1
+      price: 40
+    pork_shoulder_tray:
+      star: 1
+      price: 40
+    sausage_bin:
+      star: 1
+      price: 40
+    meatball_bin:
+      star: 1
+      price: 40
+    pepperoni_bin:
+      star: 1
+      price: 40
+    steak_roast_box:
+      star: 1
+      price: 40
+    beef_strip_box:
+      star: 1
+      price: 40
+    tenderloin_box:
+      star: 1
+      price: 40
+    seafood_bin:
+      star: 1
+      price: 40
+    lobster_tank:
+      star: 1
+      price: 40
+    mussel_bin:
+      star: 1
+      price: 40
+    clam_bin:
+      star: 1
+      price: 40
+    oyster_bin:
+      star: 1
+      price: 40
+    crab_leg_bin:
+      star: 1
+      price: 40
+    fresh_fish_depot:
+      star: 1
+      price: 40
+    salmon_counter:
+      star: 1
+      price: 40
+    flour_sack:
+      star: 1
+      price: 40
+    bun_depot:
+      star: 1
+      price: 40
+    hoagie_roll_depot:
+      star: 1
+      price: 40
+    bread_sacks:
+      star: 1
+      price: 40
+    english_muffin_basket:
+      star: 1
+      price: 40
+    tortilla_box:
+      star: 1
+      price: 40
+    rice_noodle_sack:
+      star: 1
+      price: 40
+    noodle_crate:
+      star: 1
+      price: 40
+    pasta_bin:
+      star: 1
+      price: 40
+    macaroni_bin:
+      star: 1
+      price: 40
+    fettuccine_bin:
+      star: 1
+      price: 40
+    tomato_crate:
+      star: 1
+      price: 40
+    greens_box:
+      star: 1
+      price: 40
+    cabbage_box:
+      star: 1
+      price: 40
+    spinach_box:
+      star: 1
+      price: 40
+    potato_sack:
+      star: 1
+      price: 40
+    onion_carrot_basket:
+      star: 1
+      price: 40
+    onion_basket:
+      star: 1
+      price: 40
+    veggie_pepper_bin:
+      star: 1
+      price: 40
+    jalapeno_crate:
+      star: 1
+      price: 40
+    kernel_corn_crate:
+      star: 1
+      price: 40
+    broccoli_crate:
+      star: 1
+      price: 40
+    pickle_barrel:
+      star: 1
+      price: 40
+    corn_crate:
+      star: 1
+      price: 40
+    fruit_basket:
+      star: 1
+      price: 40
+    lemon_basket:
+      star: 1
+      price: 40
+    lime_basket:
+      star: 1
+      price: 40
+    melon_crate:
+      star: 1
+      price: 40
+    cranberry_basket:
+      star: 1
+      price: 40
+    cheese_rack:
+      star: 1
+      price: 40
+    cheddar_block_rack:
+      star: 1
+      price: 40
+    mozzarella_tub:
+      star: 1
+      price: 40
+    parmesan_shelf:
+      star: 1
+      price: 40
+    egg_butter_station:
+      star: 1
+      price: 40
+    condiment_rack:
+      star: 1
+      price: 40
+    mustard_shelf:
+      star: 1
+      price: 40
+    ketchup_shelf:
+      star: 1
+      price: 40
+    cocktail_sauce_shelf:
+      star: 1
+      price: 40
+    bowl_rack:
+      star: 1
+      price: 40
+    bbq_sauce_shelf:
+      star: 1
+      price: 40
+    soy_sauce_shelf:
+      star: 1
+      price: 40
+    teriyaki_shelf:
+      star: 1
+      price: 40
+    hollandaise_pot:
+      star: 1
+      price: 40
+    gravy_pot:
+      star: 1
+      price: 40
+    spice_rub_pot:
+      star: 1
+      price: 40
+    syrup_shelf:
+      star: 1
+      price: 40
+    broth_cream_jugs:
+      star: 1
+      price: 40
+    cream_jug_stand:
+      star: 1
+      price: 40
+    batter_tub:
+      star: 1
+      price: 40
+    cake_batter_tub:
+      star: 1
+      price: 40
+    cupcake_batter_tub:
+      star: 1
+      price: 40
+    pancake_batter_tub:
+      star: 1
+      price: 40
+food_truck:
+  fee_share_base: 0.5
+  fee_share_per_day: 0.03
+  fee_share_cap: 0.8
+  handling_s: 3
+  fee_per_extra_player: 0.6
+  per_line: 3
+  arrival_s: 2.5
+  patience_drop_per_day: 0.04
+  patience_floor: 0.6
+factory:
+  day_s: 300
+  forecast_s: 90
+  basic_batch: 100
+  portion_bonus_pct: 20
+  copy_surcharge_pct: 20
+  resale_pct: 50
+  levels:
+    price_pct: 5
+    growth_pct: 106
+    base_pct: 50
+    base_batch_cap: 6
+    min: 5000
+  carton:
+    item: shipping_carton
+    sealed_model: "models/food/f713_sealed_carton.glb"
+    gold_model: "models/food/f714_gold_sealed_carton.glb"
+    texture: "models/appliances/factory_atlas.png"
+    pack_s: 3
+  recipes:
+    - inputs: [lettuce]
+      output: garden_salad
+      seconds: 3
+  starter:
+    - station: greens_box
+      config: lettuce
+      at: [1, 3]
+    - station: kitchen_counter
+      at: [3, 3]
+    - station: kitchen_counter
+      at: [2, 3]
+    - station: box_depot
+      at: [5, 3]
+    - station: trash_can
+      at: [7, 3]
+  rooms:
+    - size: [8, 6]
+      cost: 0
+    - size: [10, 6]
+      cost: 100000
+    - size: [12, 8]
+      cost: 400000
+    - size: [14, 9]
+      cost: 1200000
+    - size: [16, 10]
+      cost: 3000000
+  places:
+    - id: train_yard
+      name: "factory.place.train_yard"
+      price: 3400000
+      cash: 170000
+      map: ["........PDDLR.......", "....................", "....................", "HHHHHHHHHHHHHHHHHHHH", "....................", "....................", "....................", "HHHHHHHHHHHHHHHHHHHH", "....................", "...................."]
+      rooms:
+        - cols: [6, 13]
+          rows: 7
+          cost: 0
+        - cols: [5, 14]
+          rows: 7
+          cost: 950000
+        - cols: [3, 16]
+          rows: 10
+          cost: 1900000
+        - cols: [0, 19]
+          rows: 10
+          cost: 3100000
+      starter:
+        - station: greens_box
+          config: lettuce
+          at: [7, 2]
+        - station: kitchen_counter
+          at: [8, 2]
+        - station: kitchen_counter
+          at: [9, 2]
+        - station: box_depot
+          at: [11, 2]
+        - station: trash_can
+          at: [13, 2]
+      panel_at: [6, 0]
+      capacity:
+        - value: 12
+          cost: 0
+        - value: 15
+          cost: 470000
+        - value: 18
+          cost: 1100000
+        - value: 24
+          cost: 1900000
+        - value: 30
+          cost: 3100000
+      trip_s:
+        - value: 30
+          cost: 0
+        - value: 27
+          cost: 240000
+        - value: 24
+          cost: 630000
+        - value: 21
+          cost: 1100000
+        - value: 18
+          cost: 2000000
+        - value: 15
+          cost: 3100000
+      stack:
+        - value: 1
+          cost: 0
+        - value: 2
+          cost: 240000
+        - value: 3
+          cost: 550000
+        - value: 4
+          cost: 950000
+        - value: 5
+          cost: 1600000
+      power:
+        - value: 30
+          cost: 0
+        - value: 80
+          cost: 470000
+        - value: 200
+          cost: 1100000
+        - value: 500
+          cost: 1900000
+      recipes: [fried_chicken, pancakes, ultimate_breakfast_feast, classic_omelette, pork_chop]
+      dangers:
+        - id: train_1
+          kind: sweep
+          gag: fling
+          along: x
+          way: 1
+          tiles:
+            - [0, 3, 19, 3]
+          period_s: 30
+          warn_s: 4
+          offset_s: 0
+          speed: 9
+          length: 5.6
+          sounds:
+            - [sfx_danger_crossing_bell, -4]
+            - [sfx_danger_train, 0]
+        - id: train_2
+          kind: sweep
+          gag: fling
+          along: x
+          way: -1
+          tiles:
+            - [0, 7, 19, 7]
+          period_s: 30
+          warn_s: 4
+          offset_s: 15
+          speed: 9
+          length: 5.6
+          sounds:
+            - [sfx_danger_crossing_bell, -4]
+            - [sfx_danger_train, 0]
+      look:
+        room: loc_train_yard
+        pieces:
+          - model: loc_train_yard_track
+            part: "Track"
+            of: [train_1, train_2]
+            each: true
+            building: true
+          - kind: edge
+            model: danger_tile
+            of: [train_1, train_2]
+            at: [0, 0.002, 0]
+            glow: 0.25
+            moves:
+              - value: glow
+                by: 0.35
+                when:
+                  - -4
+                  - end: 0.3
+                rise: 0.2
+                fall: 0.4
+                wave: sine
+                mid: 1
+                hz: 1.6
+            sides: z
+          - model: danger_lamp
+            part: "Post"
+            of: [train_1, train_2]
+            at: [-0.14, 0, -0.88]
+            anchor: [0, 0.5]
+          - model: danger_lamp
+            part: "Lamp_L"
+            of: [train_1, train_2]
+            at: [-0.211, 1.02, -0.85]
+            moves:
+              - value: glow
+                by: 0.5
+                when:
+                  - -4
+                  - end: 0.9
+                rise: 0.2
+                fall: 0.4
+                wave: sine
+                mid: 1
+                hz: 1.6
+                phase: 0
+            anchor: [0, 0.5]
+          - model: danger_lamp
+            part: "Lamp_R"
+            of: [train_1, train_2]
+            at: [-0.069, 1.02, -0.85]
+            moves:
+              - value: glow
+                by: 0.5
+                when:
+                  - -4
+                  - end: 0.9
+                rise: 0.2
+                fall: 0.4
+                wave: sine
+                mid: 1
+                hz: 1.6
+                phase: 0.5
+            anchor: [0, 0.5]
+          - model: loc_train_yard_barrier
+            part: "Post"
+            of: [train_1, train_2]
+            anchor: [0, 0.5]
+            at: [-0.14, 0, 0.85]
+            yaw: 90
+            group: barrier0
+          - model: loc_train_yard_barrier
+            part: "Arm"
+            of: [train_1, train_2]
+            anchor: [0, 0.5]
+            at: [-0.08, 0.92, 0.85]
+            yaw: 90
+            group: barrier0
+            moves:
+              - value: roll
+                by: 90
+                when:
+                  - -3.4
+                  - end: 1.1
+                rise: 0.7
+                fall: 0.7
+          - model: loc_train_yard_bell
+            part: "Bell"
+            of: [train_1, train_2]
+            anchor: [0, 0.5]
+            at: [-0.15, 1.74, 0]
+            yaw: 90
+          - model: loc_train_yard_bell
+            part: "Clapper"
+            of: [train_1, train_2]
+            anchor: [0, 0.5]
+            at: [-0.15, 1.94, 0]
+            yaw: 90
+            moves:
+              - value: pitch
+                by: 28
+                when:
+                  - -4
+                  - end: 0.9
+                rise: 0.2
+                fall: 0.4
+                wave: sine
+                hz: 3.5
+          - model: danger_lamp
+            part: "Post"
+            of: [train_1, train_2]
+            at: [0.14, 0, 0.88]
+            anchor: [1, 0.5]
+          - model: danger_lamp
+            part: "Lamp_L"
+            of: [train_1, train_2]
+            at: [0.069, 1.02, 0.91]
+            moves:
+              - value: glow
+                by: 0.5
+                when:
+                  - -4
+                  - end: 0.9
+                rise: 0.2
+                fall: 0.4
+                wave: sine
+                mid: 1
+                hz: 1.6
+                phase: 0
+            anchor: [1, 0.5]
+          - model: danger_lamp
+            part: "Lamp_R"
+            of: [train_1, train_2]
+            at: [0.211, 1.02, 0.91]
+            moves:
+              - value: glow
+                by: 0.5
+                when:
+                  - -4
+                  - end: 0.9
+                rise: 0.2
+                fall: 0.4
+                wave: sine
+                mid: 1
+                hz: 1.6
+                phase: 0.5
+            anchor: [1, 0.5]
+          - model: loc_train_yard_barrier
+            part: "Post"
+            of: [train_1, train_2]
+            anchor: [1, 0.5]
+            at: [0.14, 0, -0.85]
+            yaw: -90
+            group: barrier1
+          - model: loc_train_yard_barrier
+            part: "Arm"
+            of: [train_1, train_2]
+            anchor: [1, 0.5]
+            at: [0.08, 0.92, -0.85]
+            yaw: -90
+            group: barrier1
+            moves:
+              - value: roll
+                by: 90
+                when:
+                  - -3.4
+                  - end: 1.1
+                rise: 0.7
+                fall: 0.7
+          - model: loc_train_yard_bell
+            part: "Bell"
+            of: [train_1, train_2]
+            anchor: [1, 0.5]
+            at: [0.15, 1.74, 0]
+            yaw: -90
+          - model: loc_train_yard_bell
+            part: "Clapper"
+            of: [train_1, train_2]
+            anchor: [1, 0.5]
+            at: [0.15, 1.94, 0]
+            yaw: -90
+            moves:
+              - value: pitch
+                by: 28
+                when:
+                  - -4
+                  - end: 0.9
+                rise: 0.2
+                fall: 0.4
+                wave: sine
+                hz: 3.5
+          - model: loc_train_yard_loco
+            part: "Body"
+            behind: 0.95
+            moves:
+              - value: "y"
+                by: 0.008
+                wave: sine
+                hz: 13
+            of: [train_1, train_2]
+            ride: run
+            faces: true
+            margin: 14
+            group: train10
+          - model: loc_train_yard_loco
+            part: "Wheels_1"
+            behind: 0.53
+            at: [0, 0.27, 0]
+            radius: 0.19
+            of: [train_1, train_2]
+            ride: run
+            faces: true
+            margin: 14
+            group: train10
+          - model: loc_train_yard_loco
+            part: "Wheels_2"
+            behind: 0.95
+            at: [0, 0.27, 0]
+            radius: 0.19
+            of: [train_1, train_2]
+            ride: run
+            faces: true
+            margin: 14
+            group: train10
+          - model: loc_train_yard_loco
+            part: "Wheels_3"
+            behind: 1.55
+            at: [0, 0.27, 0]
+            radius: 0.19
+            of: [train_1, train_2]
+            ride: run
+            faces: true
+            margin: 14
+            group: train10
+          - model: loc_train_yard_car
+            part: "Body"
+            behind: 2.87
+            moves:
+              - value: "y"
+                by: 0.008
+                wave: sine
+                hz: 13
+            of: [train_1, train_2]
+            ride: run
+            faces: true
+            margin: 14
+            group: train29
+          - model: loc_train_yard_car
+            part: "Wheels_1"
+            behind: 2.35
+            at: [0, 0.25, 0]
+            radius: 0.17
+            of: [train_1, train_2]
+            ride: run
+            faces: true
+            margin: 14
+            group: train29
+          - model: loc_train_yard_car
+            part: "Wheels_2"
+            behind: 3.39
+            at: [0, 0.25, 0]
+            radius: 0.17
+            of: [train_1, train_2]
+            ride: run
+            faces: true
+            margin: 14
+            group: train29
+          - model: loc_train_yard_car
+            part: "Body"
+            behind: 4.71
+            moves:
+              - value: "y"
+                by: 0.008
+                wave: sine
+                hz: 13
+            of: [train_1, train_2]
+            ride: run
+            faces: true
+            margin: 14
+            group: train47
+          - model: loc_train_yard_car
+            part: "Wheels_1"
+            behind: 4.19
+            at: [0, 0.25, 0]
+            radius: 0.17
+            of: [train_1, train_2]
+            ride: run
+            faces: true
+            margin: 14
+            group: train47
+          - model: loc_train_yard_car
+            part: "Wheels_2"
+            behind: 5.23
+            at: [0, 0.25, 0]
+            radius: 0.17
+            of: [train_1, train_2]
+            ride: run
+            faces: true
+            margin: 14
+            group: train47
+    - id: cookie_works
+      name: "factory.place.cookie_works"
+      price: 4000000
+      cash: 200000
+      map: ["...PDDLR.#....#.....", ".........#....H.....", ".........H....#.....", ".........#....#.....", ".........#....H.....", ".........H....#.....", ".........#....#.....", ".........#....H.....", ".........H....#.....", ".........#....#....."]
+      rooms:
+        - cols: [2, 11]
+          rows: 6
+          cost: 0
+        - cols: [2, 13]
+          rows: 6
+          cost: 1200000
+        - cols: [0, 13]
+          rows: 9
+          cost: 2400000
+        - cols: [0, 19]
+          rows: 10
+          cost: 3900000
+      starter:
+        - station: greens_box
+          config: lettuce
+          at: [3, 3]
+        - station: kitchen_counter
+          at: [4, 3]
+        - station: kitchen_counter
+          at: [5, 3]
+        - station: box_depot
+          at: [7, 3]
+        - station: trash_can
+          at: [8, 4]
+      panel_at: [2, 3]
+      capacity:
+        - value: 12
+          cost: 0
+        - value: 15
+          cost: 600000
+        - value: 18
+          cost: 1300000
+        - value: 24
+          cost: 2400000
+        - value: 30
+          cost: 3900000
+      trip_s:
+        - value: 30
+          cost: 0
+        - value: 27
+          cost: 300000
+        - value: 24
+          cost: 760000
+        - value: 21
+          cost: 1400000
+        - value: 18
+          cost: 2500000
+        - value: 15
+          cost: 3900000
+      stack:
+        - value: 1
+          cost: 0
+        - value: 2
+          cost: 300000
+        - value: 3
+          cost: 650000
+        - value: 4
+          cost: 1200000
+        - value: 5
+          cost: 2000000
+      power:
+        - value: 30
+          cost: 0
+        - value: 80
+          cost: 600000
+        - value: 200
+          cost: 1300000
+        - value: 500
+          cost: 2400000
+      recipes: [frosted_cupcake, chicken_quesadilla, royal_wedding_cake, eggs_benedict, belgian_waffles]
+      dangers:
+        - id: stamp_1
+          kind: burst
+          gag: flatten
+          tiles:
+            - [9, 2, 9, 2]
+            - [14, 4, 14, 4]
+            - [9, 8, 9, 8]
+          period_s: 4
+          warn_s: 0.6
+          hold_s: 0.8
+          offset_s: 0
+          sounds:
+            - [sfx_danger_stamp, 0]
+        - id: stamp_2
+          kind: burst
+          gag: flatten
+          tiles:
+            - [14, 1, 14, 1]
+            - [9, 5, 9, 5]
+            - [14, 7, 14, 7]
+          period_s: 4
+          warn_s: 0.6
+          hold_s: 0.8
+          offset_s: 2
+          sounds:
+            - [sfx_danger_stamp, 0]
+      look:
+        room: loc_cookie_works
+        no_floor: "~"
+        pieces:
+          - model: loc_cookie_works_stamp_frame
+            part: "Frame"
+            yaw: 90
+            group: stamp
+            of: [stamp_1, stamp_2]
+            each: true
+          - model: loc_cookie_works_stamp
+            part: "Stamp"
+            yaw: 90
+            at: [0, 1.7, 0]
+            group: stamp
+            moves:
+              - value: "y"
+                by: -1.65
+                when: [-0.13, 1.35]
+                rise: 0.13
+                fall: 0.55
+              - value: "y"
+                by: 0.08
+                when: [-0.6, -0.05]
+                rise: 0.3
+                fall: 0.05
+              - value: x
+                by: 0.015
+                when: [-0.6, -0.13]
+                rise: 0.3
+                fall: 0.02
+                wave: sine
+                hz: 12
+            of: [stamp_1, stamp_2]
+            each: true
+          - kind: picture
+            picture: danger_shadow
+            at: [0, 0.012, 0]
+            size: [0.22, 0.22, 0.22]
+            moves:
+              - value: size
+                by: 0.25
+                when: [-0.6, 1.35]
+                rise: 0.6
+                fall: 0.55
+              - value: glow
+                by: 0.6
+                when: [-0.6, 1.35]
+                rise: 0.6
+                fall: 0.55
+            of: [stamp_1, stamp_2]
+            each: true
+          - model: loc_cookie_works_stamp_mark
+            part: "Mark"
+            yaw: 90
+            building: true
+            seen: [0, 3]
+            moves:
+              - value: "y"
+                by: -0.022
+                when: [2.3, 9]
+                rise: 0.7
+              - value: width
+                by: -0.5
+                when: [2.3, 9]
+                rise: 0.7
+            of: [stamp_1, stamp_2]
+            each: true
+          - kind: puffs
+            picture: danger_puff
+            at: [0, 0.05, 0]
+            sizes: [0.2, 0.52]
+            seen: [0, 0.6]
+            count: 8
+            out: 0.75
+            up: 0.25
+            life: 0.55
+            of: [stamp_1, stamp_2]
+            each: true
+          - kind: edge
+            model: danger_tile
+            of: [stamp_1, stamp_2]
+            at: [0, 0.002, 0]
+            glow: 0.25
+            moves:
+              - value: glow
+                by: 0.35
+                when:
+                  - -0.6
+                  - end: 0.2
+                rise: 0.2
+                fall: 0.4
+                wave: sine
+                mid: 1
+                hz: 4
+            each: true
+    - id: river_mill
+      name: "factory.place.river_mill"
+      price: 5200000
+      cash: 260000
+      map: ["....PDDLR...^^......", "............^^......", "............HH......", "............^^......", "............^^......", "............^^......", "............HH......", "............^^......", "............^^......", "............^^......"]
+      rooms:
+        - cols: [4, 15]
+          rows: 5
+          cost: 0
+        - cols: [3, 16]
+          rows: 6
+          cost: 1500000
+        - cols: [2, 17]
+          rows: 8
+          cost: 3000000
+        - cols: [1, 18]
+          rows: 10
+          cost: 4900000
+      starter:
+        - station: greens_box
+          config: lettuce
+          at: [5, 3]
+        - station: kitchen_counter
+          at: [6, 3]
+        - station: kitchen_counter
+          at: [7, 3]
+        - station: box_depot
+          at: [9, 3]
+        - station: trash_can
+          at: [10, 3]
+      panel_at: [4, 2]
+      capacity:
+        - value: 12
+          cost: 0
+        - value: 15
+          cost: 760000
+        - value: 18
+          cost: 1700000
+        - value: 24
+          cost: 3000000
+        - value: 30
+          cost: 4900000
+      trip_s:
+        - value: 30
+          cost: 0
+        - value: 27
+          cost: 380000
+        - value: 24
+          cost: 980000
+        - value: 21
+          cost: 1700000
+        - value: 18
+          cost: 3200000
+        - value: 15
+          cost: 4900000
+      stack:
+        - value: 1
+          cost: 0
+        - value: 2
+          cost: 380000
+        - value: 3
+          cost: 850000
+        - value: 4
+          cost: 1500000
+        - value: 5
+          cost: 2400000
+      power:
+        - value: 30
+          cost: 0
+        - value: 80
+          cost: 760000
+        - value: 200
+          cost: 1700000
+        - value: 500
+          cost: 3000000
+      belt: conveyor
+      recipes: [tomato_soup, fettuccine_alfredo, grand_lasagna_bolognese, spaghetti_bolognese, mac_and_cheese]
+      dangers:
+        - id: log_1
+          kind: sweep
+          gag: splash
+          along: "y"
+          way: -1
+          tiles:
+            - [12, 2, 12, 2]
+            - [12, 6, 12, 6]
+          period_s: 9
+          warn_s: 2
+          offset_s: 0.0
+          speed: 2
+          length: 1
+          sounds:
+            - [sfx_danger_log, -2]
+        - id: log_2
+          kind: sweep
+          gag: splash
+          along: "y"
+          way: -1
+          tiles:
+            - [13, 2, 13, 2]
+            - [13, 6, 13, 6]
+          period_s: 9
+          warn_s: 2
+          offset_s: 4.5
+          speed: 2
+          length: 1
+          sounds:
+            - [sfx_danger_log, -2]
+      look:
+        room: loc_river_mill
+        no_floor: "~^H"
+        belt_top: -0.12
+        flow:
+          speed: 0.55
+          sway: 0.03
+          light: [236, 250, 250]
+          lights: 0.55
+          lights_speed: 1.7
+        pieces:
+          - model: loc_river_mill_river_end
+            part: "Rack"
+            signs: "^"
+            row: 0
+            each: true
+            at: [0, -0.2, -0.03]
+            building: true
+          - model: loc_river_mill_ford
+            part: "Stones"
+            of: [log_1, log_2]
+            each: true
+            at: [0, -0.17, 0]
+            building: true
+          - kind: edge
+            model: danger_tile
+            of: [log_1, log_2]
+            at: [0, 0.002, 0]
+            glow: 0.25
+            moves:
+              - value: glow
+                by: 0.35
+                when:
+                  - -2
+                  - end: 0
+                rise: 0.2
+                fall: 0.4
+                wave: sine
+                mid: 1
+                hz: 1.6
+            sides: z
+          - model: loc_river_mill_wheel
+            part: "Wheel"
+            signs: "^"
+            anchor: [1, 0]
+            at: [1.25, 2.02, -1.7]
+            moves:
+              - value: pitch
+                by: -40
+                wave: turn
+                idle: true
+          - model: loc_river_mill_log
+            part: "Log"
+            of: [log_1, log_2]
+            ride: run
+            behind: 0.5
+            margin: 7.5
+            stop: -0.35
+            radius: 0.285
+            path:
+              - [1.25, -0.505]
+              - [1.88, 0.275]
+              - [3.12, 0.275]
+              - [3.72, -0.02]
+            rooms: [1, 2]
+          - model: loc_river_mill_log
+            part: "Log"
+            of: [log_1, log_2]
+            ride: run
+            behind: 0.5
+            margin: 7.5
+            stop: -0.35
+            radius: 0.285
+            path:
+              - [1.25, -0.505]
+              - [1.88, 0.275]
+              - [3.12, 0.275]
+              - [3.72, -0.02]
+              - [5.28, -0.02]
+              - [5.88, 0.275]
+              - [7.12, 0.275]
+              - [7.72, -0.02]
+            rooms: [3, 4]
+          - kind: drops
+            picture: danger_drop
+            of: [log_1, log_2]
+            seen:
+              - end: -0.975
+              - end: 0.1
+            at: [0, -0.15, -0.75]
+            sizes: [0.15, 0.15]
+            anchor: [0.5, 0]
+            count: 10
+            up: 2.6
+            out: 0.8
+            row: 2
+          - kind: picture
+            picture: danger_ring
+            of: [log_1, log_2]
+            at: [0, -0.146, -0.75]
+            size: [0.2, 0.2, 0.2]
+            seen:
+              - end: -0.975
+              - end: -0.175
+            moves:
+              - value: size
+                by: 0.42
+                when:
+                  - end: -0.975
+                  - 99
+                rise: 0.8
+              - value: glow
+                by: 1
+                when:
+                  - end: -0.975
+                  - end: -0.175
+                rise: 0.05
+                fall: 0.52
+            anchor: [0.5, 0]
+            row: 2
+    - id: sky_islands
+      name: "factory.place.sky_islands"
+      price: 6500000
+      cash: 320000
+      map: ["~..PDDLR.~~~.......~", ".........~~~........", ".........~~~........", ".........HHH........", ".........HHH........", ".........~~~........", ".........~~~........", ".........HHH........", ".........HHH........", "~.......~~~~~......~"]
+      rooms:
+        - cols: [3, 14]
+          rows: 6
+          cost: 0
+        - cols: [2, 15]
+          rows: 6
+          cost: 1900000
+        - cols: [1, 16]
+          rows: 9
+          cost: 3800000
+        - cols: [0, 19]
+          rows: 10
+          cost: 6200000
+      starter:
+        - station: greens_box
+          config: lettuce
+          at: [4, 2]
+        - station: kitchen_counter
+          at: [5, 2]
+        - station: kitchen_counter
+          at: [6, 2]
+        - station: box_depot
+          at: [8, 2]
+        - station: trash_can
+          at: [8, 5]
+      panel_at: [3, 4]
+      capacity:
+        - value: 12
+          cost: 0
+        - value: 15
+          cost: 950000
+        - value: 18
+          cost: 2100000
+        - value: 24
+          cost: 3800000
+        - value: 30
+          cost: 6200000
+      trip_s:
+        - value: 30
+          cost: 0
+        - value: 27
+          cost: 480000
+        - value: 24
+          cost: 1200000
+        - value: 21
+          cost: 2200000
+        - value: 18
+          cost: 4000000
+        - value: 15
+          cost: 6200000
+      stack:
+        - value: 1
+          cost: 0
+        - value: 2
+          cost: 480000
+        - value: 3
+          cost: 1000000
+        - value: 4
+          cost: 1900000
+        - value: 5
+          cost: 3100000
+      power:
+        - value: 30
+          cost: 0
+        - value: 80
+          cost: 950000
+        - value: 200
+          cost: 2100000
+        - value: 500
+          cost: 3800000
+      recipes: [loaded_nachos, pulled_pork_sandwich, master_charcuterie_board, meatball_sub, club_sandwich]
+      dangers:
+        - id: bridge_1
+          kind: burst
+          gag: fling
+          tiles:
+            - [9, 3, 11, 4]
+          period_s: 25
+          warn_s: 3
+          hold_s: 8
+          slide_s: 2
+          offset_s: 0.0
+          sounds:
+            - [sfx_danger_bridge_rattle, -3]
+            - [sfx_danger_bridge_move, 0]
+            - [sfx_danger_bridge_move, 6]
+        - id: bridge_2
+          kind: burst
+          gag: fling
+          tiles:
+            - [9, 7, 11, 8]
+          period_s: 25
+          warn_s: 3
+          hold_s: 8
+          slide_s: 2
+          offset_s: 12.5
+          sounds:
+            - [sfx_danger_bridge_rattle, -3]
+            - [sfx_danger_bridge_move, 0]
+            - [sfx_danger_bridge_move, 6]
+      look:
+        room: loc_sky_islands
+        no_floor: "~H"
+        gate:
+          model: loc_sky_islands_gate
+          part: "Gate"
+          sink: 1.2
+        vehicle:
+          - model: loc_sky_islands_vehicle
+            part: "Body"
+          - model: loc_sky_islands_vehicle
+            part: "Propeller"
+            at: [0, 0.55, -1.73]
+            spin: 400
+        pieces:
+          - model: loc_sky_islands_bridge
+            part: "Deck"
+            at: [0, 0, 0.5]
+            slot: true
+            group: deck_1
+            moves:
+              - value: x
+                by: -3
+                when:
+                  - 0
+                  - end: 0
+                rise: 2
+                fall: 2
+              - value: "y"
+                by: 0.012
+                when: [-2.6, 0.2]
+                rise: 0.3
+                fall: 0.1
+                wave: sine
+                hz: 9.5
+            of: bridge_1
+            row: 3
+            each: true
+          - model: loc_sky_islands_bridge
+            part: "Beams"
+            at: [0, 0, 0.5]
+            group: beams_1
+            of: bridge_1
+            row: 3
+            each: true
+          - model: loc_sky_islands_bridge
+            part: "Rope_Back"
+            at: [0, 0, -0.44]
+            group: beams_1
+            of: bridge_1
+            row: 3
+            each: true
+          - model: loc_sky_islands_bridge
+            part: "Rope_Front"
+            at: [0, 0, 1.44]
+            group: beams_1
+            of: bridge_1
+            row: 3
+            each: true
+          - model: danger_lamp
+            part: "Post"
+            of: bridge_1
+            at: [0.61, 0, -0.2]
+            anchor: [0, 0]
+          - model: danger_lamp
+            part: "Lamp_L"
+            of: bridge_1
+            at: [0.539, 1.02, -0.17]
+            moves:
+              - value: glow
+                by: 0.5
+                when:
+                  - -3
+                  - end: 0.2
+                rise: 0.2
+                fall: 0.4
+                wave: sine
+                mid: 1
+                hz: 1.6
+                phase: 0
+            anchor: [0, 0]
+          - model: danger_lamp
+            part: "Lamp_R"
+            of: bridge_1
+            at: [0.681, 1.02, -0.17]
+            moves:
+              - value: glow
+                by: 0.5
+                when:
+                  - -3
+                  - end: 0.2
+                rise: 0.2
+                fall: 0.4
+                wave: sine
+                mid: 1
+                hz: 1.6
+                phase: 0.5
+            anchor: [0, 0]
+          - model: danger_lamp
+            part: "Post"
+            of: bridge_1
+            at: [-0.61, 0, 0.2]
+            anchor: [1, 1]
+          - model: danger_lamp
+            part: "Lamp_L"
+            of: bridge_1
+            at: [-0.681, 1.02, 0.23]
+            moves:
+              - value: glow
+                by: 0.5
+                when:
+                  - -3
+                  - end: 0.2
+                rise: 0.2
+                fall: 0.4
+                wave: sine
+                mid: 1
+                hz: 1.6
+                phase: 0
+            anchor: [1, 1]
+          - model: danger_lamp
+            part: "Lamp_R"
+            of: bridge_1
+            at: [-0.539, 1.02, 0.23]
+            moves:
+              - value: glow
+                by: 0.5
+                when:
+                  - -3
+                  - end: 0.2
+                rise: 0.2
+                fall: 0.4
+                wave: sine
+                mid: 1
+                hz: 1.6
+                phase: 0.5
+            anchor: [1, 1]
+          - kind: edge
+            model: danger_tile
+            of: bridge_1
+            at: [0, 0.002, 0]
+            glow: 0.25
+            moves:
+              - value: glow
+                by: 0.35
+                when:
+                  - -3
+                  - end: 0.2
+                rise: 0.2
+                fall: 0.4
+                wave: sine
+                mid: 1
+                hz: 1.6
+            sides: x
+          - model: loc_sky_islands_bridge
+            part: "Deck"
+            at: [0, 0, 0.5]
+            slot: true
+            group: deck_2
+            moves:
+              - value: x
+                by: -3
+                when:
+                  - 0
+                  - end: 0
+                rise: 2
+                fall: 2
+              - value: "y"
+                by: 0.012
+                when: [-2.6, 0.2]
+                rise: 0.3
+                fall: 0.1
+                wave: sine
+                hz: 9.5
+            of: bridge_2
+            row: 7
+            each: true
+          - model: loc_sky_islands_bridge
+            part: "Beams"
+            at: [0, 0, 0.5]
+            group: beams_2
+            of: bridge_2
+            row: 7
+            each: true
+          - model: loc_sky_islands_bridge
+            part: "Rope_Back"
+            at: [0, 0, -0.44]
+            group: beams_2
+            of: bridge_2
+            row: 7
+            each: true
+          - model: loc_sky_islands_bridge
+            part: "Rope_Front"
+            at: [0, 0, 1.44]
+            group: beams_2
+            of: bridge_2
+            row: 7
+            each: true
+          - model: danger_lamp
+            part: "Post"
+            of: bridge_2
+            at: [0.61, 0, -0.2]
+            anchor: [0, 0]
+          - model: danger_lamp
+            part: "Lamp_L"
+            of: bridge_2
+            at: [0.539, 1.02, -0.17]
+            moves:
+              - value: glow
+                by: 0.5
+                when:
+                  - -3
+                  - end: 0.2
+                rise: 0.2
+                fall: 0.4
+                wave: sine
+                mid: 1
+                hz: 1.6
+                phase: 0
+            anchor: [0, 0]
+          - model: danger_lamp
+            part: "Lamp_R"
+            of: bridge_2
+            at: [0.681, 1.02, -0.17]
+            moves:
+              - value: glow
+                by: 0.5
+                when:
+                  - -3
+                  - end: 0.2
+                rise: 0.2
+                fall: 0.4
+                wave: sine
+                mid: 1
+                hz: 1.6
+                phase: 0.5
+            anchor: [0, 0]
+          - model: danger_lamp
+            part: "Post"
+            of: bridge_2
+            at: [-0.61, 0, 0.2]
+            anchor: [1, 1]
+          - model: danger_lamp
+            part: "Lamp_L"
+            of: bridge_2
+            at: [-0.681, 1.02, 0.23]
+            moves:
+              - value: glow
+                by: 0.5
+                when:
+                  - -3
+                  - end: 0.2
+                rise: 0.2
+                fall: 0.4
+                wave: sine
+                mid: 1
+                hz: 1.6
+                phase: 0
+            anchor: [1, 1]
+          - model: danger_lamp
+            part: "Lamp_R"
+            of: bridge_2
+            at: [-0.539, 1.02, 0.23]
+            moves:
+              - value: glow
+                by: 0.5
+                when:
+                  - -3
+                  - end: 0.2
+                rise: 0.2
+                fall: 0.4
+                wave: sine
+                mid: 1
+                hz: 1.6
+                phase: 0.5
+            anchor: [1, 1]
+          - kind: edge
+            model: danger_tile
+            of: bridge_2
+            at: [0, 0.002, 0]
+            glow: 0.25
+            moves:
+              - value: glow
+                by: 0.35
+                when:
+                  - -3
+                  - end: 0.2
+                rise: 0.2
+                fall: 0.4
+                wave: sine
+                mid: 1
+                hz: 1.6
+            sides: x
+    - id: fishing_harbor
+      name: "factory.place.fishing_harbor"
+      price: 8200000
+      cash: 410000
+      map: ["........PDDLR.......", "....................", "....................", "....................", "~~~~~~~~HH~~~~~HH~~~", "~~~~~~~~HH~~~~~HH~~~", "....................", "....................", "....................", "...................."]
+      rooms:
+        - cols: [6, 13]
+          rows: 8
+          cost: 0
+        - cols: [5, 14]
+          rows: 8
+          cost: 3600000
+        - cols: [3, 16]
+          rows: 10
+          cost: 7100000
+        - cols: [0, 19]
+          rows: 10
+          cost: 12000000
+      starter:
+        - station: greens_box
+          config: lettuce
+          at: [7, 2]
+        - station: kitchen_counter
+          at: [8, 2]
+        - station: kitchen_counter
+          at: [9, 2]
+        - station: box_depot
+          at: [11, 2]
+        - station: trash_can
+          at: [13, 2]
+      panel_at: [6, 1]
+      capacity:
+        - value: 12
+          cost: 0
+        - value: 15
+          cost: 1800000
+        - value: 18
+          cost: 4000000
+        - value: 24
+          cost: 7100000
+        - value: 30
+          cost: 12000000
+      trip_s:
+        - value: 30
+          cost: 0
+        - value: 27
+          cost: 900000
+        - value: 24
+          cost: 2300000
+        - value: 21
+          cost: 4100000
+        - value: 18
+          cost: 7500000
+        - value: 15
+          cost: 12000000
+      stack:
+        - value: 1
+          cost: 0
+        - value: 2
+          cost: 900000
+        - value: 3
+          cost: 2000000
+        - value: 4
+          cost: 3600000
+        - value: 5
+          cost: 6000000
+      power:
+        - value: 30
+          cost: 0
+        - value: 80
+          cost: 1800000
+        - value: 200
+          cost: 4000000
+        - value: 500
+          cost: 7100000
+      recipes: [fish_taco_platter, clam_chowder, supreme_seafood_tower, seafood_paella_fiesta, baked_salmon]
+      dangers:
+        - id: bridge_1
+          kind: burst
+          gag: splash
+          tiles:
+            - [8, 4, 9, 5]
+          period_s: 45
+          warn_s: 5
+          hold_s: 8
+          offset_s: 0.0
+          sounds:
+            - [sfx_danger_ship_horn, -5]
+            - [sfx_danger_bridge_move, 0]
+            - [sfx_danger_bridge_move, 6.3]
+        - id: bridge_2
+          kind: burst
+          gag: splash
+          tiles:
+            - [15, 4, 16, 5]
+          period_s: 45
+          warn_s: 5
+          hold_s: 8
+          offset_s: 22.5
+          sounds:
+            - [sfx_danger_ship_horn, -5]
+            - [sfx_danger_bridge_move, 0]
+            - [sfx_danger_bridge_move, 6.3]
+      look:
+        room: loc_fishing_harbor
+        no_floor: "~H"
+        flow:
+          speed: 0.22
+          sway: 0.05
+          light: [236, 250, 250]
+          lights: 0.55
+          lights_speed: 1.7
+        pieces:
+          - model: loc_fishing_harbor_bridge_leaf
+            part: "Leaf"
+            of: [bridge_1, bridge_2]
+            anchor: [0.5, 0]
+            at: [0, 0, 0.02]
+            moves:
+              - value: pitch
+                by: -86
+                when:
+                  - 0
+                  - end: 0
+                rise: 1.1
+                fall: 1.1
+          - model: loc_fishing_harbor_bridge_leaf
+            part: "Leaf"
+            of: [bridge_1, bridge_2]
+            anchor: [0.5, 1]
+            at: [0, 0, -0.02]
+            yaw: 180
+            moves:
+              - value: pitch
+                by: -86
+                when:
+                  - 0
+                  - end: 0
+                rise: 1.1
+                fall: 1.1
+          - model: loc_fishing_harbor_winch
+            part: "Stand"
+            of: [bridge_1, bridge_2]
+            anchor: [0, 0]
+            at: [-0.4, 0, 0.19]
+            yaw: 0
+            group: winch0
+          - model: loc_fishing_harbor_winch
+            part: "Drum"
+            of: [bridge_1, bridge_2]
+            anchor: [0, 0]
+            at: [-0.4, 0.48, 0.19]
+            yaw: 0
+            group: winch0
+            moves:
+              - value: pitch
+                by: 500
+                when:
+                  - 0
+                  - end: 0
+                rise: 1.1
+                fall: 1.1
+          - model: loc_fishing_harbor_winch
+            part: "Stand"
+            of: [bridge_1, bridge_2]
+            anchor: [1, 1]
+            at: [0.4, 0, -0.19]
+            yaw: 180
+            group: winch1
+          - model: loc_fishing_harbor_winch
+            part: "Drum"
+            of: [bridge_1, bridge_2]
+            anchor: [1, 1]
+            at: [0.4, 0.48, -0.19]
+            yaw: 180
+            group: winch1
+            moves:
+              - value: pitch
+                by: 500
+                when:
+                  - 0
+                  - end: 0
+                rise: 1.1
+                fall: 1.1
+          - kind: edge
+            model: danger_tile
+            of: [bridge_1, bridge_2]
+            at: [0, 0.002, 0]
+            glow: 0.25
+            moves:
+              - value: glow
+                by: 0.35
+                when:
+                  - -5
+                  - end: 0.3
+                rise: 0.2
+                fall: 0.4
+                wave: sine
+                mid: 1
+                hz: 1.6
+            sides: z
+          - model: loc_fishing_harbor_ship
+            part: "Body"
+            at: [-12, -0.57, 0]
+            moves:
+              - value: x
+                by: 26
+                when:
+                  - 0.3
+                  - end: -0.3
+                wave: drop
+              - value: "y"
+                by: 0.02
+                wave: sine
+                hz: 0.45
+                idle: true
+            of: bridge_1
+            rooms: [1, 2]
+            anchor: [0.5, 0.5]
+            yaw: -90
+            group: ship
+            seen:
+              - 0.3
+              - end: -0.3
+          - model: loc_fishing_harbor_ship
+            part: "Mast"
+            at: [-12.2, 0.5, 0]
+            pitch: -90
+            moves:
+              - value: x
+                by: 26
+                when:
+                  - 0.3
+                  - end: -0.3
+                wave: drop
+              - value: "y"
+                by: 0.02
+                wave: sine
+                hz: 0.45
+                idle: true
+            of: bridge_1
+            rooms: [1, 2]
+            anchor: [0.5, 0.5]
+            yaw: -90
+            group: ship
+            seen:
+              - 0.3
+              - end: -0.3
+          - model: loc_fishing_harbor_ship
+            part: "Body"
+            at: [-3.5, -0.57, 0]
+            moves:
+              - value: x
+                by: 16
+                when:
+                  - 0.4
+                  - end: -1.2
+                wave: drop
+              - value: "y"
+                by: 0.02
+                wave: sine
+                hz: 0.45
+                idle: true
+            of: bridge_2
+            rooms: [3, 4]
+            anchor: [0.5, 0.5]
+            yaw: -90
+            group: ship
+            seen: [0.4, 22.5]
+          - model: loc_fishing_harbor_ship
+            part: "Mast"
+            at: [-3.7, 0.5, 0]
+            pitch: -90
+            moves:
+              - value: x
+                by: 16
+                when:
+                  - 0.4
+                  - end: -1.2
+                wave: drop
+              - value: "y"
+                by: 0.02
+                wave: sine
+                hz: 0.45
+                idle: true
+            of: bridge_2
+            rooms: [3, 4]
+            anchor: [0.5, 0.5]
+            yaw: -90
+            group: ship
+            seen: [0.4, 22.5]
+          - model: loc_fishing_harbor_ship
+            part: "Body"
+            at: [-14.5, -0.57, 0]
+            moves:
+              - value: x
+                by: 18
+                when:
+                  - 0.4
+                  - end: -1.2
+                wave: drop
+              - value: "y"
+                by: 0.02
+                wave: sine
+                hz: 0.45
+                idle: true
+            of: bridge_1
+            rooms: [3, 4]
+            anchor: [0.5, 0.5]
+            yaw: -90
+            group: ship
+            seen:
+              - 0
+              - end: -1.2
+          - model: loc_fishing_harbor_ship
+            part: "Mast"
+            at: [-14.7, 0.5, 0]
+            pitch: -90
+            moves:
+              - value: x
+                by: 18
+                when:
+                  - 0.4
+                  - end: -1.2
+                wave: drop
+              - value: "y"
+                by: 0.02
+                wave: sine
+                hz: 0.45
+                idle: true
+            of: bridge_1
+            rooms: [3, 4]
+            anchor: [0.5, 0.5]
+            yaw: -90
+            group: ship
+            seen:
+              - 0
+              - end: -1.2
+    - id: snow_peak
+      name: "factory.place.snow_peak"
+      price: 17000000
+      cash: 850000
+      map: ["......H.PDDLR.H.....", "......H.......H.....", "......H.......H.....", "......H.......H.....", "......H.......H.....", "......H.......H.....", "...#..H...#...H..#..", "......H.......H.....", "......H.......H.....", "......H...#...H....."]
+      rooms:
+        - cols: [3, 12]
+          rows: 6
+          cost: 0
+        - cols: [3, 16]
+          rows: 6
+          cost: 6500000
+        - cols: [2, 17]
+          rows: 8
+          cost: 13000000
+        - cols: [1, 18]
+          rows: 10
+          cost: 21000000
+      starter:
+        - station: greens_box
+          config: lettuce
+          at: [8, 3]
+        - station: kitchen_counter
+          at: [9, 3]
+        - station: kitchen_counter
+          at: [10, 3]
+        - station: box_depot
+          at: [12, 3]
+        - station: trash_can
+          at: [12, 5]
+      panel_at: [7, 0]
+      capacity:
+        - value: 12
+          cost: 0
+        - value: 15
+          cost: 3200000
+        - value: 18
+          cost: 7300000
+        - value: 24
+          cost: 13000000
+        - value: 30
+          cost: 21000000
+      trip_s:
+        - value: 30
+          cost: 0
+        - value: 27
+          cost: 1600000
+        - value: 24
+          cost: 4200000
+        - value: 21
+          cost: 7500000
+        - value: 18
+          cost: 14000000
+        - value: 15
+          cost: 21000000
+      stack:
+        - value: 1
+          cost: 0
+        - value: 2
+          cost: 1600000
+        - value: 3
+          cost: 3600000
+        - value: 4
+          cost: 6500000
+        - value: 5
+          cost: 10000000
+      power:
+        - value: 30
+          cost: 0
+        - value: 80
+          cost: 3200000
+        - value: 200
+          cost: 7300000
+        - value: 500
+          cost: 13000000
+      recipes: [sausage_and_mash, shepherds_pie, roasted_turkey_banquet, beef_stew, french_onion_soup]
+      dangers:
+        - id: snowball_1
+          kind: sweep
+          gag: flatten
+          along: "y"
+          way: 1
+          tiles:
+            - [6, 0, 6, 9]
+          period_s: 16
+          warn_s: 3
+          offset_s: 0
+          speed: 6
+          length: 1
+          sounds:
+            - [sfx_danger_snow_rumble, -3]
+        - id: snowball_2
+          kind: sweep
+          gag: flatten
+          along: "y"
+          way: 1
+          tiles:
+            - [14, 0, 14, 9]
+          period_s: 16
+          warn_s: 3
+          offset_s: 8
+          speed: 6
+          length: 1
+          sounds:
+            - [sfx_danger_snow_rumble, -3]
+      look:
+        room: loc_snow_peak
+        no_floor: "H"
+        flow:
+          speed: 0.4
+          sway: 0.0
+          light: [255, 255, 255]
+          lights: 0.7
+          lights_speed: 2.2
+        pieces:
+          - model: loc_snow_peak_rock
+            part: "Rock"
+            signs: "#"
+            each: true
+            yaw_x: 37
+          - kind: edge
+            model: danger_tile
+            of: [snowball_1, snowball_2]
+            at: [0, 0.002, 0]
+            glow: 0.25
+            moves:
+              - value: glow
+                by: 0.35
+                when:
+                  - -3
+                  - end: 0
+                rise: 0.2
+                fall: 0.4
+                wave: sine
+                mid: 1
+                hz: 1.6
+            sides: x
+          - model: danger_lamp
+            part: "Post"
+            of: [snowball_1, snowball_2]
+            at: [-0.8, 0, 0.45]
+            anchor: [0.5, 0]
+          - model: danger_lamp
+            part: "Lamp_L"
+            of: [snowball_1, snowball_2]
+            at: [-0.871, 1.02, 0.48]
+            moves:
+              - value: glow
+                by: 0.5
+                when:
+                  - -3
+                  - end: 0
+                rise: 0.2
+                fall: 0.4
+                wave: sine
+                mid: 1
+                hz: 1.6
+                phase: 0
+            anchor: [0.5, 0]
+          - model: danger_lamp
+            part: "Lamp_R"
+            of: [snowball_1, snowball_2]
+            at: [-0.729, 1.02, 0.48]
+            moves:
+              - value: glow
+                by: 0.5
+                when:
+                  - -3
+                  - end: 0
+                rise: 0.2
+                fall: 0.4
+                wave: sine
+                mid: 1
+                hz: 1.6
+                phase: 0.5
+            anchor: [0.5, 0]
+          - model: loc_snow_peak_snowball
+            part: "Ball"
+            of: [snowball_1, snowball_2]
+            ride: run
+            behind: 0.5
+            margin: 1.75
+            stop: 1.7
+            radius: 0.47
+            path:
+              - [0.5, 0.44]
+              - [1, 0.362]
+            path_front: true
+          - model: loc_snow_peak_snowball
+            part: "Ball"
+            at: [0, 0.362, 1.7]
+            seen:
+              - end: 0.18
+              - end: 0.32
+            moves:
+              - value: height
+                by: -0.35
+                when:
+                  - end: 0.2
+                  - 99
+                rise: 0.12
+              - value: width
+                by: 0.12
+                when:
+                  - end: 0.2
+                  - 99
+                rise: 0.12
+            of: [snowball_1, snowball_2]
+            anchor: [0.5, 1]
+          - model: loc_snow_peak_burst
+            part: "Pile"
+            at: [0, -0.12, 1.75]
+            size: [0, 0, 0]
+            seen:
+              - end: 0.22
+              - end: 2.6
+            moves:
+              - value: size
+                by: 1
+                when:
+                  - end: 0.22
+                  - 99
+                rise: 0.25
+              - value: height
+                by: -0.7
+                when:
+                  - end: 1.5
+                  - 99
+                rise: 1.1
+              - value: width
+                by: 0.15
+                when:
+                  - end: 1.5
+                  - 99
+                rise: 1.1
+              - value: "y"
+                by: -0.3
+                when:
+                  - end: 1.5
+                  - 99
+                rise: 1.1
+            of: [snowball_1, snowball_2]
+            anchor: [0.5, 1]
+          - kind: puffs
+            picture: danger_puff
+            of: [snowball_1, snowball_2]
+            seen:
+              - end: 0.2
+              - end: 1.2
+            at: [0, 0.1, 1.7]
+            sizes: [0.2, 0.52]
+            anchor: [0.5, 1]
+            count: 12
+            out: 1.1
+            up: 1.2
+            life: 1.0
+          - kind: puffs
+            picture: danger_puff
+            of: [snowball_1, snowball_2]
+            seen: [-1.4, 0.2]
+            at: [0, 0.1, -0.05]
+            sizes: [0.2, 0.52]
+            anchor: [0.5, 0]
+            count: 3
+            out: 0.55
+            up: 0.5
+            life: 0.6
+            repeat: 6
+            every: 0.18
+    - id: volcano
+      name: "factory.place.volcano"
+      price: 30000000
+      cash: 1500000
+      map: ["........PDDLR.......", "....................", "....................", "........****........", ".......*~~~~*.......", "~~H~~~H~~~~~~H~~~H~~", ".......*~~~~*.......", "........****........", "....................", "...................."]
+      rooms:
+        - cols: [6, 13]
+          rows: 8
+          cost: 0
+        - cols: [5, 14]
+          rows: 8
+          cost: 11000000
+        - cols: [3, 17]
+          rows: 10
+          cost: 21000000
+        - cols: [0, 19]
+          rows: 10
+          cost: 34000000
+      starter:
+        - station: greens_box
+          config: lettuce
+          at: [7, 2]
+        - station: kitchen_counter
+          at: [8, 2]
+        - station: kitchen_counter
+          at: [9, 2]
+        - station: box_depot
+          at: [11, 2]
+        - station: trash_can
+          at: [13, 2]
+      panel_at: [6, 1]
+      capacity:
+        - value: 12
+          cost: 0
+        - value: 15
+          cost: 5300000
+        - value: 18
+          cost: 12000000
+        - value: 24
+          cost: 21000000
+        - value: 30
+          cost: 34000000
+      trip_s:
+        - value: 30
+          cost: 0
+        - value: 27
+          cost: 2600000
+        - value: 24
+          cost: 6900000
+        - value: 21
+          cost: 12000000
+        - value: 18
+          cost: 22000000
+        - value: 15
+          cost: 34000000
+      stack:
+        - value: 1
+          cost: 0
+        - value: 2
+          cost: 2600000
+        - value: 3
+          cost: 6000000
+        - value: 4
+          cost: 10000000
+        - value: 5
+          cost: 17000000
+      power:
+        - value: 30
+          cost: 0
+        - value: 80
+          cost: 5300000
+        - value: 200
+          cost: 12000000
+        - value: 500
+          cost: 21000000
+      warm_pct: 25
+      recipes: [beef_tacos, beef_stir_fry, peking_duck_banquet, full_smoked_bbq_ribs, steak_and_fries]
+      dangers:
+        - id: vents_1
+          kind: burst
+          gag: fling
+          soot: true
+          tiles:
+            - [6, 5, 6, 5]
+            - [17, 5, 17, 5]
+          period_s: 8
+          warn_s: 1.5
+          hold_s: 2
+          offset_s: 0
+          sounds:
+            - [sfx_danger_vent_bubble, -1.5]
+            - [sfx_danger_vent_burst, 0]
+        - id: vents_2
+          kind: burst
+          gag: fling
+          soot: true
+          tiles:
+            - [2, 5, 2, 5]
+            - [13, 5, 13, 5]
+          period_s: 8
+          warn_s: 1.5
+          hold_s: 2
+          offset_s: 4
+          sounds:
+            - [sfx_danger_vent_bubble, -1.5]
+            - [sfx_danger_vent_burst, 0]
+      look:
+        room: loc_volcano
+        no_floor: "~H"
+        flow:
+          speed: 0.2
+          sway: 0.06
+          light: [255, 214, 96]
+          lights: 0.45
+          lights_speed: 0.45
+        pieces:
+          - kind: picture
+            picture: loc_volcano_stream
+            rooms: [1]
+            anchor: [0, 0]
+            at: [12.0, -0.108, 5.5]
+            yaw: 0
+            size: [3.5, 3.5, 3.5]
+            glow: 1
+          - kind: picture
+            picture: loc_volcano_stream
+            rooms: [1]
+            anchor: [0, 0]
+            at: [-4.0, -0.108, 5.5]
+            yaw: 180
+            size: [3.5, 3.5, 3.5]
+            glow: 1
+          - kind: picture
+            picture: loc_volcano_crack_1
+            rooms: [1]
+            anchor: [0, 0]
+            at: [-2.4, -0.108, 9.5]
+            yaw: 0
+            size: [1.52, 1.52, 1.52]
+            glow: 1
+          - kind: picture
+            picture: loc_volcano_crack_2
+            rooms: [1]
+            anchor: [0, 0]
+            at: [1.867, -0.108, 10.0]
+            yaw: 35
+            size: [1.76, 1.76, 1.76]
+            glow: 1
+          - kind: picture
+            picture: loc_volcano_crack_1
+            rooms: [1]
+            anchor: [0, 0]
+            at: [6.133, -0.108, 9.45]
+            yaw: 180
+            size: [1.36, 1.36, 1.36]
+            glow: 1
+          - kind: picture
+            picture: loc_volcano_crack_2
+            rooms: [1]
+            anchor: [0, 0]
+            at: [10.4, -0.108, 9.5]
+            yaw: 215
+            size: [1.52, 1.52, 1.52]
+            glow: 1
+          - kind: picture
+            picture: loc_volcano_crack_2
+            rooms: [1]
+            anchor: [0, 0]
+            at: [-4.1, -0.108, 2.9]
+            yaw: 60
+            size: [1.3, 1.3, 1.3]
+            glow: 1
+          - kind: picture
+            picture: loc_volcano_crack_1
+            rooms: [1]
+            anchor: [0, 0]
+            at: [11.9, -0.108, 3.5]
+            yaw: 100
+            size: [1.4, 1.4, 1.4]
+            glow: 1
+          - kind: picture
+            picture: loc_volcano_stream
+            rooms: [2]
+            anchor: [0, 0]
+            at: [14.0, -0.108, 5.5]
+            yaw: 0
+            size: [3.5, 3.5, 3.5]
+            glow: 1
+          - kind: picture
+            picture: loc_volcano_stream
+            rooms: [2]
+            anchor: [0, 0]
+            at: [-4.0, -0.108, 5.5]
+            yaw: 180
+            size: [3.5, 3.5, 3.5]
+            glow: 1
+          - kind: picture
+            picture: loc_volcano_crack_1
+            rooms: [2]
+            anchor: [0, 0]
+            at: [-2.4, -0.108, 9.5]
+            yaw: 0
+            size: [1.52, 1.52, 1.52]
+            glow: 1
+          - kind: picture
+            picture: loc_volcano_crack_2
+            rooms: [2]
+            anchor: [0, 0]
+            at: [2.533, -0.108, 10.0]
+            yaw: 35
+            size: [1.76, 1.76, 1.76]
+            glow: 1
+          - kind: picture
+            picture: loc_volcano_crack_1
+            rooms: [2]
+            anchor: [0, 0]
+            at: [7.467, -0.108, 9.45]
+            yaw: 180
+            size: [1.36, 1.36, 1.36]
+            glow: 1
+          - kind: picture
+            picture: loc_volcano_crack_2
+            rooms: [2]
+            anchor: [0, 0]
+            at: [12.4, -0.108, 9.5]
+            yaw: 215
+            size: [1.52, 1.52, 1.52]
+            glow: 1
+          - kind: picture
+            picture: loc_volcano_crack_2
+            rooms: [2]
+            anchor: [0, 0]
+            at: [-4.1, -0.108, 2.9]
+            yaw: 60
+            size: [1.3, 1.3, 1.3]
+            glow: 1
+          - kind: picture
+            picture: loc_volcano_crack_1
+            rooms: [2]
+            anchor: [0, 0]
+            at: [13.9, -0.108, 3.5]
+            yaw: 100
+            size: [1.4, 1.4, 1.4]
+            glow: 1
+          - kind: picture
+            picture: loc_volcano_stream
+            rooms: [3]
+            anchor: [0, 0]
+            at: [19.0, -0.108, 5.5]
+            yaw: 0
+            size: [3.5, 3.5, 3.5]
+            glow: 1
+          - kind: picture
+            picture: loc_volcano_stream
+            rooms: [3]
+            anchor: [0, 0]
+            at: [-4.0, -0.108, 5.5]
+            yaw: 180
+            size: [3.5, 3.5, 3.5]
+            glow: 1
+          - kind: picture
+            picture: loc_volcano_crack_1
+            rooms: [3]
+            anchor: [0, 0]
+            at: [-2.4, -0.108, 11.5]
+            yaw: 0
+            size: [1.52, 1.52, 1.52]
+            glow: 1
+          - kind: picture
+            picture: loc_volcano_crack_2
+            rooms: [3]
+            anchor: [0, 0]
+            at: [1.56, -0.108, 12.0]
+            yaw: 35
+            size: [1.76, 1.76, 1.76]
+            glow: 1
+          - kind: picture
+            picture: loc_volcano_crack_1
+            rooms: [3]
+            anchor: [0, 0]
+            at: [5.52, -0.108, 11.45]
+            yaw: 180
+            size: [1.36, 1.36, 1.36]
+            glow: 1
+          - kind: picture
+            picture: loc_volcano_crack_2
+            rooms: [3]
+            anchor: [0, 0]
+            at: [9.48, -0.108, 11.5]
+            yaw: 215
+            size: [1.52, 1.52, 1.52]
+            glow: 1
+          - kind: picture
+            picture: loc_volcano_crack_1
+            rooms: [3]
+            anchor: [0, 0]
+            at: [13.44, -0.108, 12.0]
+            yaw: 0
+            size: [1.76, 1.76, 1.76]
+            glow: 1
+          - kind: picture
+            picture: loc_volcano_crack_2
+            rooms: [3]
+            anchor: [0, 0]
+            at: [17.4, -0.108, 11.45]
+            yaw: 35
+            size: [1.36, 1.36, 1.36]
+            glow: 1
+          - kind: picture
+            picture: loc_volcano_crack_2
+            rooms: [3]
+            anchor: [0, 0]
+            at: [-4.1, -0.108, 2.9]
+            yaw: 60
+            size: [1.3, 1.3, 1.3]
+            glow: 1
+          - kind: picture
+            picture: loc_volcano_crack_1
+            rooms: [3]
+            anchor: [0, 0]
+            at: [18.9, -0.108, 3.5]
+            yaw: 100
+            size: [1.4, 1.4, 1.4]
+            glow: 1
+          - kind: picture
+            picture: loc_volcano_stream
+            rooms: [4]
+            anchor: [0, 0]
+            at: [24.0, -0.108, 5.5]
+            yaw: 0
+            size: [3.5, 3.5, 3.5]
+            glow: 1
+          - kind: picture
+            picture: loc_volcano_stream
+            rooms: [4]
+            anchor: [0, 0]
+            at: [-4.0, -0.108, 5.5]
+            yaw: 180
+            size: [3.5, 3.5, 3.5]
+            glow: 1
+          - kind: picture
+            picture: loc_volcano_crack_1
+            rooms: [4]
+            anchor: [0, 0]
+            at: [-2.4, -0.108, 11.5]
+            yaw: 0
+            size: [1.52, 1.52, 1.52]
+            glow: 1
+          - kind: picture
+            picture: loc_volcano_crack_2
+            rooms: [4]
+            anchor: [0, 0]
+            at: [1.733, -0.108, 12.0]
+            yaw: 35
+            size: [1.76, 1.76, 1.76]
+            glow: 1
+          - kind: picture
+            picture: loc_volcano_crack_1
+            rooms: [4]
+            anchor: [0, 0]
+            at: [5.867, -0.108, 11.45]
+            yaw: 180
+            size: [1.36, 1.36, 1.36]
+            glow: 1
+          - kind: picture
+            picture: loc_volcano_crack_2
+            rooms: [4]
+            anchor: [0, 0]
+            at: [10.0, -0.108, 11.5]
+            yaw: 215
+            size: [1.52, 1.52, 1.52]
+            glow: 1
+          - kind: picture
+            picture: loc_volcano_crack_1
+            rooms: [4]
+            anchor: [0, 0]
+            at: [14.133, -0.108, 12.0]
+            yaw: 0
+            size: [1.76, 1.76, 1.76]
+            glow: 1
+          - kind: picture
+            picture: loc_volcano_crack_2
+            rooms: [4]
+            anchor: [0, 0]
+            at: [18.267, -0.108, 11.45]
+            yaw: 35
+            size: [1.36, 1.36, 1.36]
+            glow: 1
+          - kind: picture
+            picture: loc_volcano_crack_1
+            rooms: [4]
+            anchor: [0, 0]
+            at: [22.4, -0.108, 11.5]
+            yaw: 180
+            size: [1.52, 1.52, 1.52]
+            glow: 1
+          - kind: picture
+            picture: loc_volcano_crack_2
+            rooms: [4]
+            anchor: [0, 0]
+            at: [-4.1, -0.108, 2.9]
+            yaw: 60
+            size: [1.3, 1.3, 1.3]
+            glow: 1
+          - kind: picture
+            picture: loc_volcano_crack_1
+            rooms: [4]
+            anchor: [0, 0]
+            at: [23.9, -0.108, 3.5]
+            yaw: 100
+            size: [1.4, 1.4, 1.4]
+            glow: 1
+          - model: loc_volcano_warm_plate
+            part: "Plate"
+            signs: "*"
+            each: true
+            building: true
+          - model: loc_volcano_vent
+            part: "Vent"
+            at: [0, -0.1, 0]
+            group: vent
+            of: [vents_1, vents_2]
+            each: true
+          - model: loc_volcano_vent
+            part: "Glow"
+            at: [0, -0.1, 0]
+            group: vent
+            moves:
+              - value: glow
+                by: 0.87
+                when:
+                  - -1.5
+                  - end: 0.7
+                rise: 1.2
+                fall: 0.7
+              - value: glow
+                by: 0.13
+                when:
+                  - -1.5
+                  - end: 0.7
+                rise: 1.2
+                fall: 0.7
+                wave: sine
+                hz: 3.3
+            of: [vents_1, vents_2]
+            each: true
+          - kind: edge
+            model: danger_tile
+            of: [vents_1, vents_2]
+            at: [0, 0.002, 0]
+            glow: 0.25
+            moves:
+              - value: glow
+                by: 0.35
+                when:
+                  - -1.5
+                  - end: 0.2
+                rise: 0.2
+                fall: 0.4
+                wave: sine
+                mid: 1
+                hz: 1.6
+            sides: z
+            each: true
+          - model: danger_lamp
+            part: "Post"
+            of: vents_1
+            at: [-0.72, 0, 0.32]
+            rooms: [2, 3, 4]
+            each: true
+          - model: danger_lamp
+            part: "Lamp_L"
+            of: vents_1
+            at: [-0.791, 1.02, 0.35]
+            moves:
+              - value: glow
+                by: 0.5
+                when:
+                  - -1.5
+                  - end: 0.2
+                rise: 0.2
+                fall: 0.4
+                wave: sine
+                mid: 1
+                hz: 1.6
+                phase: 0
+            rooms: [2, 3, 4]
+            each: true
+          - model: danger_lamp
+            part: "Lamp_R"
+            of: vents_1
+            at: [-0.649, 1.02, 0.35]
+            moves:
+              - value: glow
+                by: 0.5
+                when:
+                  - -1.5
+                  - end: 0.2
+                rise: 0.2
+                fall: 0.4
+                wave: sine
+                mid: 1
+                hz: 1.6
+                phase: 0.5
+            rooms: [2, 3, 4]
+            each: true
+          - model: danger_lamp
+            part: "Post"
+            of: vents_2
+            at: [-0.72, 0, 0.32]
+            each: true
+          - model: danger_lamp
+            part: "Lamp_L"
+            of: vents_2
+            at: [-0.791, 1.02, 0.35]
+            moves:
+              - value: glow
+                by: 0.5
+                when:
+                  - -1.5
+                  - end: 0.2
+                rise: 0.2
+                fall: 0.4
+                wave: sine
+                mid: 1
+                hz: 1.6
+                phase: 0
+            each: true
+          - model: danger_lamp
+            part: "Lamp_R"
+            of: vents_2
+            at: [-0.649, 1.02, 0.35]
+            moves:
+              - value: glow
+                by: 0.5
+                when:
+                  - -1.5
+                  - end: 0.2
+                rise: 0.2
+                fall: 0.4
+                wave: sine
+                mid: 1
+                hz: 1.6
+                phase: 0.5
+            each: true
+          - kind: flame
+            picture: danger_fire
+            of: [vents_1, vents_2]
+            at: [0.0, 0.01, 0.3]
+            size: [1.0, 1.5, 1]
+            frames: 8
+            grow: 0.18
+            fade: 0.3
+            seen:
+              - 0
+              - end: 0
+            each: true
+          - kind: sparks
+            picture: danger_smoke
+            of: [vents_1, vents_2]
+            at: [0.0, 1.0, 0.0]
+            rate: 4
+            life: 1.0
+            up: 0.8
+            out: 0.12
+            gravity: 0.0
+            sizes: [0.26, 0.5]
+            seen:
+              - 0
+              - end: 0
+            each: true
+          - kind: sparks
+            picture: danger_spark
+            of: [vents_1, vents_2]
+            at: [0.0, 0.35, 0.0]
+            rate: 10
+            life: 0.85
+            up: 3.6
+            out: 0.8
+            gravity: 7.0
+            sizes: [0.2, 0.13]
+            seen:
+              - 0
+              - end: 0
+            points: true
+            near: 0.35
+            each: true
+    - id: deep_sea_lab
+      name: "factory.place.deep_sea_lab"
+      price: 49000000
+      cash: 2400000
+      map: ["...PDDLR.<<<........", ".........>>>........", ".........HHH........", ".........###........", ".........HHH........", ".........###........", ".........<<<........", ".........HHH........", ".........###........", ".........###........"]
+      rooms:
+        - cols: [3, 14]
+          rows: 6
+          cost: 0
+        - cols: [2, 15]
+          rows: 6
+          cost: 16000000
+        - cols: [1, 16]
+          rows: 9
+          cost: 32000000
+        - cols: [0, 19]
+          rows: 10
+          cost: 53000000
+      starter:
+        - station: greens_box
+          config: lettuce
+          at: [4, 3]
+        - station: kitchen_counter
+          at: [5, 3]
+        - station: kitchen_counter
+          at: [6, 3]
+        - station: box_depot
+          at: [8, 3]
+        - station: trash_can
+          at: [8, 5]
+      panel_at: [3, 3]
+      capacity:
+        - value: 12
+          cost: 0
+        - value: 15
+          cost: 8100000
+        - value: 18
+          cost: 18000000
+        - value: 24
+          cost: 32000000
+        - value: 30
+          cost: 53000000
+      trip_s:
+        - value: 30
+          cost: 0
+        - value: 27
+          cost: 4000000
+        - value: 24
+          cost: 10000000
+        - value: 21
+          cost: 18000000
+        - value: 18
+          cost: 34000000
+        - value: 15
+          cost: 53000000
+      stack:
+        - value: 1
+          cost: 0
+        - value: 2
+          cost: 4000000
+        - value: 3
+          cost: 9000000
+        - value: 4
+          cost: 16000000
+        - value: 5
+          cost: 26000000
+      power:
+        - value: 30
+          cost: 0
+        - value: 80
+          cost: 8100000
+        - value: 200
+          cost: 18000000
+        - value: 500
+          cost: 32000000
+      closed: true
+      belt: conveyor
+      recipes: [chow_mein, ramen_bowl, multi_tier_bento_box, lobster_thermidor_feast, teriyaki_chicken_bowl]
+      dangers:
+        - id: tube_1
+          kind: burst
+          gag: splash
+          tiles:
+            - [9, 2, 11, 2]
+          period_s: 24
+          warn_s: 4
+          hold_s: 6
+          offset_s: 0
+          sounds:
+            - [sfx_danger_lab_horn, -4]
+            - [sfx_knock_splash, 0]
+        - id: tube_2
+          kind: burst
+          gag: splash
+          tiles:
+            - [9, 4, 11, 4]
+          period_s: 24
+          warn_s: 4
+          hold_s: 6
+          offset_s: 8
+          sounds:
+            - [sfx_danger_lab_horn, -4]
+            - [sfx_knock_splash, 0]
+        - id: tube_3
+          kind: burst
+          gag: splash
+          tiles:
+            - [9, 7, 11, 7]
+          period_s: 24
+          warn_s: 4
+          hold_s: 6
+          offset_s: 16
+          sounds:
+            - [sfx_danger_lab_horn, -4]
+            - [sfx_knock_splash, 0]
+      look:
+        room: loc_deep_sea_lab
+        no_floor: "#H<>"
+        belt_top: 0.634
+        flow:
+          speed: 0.9
+          sway: 0.05
+          light: [236, 250, 250]
+          lights: 0.6
+          lights_speed: 1.7
+        vehicle:
+          - model: loc_deep_sea_lab_vehicle
+            part: "Body"
+          - model: loc_deep_sea_lab_vehicle
+            part: "Propeller"
+            at: [0, 1.03, -1.69]
+            spin: 300
+        pieces:
+          - model: loc_deep_sea_lab_tube
+            part: "Tube"
+            group: tube
+            of: [tube_1, tube_2, tube_3]
+          - kind: flow
+            model: loc_deep_sea_lab_tube_water
+            group: tube
+            at: [0, -0.02, 0]
+            size: [1, 0, 1]
+            moves:
+              - value: height
+                by: 1.05
+                when:
+                  - -0.4
+                  - end: 0.5
+                rise: 0.9
+                fall: 0.9
+            of: [tube_1, tube_2, tube_3]
+          - model: loc_deep_sea_lab_tube_door
+            part: "Frame"
+            group: tube
+            anchor: [0, 0.5]
+            at: [0.1, 0, 0]
+            of: [tube_1, tube_2, tube_3]
+          - model: loc_deep_sea_lab_tube_door
+            part: "Lamp"
+            group: tube
+            anchor: [0, 0.5]
+            at: [0.1, 0, 0]
+            moves:
+              - value: glow
+                by: 0.5
+                when:
+                  - -4
+                  - end: 0.6
+                rise: 0.2
+                fall: 0.4
+                wave: sine
+                mid: 1
+                hz: 1.6
+                phase: 0
+            of: [tube_1, tube_2, tube_3]
+          - model: loc_deep_sea_lab_tube_door
+            part: "Leaf"
+            group: tube
+            anchor: [0, 0.5]
+            at: [0.1, -1.32, 0]
+            moves:
+              - value: "y"
+                by: 1.32
+                when:
+                  - -0.9
+                  - end: 0.9
+                rise: 0.8
+                fall: 0.8
+            of: [tube_1, tube_2, tube_3]
+          - model: loc_deep_sea_lab_tube_door
+            part: "Frame"
+            group: tube
+            anchor: [1, 0.5]
+            at: [-0.1, 0, 0]
+            of: [tube_1, tube_2, tube_3]
+          - model: loc_deep_sea_lab_tube_door
+            part: "Lamp"
+            group: tube
+            anchor: [1, 0.5]
+            at: [-0.1, 0, 0]
+            moves:
+              - value: glow
+                by: 0.5
+                when:
+                  - -4
+                  - end: 0.6
+                rise: 0.2
+                fall: 0.4
+                wave: sine
+                mid: 1
+                hz: 1.6
+                phase: 0
+            of: [tube_1, tube_2, tube_3]
+          - model: loc_deep_sea_lab_tube_door
+            part: "Leaf"
+            group: tube
+            anchor: [1, 0.5]
+            at: [-0.1, -1.32, 0]
+            moves:
+              - value: "y"
+                by: 1.32
+                when:
+                  - -0.9
+                  - end: 0.9
+                rise: 0.8
+                fall: 0.8
+            of: [tube_1, tube_2, tube_3]
+          - model: loc_deep_sea_lab_bubble
+            part: "Bubble"
+            at: [0, 0.48, 0]
+            size: [0, 0, 0]
+            seen: [1.4, 2.99]
+            moves:
+              - value: size
+                by: 1
+                when: [1.4, 99]
+                rise: 0.45
+              - value: size
+                by: 0.18
+                when: [2.9, 99]
+                rise: 0.09
+              - value: "y"
+                by: 0.75
+                when: [1.4, 99]
+                rise: 1.5
+            of: [tube_1, tube_2, tube_3]
+          - kind: drops
+            picture: danger_drop
+            of: [tube_1, tube_2, tube_3]
+            seen: [2.95, 3.4]
+            at: [0, 1.23, 0]
+            sizes: [0.15, 0.15]
+            count: 7
+            up: 1.5
+            out: 1.6
+            seed: 0
+          - model: loc_deep_sea_lab_bubble
+            part: "Bubble"
+            at: [-0.8, 0.48, 0]
+            size: [0, 0, 0]
+            seen: [2.1, 3.39]
+            moves:
+              - value: size
+                by: 0.45
+                when: [2.1, 99]
+                rise: 0.45
+              - value: size
+                by: 0.081
+                when: [3.3, 99]
+                rise: 0.09
+              - value: "y"
+                by: 0.75
+                when: [2.1, 99]
+                rise: 1.2
+            of: [tube_1, tube_2, tube_3]
+          - kind: drops
+            picture: danger_drop
+            of: [tube_1, tube_2, tube_3]
+            seen: [3.35, 3.8]
+            at: [-0.8, 1.23, 0]
+            sizes: [0.15, 0.15]
+            count: 7
+            up: 1.5
+            out: 0.72
+            seed: 1
+          - model: loc_deep_sea_lab_bubble
+            part: "Bubble"
+            at: [0.75, 0.48, 0]
+            size: [0, 0, 0]
+            seen: [2.6, 3.79]
+            moves:
+              - value: size
+                by: 0.5
+                when: [2.6, 99]
+                rise: 0.45
+              - value: size
+                by: 0.09
+                when: [3.7, 99]
+                rise: 0.09
+              - value: "y"
+                by: 0.75
+                when: [2.6, 99]
+                rise: 1.1
+            of: [tube_1, tube_2, tube_3]
+          - kind: drops
+            picture: danger_drop
+            of: [tube_1, tube_2, tube_3]
+            seen: [3.75, 4.2]
+            at: [0.75, 1.23, 0]
+            sizes: [0.15, 0.15]
+            count: 7
+            up: 1.5
+            out: 0.8
+            seed: 2
+          - model: loc_deep_sea_lab_bubble
+            part: "Bubble"
+            at: [-0.35, 0.48, 0]
+            size: [0, 0, 0]
+            seen: [3.4, 4.89]
+            moves:
+              - value: size
+                by: 0.7
+                when: [3.4, 99]
+                rise: 0.45
+              - value: size
+                by: 0.126
+                when: [4.8, 99]
+                rise: 0.09
+              - value: "y"
+                by: 0.75
+                when: [3.4, 99]
+                rise: 1.4
+            of: [tube_1, tube_2, tube_3]
+          - kind: drops
+            picture: danger_drop
+            of: [tube_1, tube_2, tube_3]
+            seen: [4.85, 5.3]
+            at: [-0.35, 1.23, 0]
+            sizes: [0.15, 0.15]
+            count: 7
+            up: 1.5
+            out: 1.12
+            seed: 3
+          - kind: edge
+            model: danger_tile
+            of: [tube_1, tube_2, tube_3]
+            at: [0, 0.002, 0]
+            glow: 0.25
+            moves:
+              - value: glow
+                by: 0.35
+                when:
+                  - -4
+                  - end: 0.6
+                rise: 0.2
+                fall: 0.4
+                wave: sine
+                mid: 1
+                hz: 1.6
+            sides: z
+          - model: loc_deep_sea_lab_wall_belt
+            part: "Trough"
+            signs: "<"
+            each: true
+            yaw: 0
+            group: beltr
+          - model: loc_deep_sea_lab_wall_belt
+            part: "Belt"
+            signs: "<"
+            each: true
+            yaw: 0
+            group: beltr
+          - model: loc_deep_sea_lab_wall_belt
+            part: "Trough"
+            signs: ">"
+            each: true
+            yaw: 180
+            group: beltl
+          - model: loc_deep_sea_lab_wall_belt
+            part: "Belt"
+            signs: ">"
+            each: true
+            yaw: 180
+            group: beltl
+    - id: moon_base
+      name: "factory.place.moon_base"
+      price: 74000000
+      cash: 3700000
+      map: ["....PDDLR..HHH......", "...........HHH......", "...........HHH....#.", "...........HHH......", "...........HHH......", "...........HHH......", "...........HHH......", "...........HHH..#...", ".#......#..HHH......", "...........HHH......"]
+      rooms:
+        - cols: [4, 16]
+          rows: 5
+          cost: 0
+        - cols: [3, 17]
+          rows: 6
+          cost: 24000000
+        - cols: [2, 18]
+          rows: 8
+          cost: 48000000
+        - cols: [0, 19]
+          rows: 10
+          cost: 79000000
+      starter:
+        - station: greens_box
+          config: lettuce
+          at: [5, 3]
+        - station: kitchen_counter
+          at: [6, 3]
+        - station: kitchen_counter
+          at: [7, 3]
+        - station: box_depot
+          at: [9, 3]
+        - station: trash_can
+          at: [10, 4]
+      panel_at: [4, 2]
+      capacity:
+        - value: 12
+          cost: 0
+        - value: 15
+          cost: 12000000
+        - value: 18
+          cost: 27000000
+        - value: 24
+          cost: 48000000
+        - value: 30
+          cost: 79000000
+      trip_s:
+        - value: 30
+          cost: 0
+        - value: 27
+          cost: 6000000
+        - value: 24
+          cost: 16000000
+        - value: 21
+          cost: 28000000
+        - value: 18
+          cost: 50000000
+        - value: 15
+          cost: 79000000
+      stack:
+        - value: 1
+          cost: 0
+        - value: 2
+          cost: 6000000
+        - value: 3
+          cost: 14000000
+        - value: 4
+          cost: 24000000
+        - value: 5
+          cost: 40000000
+      power:
+        - value: 30
+          cost: 0
+        - value: 80
+          cost: 12000000
+        - value: 200
+          cost: 27000000
+        - value: 500
+          cost: 48000000
+      launcher_pct: 200
+      recipes: [chicken_nuggets_platter, fish_and_chips, triple_stack_burger_platter, grand_dim_sum_platter, gourmet_bacon_burger]
+      dangers:
+        - id: meteor
+          kind: burst
+          gag: fling
+          pick: true
+          tiles:
+            - [11, 0, 13, 9]
+          period_s: 3
+          warn_s: 2
+          hold_s: 0.3
+          sounds:
+            - [sfx_danger_meteor_fall, -2]
+            - [sfx_danger_meteor_land, 0]
+      look:
+        room: loc_moon_base
+        no_floor: "H"
+        vehicle:
+          - model: loc_moon_base_vehicle
+            part: "Body"
+        pieces:
+          - kind: picture
+            picture: loc_moon_base_crater_1
+            rooms: [1]
+            anchor: [0, 0]
+            at: [-2.2, -0.108, 2.1]
+            yaw: 0
+            size: [0.95, 0.95, 0.95]
+            glow: 1
+          - kind: picture
+            picture: loc_moon_base_crater_2
+            rooms: [1]
+            anchor: [0, 0]
+            at: [-3.9, -0.108, 4.6]
+            yaw: 0
+            size: [1.2, 1.2, 1.2]
+            glow: 1
+          - kind: picture
+            picture: loc_moon_base_crater_1
+            rooms: [1]
+            anchor: [0, 0]
+            at: [-1.7, -0.108, 5.2]
+            yaw: 0
+            size: [0.55, 0.55, 0.55]
+            glow: 1
+          - kind: picture
+            picture: loc_moon_base_crater_2
+            rooms: [1]
+            anchor: [0, 0]
+            at: [14.8, -0.108, 1.6]
+            yaw: 0
+            size: [0.75, 0.75, 0.75]
+            glow: 1
+          - kind: picture
+            picture: loc_moon_base_crater_1
+            rooms: [1]
+            anchor: [0, 0]
+            at: [16.8, -0.108, 3.2]
+            yaw: 0
+            size: [1.3, 1.3, 1.3]
+            glow: 1
+          - kind: picture
+            picture: loc_moon_base_crater_2
+            rooms: [1]
+            anchor: [0, 0]
+            at: [15.0, -0.108, 5.4]
+            yaw: 0
+            size: [0.7, 0.7, 0.7]
+            glow: 1
+          - kind: picture
+            picture: loc_moon_base_crater_1
+            rooms: [1]
+            anchor: [0, 0]
+            at: [-2.6, -0.108, 6.75]
+            yaw: 0
+            size: [0.85, 0.85, 0.85]
+            glow: 1
+          - kind: picture
+            picture: loc_moon_base_crater_2
+            rooms: [1]
+            anchor: [0, 0]
+            at: [0.433, -0.108, 7.6]
+            yaw: 0
+            size: [1.15, 1.15, 1.15]
+            glow: 1
+          - kind: picture
+            picture: loc_moon_base_crater_1
+            rooms: [1]
+            anchor: [0, 0]
+            at: [3.467, -0.108, 6.45]
+            yaw: 0
+            size: [0.45, 0.45, 0.45]
+            glow: 1
+          - kind: picture
+            picture: loc_moon_base_crater_2
+            rooms: [1]
+            anchor: [0, 0]
+            at: [6.5, -0.108, 7.2]
+            yaw: 0
+            size: [0.65, 0.65, 0.65]
+            glow: 1
+          - kind: picture
+            picture: loc_moon_base_crater_1
+            rooms: [1]
+            anchor: [0, 0]
+            at: [9.533, -0.108, 6.75]
+            yaw: 0
+            size: [0.85, 0.85, 0.85]
+            glow: 1
+          - kind: picture
+            picture: loc_moon_base_crater_2
+            rooms: [1]
+            anchor: [0, 0]
+            at: [12.567, -0.108, 7.6]
+            yaw: 0
+            size: [1.15, 1.15, 1.15]
+            glow: 1
+          - kind: picture
+            picture: loc_moon_base_crater_1
+            rooms: [1]
+            anchor: [0, 0]
+            at: [15.6, -0.108, 6.45]
+            yaw: 0
+            size: [0.45, 0.45, 0.45]
+            glow: 1
+          - kind: picture
+            picture: loc_moon_base_crater_1
+            rooms: [2]
+            anchor: [0, 0]
+            at: [-2.2, -0.108, 2.1]
+            yaw: 0
+            size: [0.95, 0.95, 0.95]
+            glow: 1
+          - kind: picture
+            picture: loc_moon_base_crater_2
+            rooms: [2]
+            anchor: [0, 0]
+            at: [-3.9, -0.108, 4.6]
+            yaw: 0
+            size: [1.2, 1.2, 1.2]
+            glow: 1
+          - kind: picture
+            picture: loc_moon_base_crater_1
+            rooms: [2]
+            anchor: [0, 0]
+            at: [-1.7, -0.108, 5.2]
+            yaw: 0
+            size: [0.55, 0.55, 0.55]
+            glow: 1
+          - kind: picture
+            picture: loc_moon_base_crater_2
+            rooms: [2]
+            anchor: [0, 0]
+            at: [16.8, -0.108, 1.6]
+            yaw: 0
+            size: [0.75, 0.75, 0.75]
+            glow: 1
+          - kind: picture
+            picture: loc_moon_base_crater_1
+            rooms: [2]
+            anchor: [0, 0]
+            at: [18.8, -0.108, 3.2]
+            yaw: 0
+            size: [1.3, 1.3, 1.3]
+            glow: 1
+          - kind: picture
+            picture: loc_moon_base_crater_2
+            rooms: [2]
+            anchor: [0, 0]
+            at: [17.0, -0.108, 5.4]
+            yaw: 0
+            size: [0.7, 0.7, 0.7]
+            glow: 1
+          - kind: picture
+            picture: loc_moon_base_crater_1
+            rooms: [2]
+            anchor: [0, 0]
+            at: [-2.6, -0.108, 7.75]
+            yaw: 0
+            size: [0.85, 0.85, 0.85]
+            glow: 1
+          - kind: picture
+            picture: loc_moon_base_crater_2
+            rooms: [2]
+            anchor: [0, 0]
+            at: [0.286, -0.108, 8.6]
+            yaw: 0
+            size: [1.15, 1.15, 1.15]
+            glow: 1
+          - kind: picture
+            picture: loc_moon_base_crater_1
+            rooms: [2]
+            anchor: [0, 0]
+            at: [3.171, -0.108, 7.45]
+            yaw: 0
+            size: [0.45, 0.45, 0.45]
+            glow: 1
+          - kind: picture
+            picture: loc_moon_base_crater_2
+            rooms: [2]
+            anchor: [0, 0]
+            at: [6.057, -0.108, 8.2]
+            yaw: 0
+            size: [0.65, 0.65, 0.65]
+            glow: 1
+          - kind: picture
+            picture: loc_moon_base_crater_1
+            rooms: [2]
+            anchor: [0, 0]
+            at: [8.943, -0.108, 7.75]
+            yaw: 0
+            size: [0.85, 0.85, 0.85]
+            glow: 1
+          - kind: picture
+            picture: loc_moon_base_crater_2
+            rooms: [2]
+            anchor: [0, 0]
+            at: [11.829, -0.108, 8.6]
+            yaw: 0
+            size: [1.15, 1.15, 1.15]
+            glow: 1
+          - kind: picture
+            picture: loc_moon_base_crater_1
+            rooms: [2]
+            anchor: [0, 0]
+            at: [14.714, -0.108, 7.45]
+            yaw: 0
+            size: [0.45, 0.45, 0.45]
+            glow: 1
+          - kind: picture
+            picture: loc_moon_base_crater_2
+            rooms: [2]
+            anchor: [0, 0]
+            at: [17.6, -0.108, 8.2]
+            yaw: 0
+            size: [0.65, 0.65, 0.65]
+            glow: 1
+          - kind: picture
+            picture: loc_moon_base_crater_1
+            rooms: [3]
+            anchor: [0, 0]
+            at: [-2.2, -0.108, 2.1]
+            yaw: 0
+            size: [0.95, 0.95, 0.95]
+            glow: 1
+          - kind: picture
+            picture: loc_moon_base_crater_2
+            rooms: [3]
+            anchor: [0, 0]
+            at: [-3.9, -0.108, 4.6]
+            yaw: 0
+            size: [1.2, 1.2, 1.2]
+            glow: 1
+          - kind: picture
+            picture: loc_moon_base_crater_1
+            rooms: [3]
+            anchor: [0, 0]
+            at: [-1.7, -0.108, 5.2]
+            yaw: 0
+            size: [0.55, 0.55, 0.55]
+            glow: 1
+          - kind: picture
+            picture: loc_moon_base_crater_2
+            rooms: [3]
+            anchor: [0, 0]
+            at: [18.8, -0.108, 1.6]
+            yaw: 0
+            size: [0.75, 0.75, 0.75]
+            glow: 1
+          - kind: picture
+            picture: loc_moon_base_crater_1
+            rooms: [3]
+            anchor: [0, 0]
+            at: [20.8, -0.108, 3.2]
+            yaw: 0
+            size: [1.3, 1.3, 1.3]
+            glow: 1
+          - kind: picture
+            picture: loc_moon_base_crater_2
+            rooms: [3]
+            anchor: [0, 0]
+            at: [19.0, -0.108, 5.4]
+            yaw: 0
+            size: [0.7, 0.7, 0.7]
+            glow: 1
+          - kind: picture
+            picture: loc_moon_base_crater_1
+            rooms: [3]
+            anchor: [0, 0]
+            at: [-2.6, -0.108, 9.75]
+            yaw: 0
+            size: [0.85, 0.85, 0.85]
+            glow: 1
+          - kind: picture
+            picture: loc_moon_base_crater_2
+            rooms: [3]
+            anchor: [0, 0]
+            at: [0.175, -0.108, 10.6]
+            yaw: 0
+            size: [1.15, 1.15, 1.15]
+            glow: 1
+          - kind: picture
+            picture: loc_moon_base_crater_1
+            rooms: [3]
+            anchor: [0, 0]
+            at: [2.95, -0.108, 9.45]
+            yaw: 0
+            size: [0.45, 0.45, 0.45]
+            glow: 1
+          - kind: picture
+            picture: loc_moon_base_crater_2
+            rooms: [3]
+            anchor: [0, 0]
+            at: [5.725, -0.108, 10.2]
+            yaw: 0
+            size: [0.65, 0.65, 0.65]
+            glow: 1
+          - kind: picture
+            picture: loc_moon_base_crater_1
+            rooms: [3]
+            anchor: [0, 0]
+            at: [8.5, -0.108, 9.75]
+            yaw: 0
+            size: [0.85, 0.85, 0.85]
+            glow: 1
+          - kind: picture
+            picture: loc_moon_base_crater_2
+            rooms: [3]
+            anchor: [0, 0]
+            at: [11.275, -0.108, 10.6]
+            yaw: 0
+            size: [1.15, 1.15, 1.15]
+            glow: 1
+          - kind: picture
+            picture: loc_moon_base_crater_1
+            rooms: [3]
+            anchor: [0, 0]
+            at: [14.05, -0.108, 9.45]
+            yaw: 0
+            size: [0.45, 0.45, 0.45]
+            glow: 1
+          - kind: picture
+            picture: loc_moon_base_crater_2
+            rooms: [3]
+            anchor: [0, 0]
+            at: [16.825, -0.108, 10.2]
+            yaw: 0
+            size: [0.65, 0.65, 0.65]
+            glow: 1
+          - kind: picture
+            picture: loc_moon_base_crater_1
+            rooms: [3]
+            anchor: [0, 0]
+            at: [19.6, -0.108, 9.75]
+            yaw: 0
+            size: [0.85, 0.85, 0.85]
+            glow: 1
+          - kind: picture
+            picture: loc_moon_base_crater_1
+            rooms: [4]
+            anchor: [0, 0]
+            at: [-2.2, -0.108, 2.1]
+            yaw: 0
+            size: [0.95, 0.95, 0.95]
+            glow: 1
+          - kind: picture
+            picture: loc_moon_base_crater_2
+            rooms: [4]
+            anchor: [0, 0]
+            at: [-3.9, -0.108, 4.6]
+            yaw: 0
+            size: [1.2, 1.2, 1.2]
+            glow: 1
+          - kind: picture
+            picture: loc_moon_base_crater_1
+            rooms: [4]
+            anchor: [0, 0]
+            at: [-1.7, -0.108, 5.2]
+            yaw: 0
+            size: [0.55, 0.55, 0.55]
+            glow: 1
+          - kind: picture
+            picture: loc_moon_base_crater_2
+            rooms: [4]
+            anchor: [0, 0]
+            at: [21.8, -0.108, 1.6]
+            yaw: 0
+            size: [0.75, 0.75, 0.75]
+            glow: 1
+          - kind: picture
+            picture: loc_moon_base_crater_1
+            rooms: [4]
+            anchor: [0, 0]
+            at: [23.8, -0.108, 3.2]
+            yaw: 0
+            size: [1.3, 1.3, 1.3]
+            glow: 1
+          - kind: picture
+            picture: loc_moon_base_crater_2
+            rooms: [4]
+            anchor: [0, 0]
+            at: [22.0, -0.108, 5.4]
+            yaw: 0
+            size: [0.7, 0.7, 0.7]
+            glow: 1
+          - kind: picture
+            picture: loc_moon_base_crater_1
+            rooms: [4]
+            anchor: [0, 0]
+            at: [-2.6, -0.108, 11.75]
+            yaw: 0
+            size: [0.85, 0.85, 0.85]
+            glow: 1
+          - kind: picture
+            picture: loc_moon_base_crater_2
+            rooms: [4]
+            anchor: [0, 0]
+            at: [0.2, -0.108, 12.6]
+            yaw: 0
+            size: [1.15, 1.15, 1.15]
+            glow: 1
+          - kind: picture
+            picture: loc_moon_base_crater_1
+            rooms: [4]
+            anchor: [0, 0]
+            at: [3.0, -0.108, 11.45]
+            yaw: 0
+            size: [0.45, 0.45, 0.45]
+            glow: 1
+          - kind: picture
+            picture: loc_moon_base_crater_2
+            rooms: [4]
+            anchor: [0, 0]
+            at: [5.8, -0.108, 12.2]
+            yaw: 0
+            size: [0.65, 0.65, 0.65]
+            glow: 1
+          - kind: picture
+            picture: loc_moon_base_crater_1
+            rooms: [4]
+            anchor: [0, 0]
+            at: [8.6, -0.108, 11.75]
+            yaw: 0
+            size: [0.85, 0.85, 0.85]
+            glow: 1
+          - kind: picture
+            picture: loc_moon_base_crater_2
+            rooms: [4]
+            anchor: [0, 0]
+            at: [11.4, -0.108, 12.6]
+            yaw: 0
+            size: [1.15, 1.15, 1.15]
+            glow: 1
+          - kind: picture
+            picture: loc_moon_base_crater_1
+            rooms: [4]
+            anchor: [0, 0]
+            at: [14.2, -0.108, 11.45]
+            yaw: 0
+            size: [0.45, 0.45, 0.45]
+            glow: 1
+          - kind: picture
+            picture: loc_moon_base_crater_2
+            rooms: [4]
+            anchor: [0, 0]
+            at: [17.0, -0.108, 12.2]
+            yaw: 0
+            size: [0.65, 0.65, 0.65]
+            glow: 1
+          - kind: picture
+            picture: loc_moon_base_crater_1
+            rooms: [4]
+            anchor: [0, 0]
+            at: [19.8, -0.108, 11.75]
+            yaw: 0
+            size: [0.85, 0.85, 0.85]
+            glow: 1
+          - kind: picture
+            picture: loc_moon_base_crater_2
+            rooms: [4]
+            anchor: [0, 0]
+            at: [22.6, -0.108, 12.6]
+            yaw: 0
+            size: [1.15, 1.15, 1.15]
+            glow: 1
+          - model: loc_moon_base_crater
+            part: "Dust"
+            picture: loc_moon_base_crater
+            parts: [4, 4]
+            signs: "H"
+            each: true
+            at: [0, -0.1, 0]
+            building: true
+          - model: loc_moon_base_rock
+            part: "Rock"
+            signs: "#"
+            each: true
+            yaw_x: 70
+          - kind: picture
+            picture: danger_shadow
+            at: [0, 0.012, 0]
+            size: [0.2, 0.2, 0.2]
+            seen: [-2, 0.05]
+            moves:
+              - value: size
+                by: 0.27
+                when: [-2, 9]
+                rise: 2
+              - value: glow
+                by: 0.55
+                when: [-2, 0.05]
+                rise: 0.12
+                fall: 0.05
+              - value: glow
+                by: 0.45
+                when: [-2, 0.05]
+                rise: 2
+                fall: 0.05
+            of: meteor
+          - model: loc_moon_base_meteor
+            part: "Stone"
+            at: [0, 0.205, 0]
+            seen: [-1.15, 0.1]
+            moves:
+              - value: "y"
+                by: 16
+                when: [-1.15, 0]
+                wave: drop
+              - value: pitch
+                by: 200
+                wave: turn
+              - value: height
+                by: -0.6
+                when: [0, 9]
+                rise: 0.1
+              - value: width
+                by: 0.35
+                when: [0, 9]
+                rise: 0.1
+              - value: "y"
+                by: -0.15
+                when: [0, 9]
+                rise: 0.1
+            of: meteor
+          - kind: flame
+            picture: danger_comet
+            of: meteor
+            at: [0.0, 0.205, 0.0]
+            size: [1.5, 2.25, 1]
+            frames: 8
+            grow: 0.0
+            fade: 0.18
+            seen: [-1.15, 0]
+            round: true
+            moves:
+              - value: "y"
+                by: 16
+                when: [-1.15, 0]
+                wave: drop
+          - kind: sparks
+            picture: danger_smoke
+            of: meteor
+            at: [0.0, 1.555, 0.0]
+            rate: 4
+            life: 0.8
+            up: 1.5
+            out: 0.1
+            gravity: 0.0
+            sizes: [0.18, 0.38]
+            seen: [-1.15, 0]
+            moves:
+              - value: "y"
+                by: 16
+                when: [-1.15, 0]
+                wave: drop
+          - kind: sparks
+            picture: danger_spark
+            of: meteor
+            at: [0.0, 0.905, 0.0]
+            rate: 6
+            life: 0.7
+            up: 2.1
+            out: 0.45
+            gravity: 0.0
+            sizes: [0.18, 0.1]
+            seen: [-1.15, 0]
+            points: true
+            near: 0.7
+            moves:
+              - value: "y"
+                by: 16
+                when: [-1.15, 0]
+                wave: drop
+          - kind: picture
+            picture: loc_moon_base_burst
+            of: meteor
+            at: [0, 0.012, 0]
+            size: [0.3, 0.3, 0.3]
+            seen: [0, 0.75]
+            moves:
+              - value: size
+                by: 0.75
+                when: [0, 99]
+                rise: 0.75
+              - value: glow
+                by: 1
+                when: [0, 0.75]
+                rise: 0.05
+                fall: 0.48750000000000004
+          - kind: puffs
+            picture: danger_puff
+            of: meteor
+            seen: [0, 0.8]
+            at: [0, -0.1, 0]
+            sizes: [0.2, 0.52]
+            count: 11
+            out: 0.95
+            near: 0.5
+            up: 0.3
+            life: 0.8
+          - kind: chunks
+            model: loc_moon_base_meteor
+            part: "Stone"
+            of: meteor
+            at: [0, -0.055, 0]
+            seen: [0.05, 1.65]
+            count: 7
+            out: 0.5
+            up: 1.9
+            life: 0.7
+            radius: 0.36
+            sizes: [0.42, 0.42]
+    - id: clock_tower
+      name: "factory.place.clock_tower"
+      price: 110000000
+      cash: 5500000
+      map: ["........PDDLR.H.....", "..............H.....", "..............H.....", "..............H.....", "HHHHHHHHHHHHHHHHHHHH", "..............H.....", "..............H.....", "..............H.....", "..............H.....", "..............H....."]
+      rooms:
+        - cols: [7, 16]
+          rows: 7
+          cost: 0
+        - cols: [6, 17]
+          rows: 7
+          cost: 42000000
+        - cols: [4, 18]
+          rows: 9
+          cost: 84000000
+        - cols: [0, 19]
+          rows: 10
+          cost: 140000000
+      starter:
+        - station: greens_box
+          config: lettuce
+          at: [8, 2]
+        - station: kitchen_counter
+          at: [9, 2]
+        - station: kitchen_counter
+          at: [10, 2]
+        - station: box_depot
+          at: [12, 2]
+        - station: trash_can
+          at: [13, 2]
+      panel_at: [7, 1]
+      capacity:
+        - value: 12
+          cost: 0
+        - value: 15
+          cost: 21000000
+        - value: 18
+          cost: 47000000
+        - value: 24
+          cost: 84000000
+        - value: 30
+          cost: 140000000
+      trip_s:
+        - value: 30
+          cost: 0
+        - value: 27
+          cost: 10000000
+        - value: 24
+          cost: 27000000
+        - value: 21
+          cost: 48000000
+        - value: 18
+          cost: 88000000
+        - value: 15
+          cost: 140000000
+      stack:
+        - value: 1
+          cost: 0
+        - value: 2
+          cost: 10000000
+        - value: 3
+          cost: 24000000
+        - value: 4
+          cost: 42000000
+        - value: 5
+          cost: 70000000
+      power:
+        - value: 30
+          cost: 0
+        - value: 80
+          cost: 21000000
+        - value: 200
+          cost: 47000000
+        - value: 500
+          cost: 84000000
+      recipes: [chicken_parmigiana, margherita_pizza, gourmet_beef_wellington, artisan_calzone_supreme, pepperoni_pizza]
+      dangers:
+        - id: pendulum_1
+          kind: swing
+          gag: fling
+          along: x
+          tiles:
+            - [0, 4, 19, 4]
+          period_s: 8
+          warn_s: 0
+          length: 0.8
+          sounds:
+            - [sfx_danger_tower_tick, -0.35]
+            - [sfx_danger_tower_tick, 3.65]
+        - id: pendulum_2
+          kind: swing
+          gag: fling
+          along: "y"
+          tiles:
+            - [14, 0, 14, 9]
+          period_s: 8
+          warn_s: 0
+          offset_s: [4, 4, 6, 6]
+          length: 0.8
+          sounds:
+            - [sfx_danger_tower_tick, -0.35]
+            - [sfx_danger_tower_tick, 3.65]
+      look:
+        room: loc_clock_tower
+        no_floor: "~"
+        pieces:
+          - model: loc_clock_tower_groove
+            part: "Groove"
+            of: pendulum_1
+            each: true
+            skip:
+              - [14, 4]
+            building: true
+          - model: loc_clock_tower_groove
+            part: "Groove"
+            of: pendulum_2
+            each: true
+            skip:
+              - [14, 4]
+            yaw: 90
+            building: true
+          - model: loc_clock_tower_groove
+            part: "Cross"
+            tiles:
+              - [14, 4]
+            building: true
+          - kind: edge
+            model: danger_tile
+            of: pendulum_1
+            at: [0, 0.002, 0]
+            glow: 0.25
+            moves:
+              - value: glow
+                by: 0.35
+                when:
+                  - 0
+                  - end: 0
+                rise: 0.2
+                fall: 0.4
+                wave: sine
+                mid: 1
+                hz: 0.25
+            sides: z
+          - kind: edge
+            model: danger_tile
+            of: pendulum_2
+            at: [0, 0.002, 0]
+            glow: 0.25
+            moves:
+              - value: glow
+                by: 0.35
+                when:
+                  - 0
+                  - end: 0
+                rise: 0.2
+                fall: 0.4
+                wave: sine
+                mid: 1
+                hz: 0.25
+            sides: x
+          - model: loc_clock_tower_gear
+            part: "Gear"
+            rooms: [1]
+            anchor: [0, 0]
+            at: [0.65, 1.52, -0.1]
+            yaw: 0.0
+            size: [0.643, 0.643, 0.643]
+            moves:
+              - value: roll
+                by: -20
+                wave: turn
+                idle: true
+          - model: loc_clock_tower_gear
+            part: "Gear"
+            rooms: [1]
+            anchor: [0, 0]
+            at: [-0.1, 1.42, 1.0]
+            yaw: 90.0
+            size: [0.957, 0.957, 0.957]
+            moves:
+              - value: roll
+                by: 20
+                wave: turn
+                idle: true
+          - model: loc_clock_tower_gear
+            part: "Gear"
+            rooms: [1]
+            anchor: [0, 0]
+            at: [10.1, 1.42, 1.0]
+            yaw: -90.0
+            size: [0.957, 0.957, 0.957]
+            moves:
+              - value: roll
+                by: -20
+                wave: turn
+                idle: true
+          - model: loc_clock_tower_gear
+            part: "Gear"
+            rooms: [1]
+            anchor: [0, 0]
+            at: [-0.1, 1.56, 2.9]
+            yaw: 90.0
+            size: [0.643, 0.643, 0.643]
+            moves:
+              - value: roll
+                by: 20
+                wave: turn
+                idle: true
+          - model: loc_clock_tower_gear
+            part: "Gear"
+            rooms: [1]
+            anchor: [0, 0]
+            at: [10.1, 1.56, 2.9]
+            yaw: -90.0
+            size: [0.643, 0.643, 0.643]
+            moves:
+              - value: roll
+                by: -20
+                wave: turn
+                idle: true
+          - model: loc_clock_tower_gear
+            part: "Gear"
+            rooms: [1]
+            anchor: [0, 0]
+            at: [-0.1, 1.42, 6.05]
+            yaw: 90.0
+            size: [0.957, 0.957, 0.957]
+            moves:
+              - value: roll
+                by: 20
+                wave: turn
+                idle: true
+          - model: loc_clock_tower_gear
+            part: "Gear"
+            rooms: [1]
+            anchor: [0, 0]
+            at: [10.1, 1.42, 6.05]
+            yaw: -90.0
+            size: [0.957, 0.957, 0.957]
+            moves:
+              - value: roll
+                by: -20
+                wave: turn
+                idle: true
+          - model: loc_clock_tower_clock_hands
+            part: "Hand_Hour"
+            rooms: [1]
+            anchor: [0, 0]
+            at: [9.05, 1.22, -0.13]
+            size: [0.804, 0.804, 0.804]
+            roll: -52
+          - model: loc_clock_tower_clock_hands
+            part: "Hand_Minute"
+            rooms: [1]
+            anchor: [0, 0]
+            at: [9.05, 1.22, -0.13]
+            size: [0.804, 0.804, 0.804]
+            roll: 60
+            moves:
+              - value: roll
+                by: -3
+                wave: turn
+                idle: true
+          - model: loc_clock_tower_gear
+            part: "Gear"
+            rooms: [2]
+            anchor: [0, 0]
+            at: [1.15, 1.42, -0.1]
+            yaw: 0.0
+            size: [0.957, 0.957, 0.957]
+            moves:
+              - value: roll
+                by: -20
+                wave: turn
+                idle: true
+          - model: loc_clock_tower_gear
+            part: "Gear"
+            rooms: [2]
+            anchor: [0, 0]
+            at: [-0.1, 1.42, 1.0]
+            yaw: 90.0
+            size: [0.957, 0.957, 0.957]
+            moves:
+              - value: roll
+                by: 20
+                wave: turn
+                idle: true
+          - model: loc_clock_tower_gear
+            part: "Gear"
+            rooms: [2]
+            anchor: [0, 0]
+            at: [12.1, 1.42, 1.0]
+            yaw: -90.0
+            size: [0.957, 0.957, 0.957]
+            moves:
+              - value: roll
+                by: -20
+                wave: turn
+                idle: true
+          - model: loc_clock_tower_gear
+            part: "Gear"
+            rooms: [2]
+            anchor: [0, 0]
+            at: [-0.1, 1.56, 2.9]
+            yaw: 90.0
+            size: [0.643, 0.643, 0.643]
+            moves:
+              - value: roll
+                by: 20
+                wave: turn
+                idle: true
+          - model: loc_clock_tower_gear
+            part: "Gear"
+            rooms: [2]
+            anchor: [0, 0]
+            at: [12.1, 1.56, 2.9]
+            yaw: -90.0
+            size: [0.643, 0.643, 0.643]
+            moves:
+              - value: roll
+                by: -20
+                wave: turn
+                idle: true
+          - model: loc_clock_tower_gear
+            part: "Gear"
+            rooms: [2]
+            anchor: [0, 0]
+            at: [-0.1, 1.42, 6.05]
+            yaw: 90.0
+            size: [0.957, 0.957, 0.957]
+            moves:
+              - value: roll
+                by: 20
+                wave: turn
+                idle: true
+          - model: loc_clock_tower_gear
+            part: "Gear"
+            rooms: [2]
+            anchor: [0, 0]
+            at: [12.1, 1.42, 6.05]
+            yaw: -90.0
+            size: [0.957, 0.957, 0.957]
+            moves:
+              - value: roll
+                by: -20
+                wave: turn
+                idle: true
+          - model: loc_clock_tower_clock_hands
+            part: "Hand_Hour"
+            rooms: [2]
+            anchor: [0, 0]
+            at: [10.55, 1.22, -0.13]
+            size: [1.0, 1.0, 1.0]
+            roll: -52
+          - model: loc_clock_tower_clock_hands
+            part: "Hand_Minute"
+            rooms: [2]
+            anchor: [0, 0]
+            at: [10.55, 1.22, -0.13]
+            size: [1.0, 1.0, 1.0]
+            roll: 60
+            moves:
+              - value: roll
+                by: -3
+                wave: turn
+                idle: true
+          - model: loc_clock_tower_gear
+            part: "Gear"
+            rooms: [3]
+            anchor: [0, 0]
+            at: [12.1, 1.42, -0.1]
+            yaw: 0.0
+            size: [0.957, 0.957, 0.957]
+            moves:
+              - value: roll
+                by: -20
+                wave: turn
+                idle: true
+          - model: loc_clock_tower_gear
+            part: "Gear"
+            rooms: [3]
+            anchor: [0, 0]
+            at: [14.0, 1.56, -0.1]
+            yaw: 0.0
+            size: [0.643, 0.643, 0.643]
+            moves:
+              - value: roll
+                by: 20
+                wave: turn
+                idle: true
+          - model: loc_clock_tower_gear
+            part: "Gear"
+            rooms: [3]
+            anchor: [0, 0]
+            at: [-0.1, 1.42, 1.0]
+            yaw: 90.0
+            size: [0.957, 0.957, 0.957]
+            moves:
+              - value: roll
+                by: -20
+                wave: turn
+                idle: true
+          - model: loc_clock_tower_gear
+            part: "Gear"
+            rooms: [3]
+            anchor: [0, 0]
+            at: [15.1, 1.42, 1.0]
+            yaw: -90.0
+            size: [0.957, 0.957, 0.957]
+            moves:
+              - value: roll
+                by: 20
+                wave: turn
+                idle: true
+          - model: loc_clock_tower_gear
+            part: "Gear"
+            rooms: [3]
+            anchor: [0, 0]
+            at: [-0.1, 1.56, 2.9]
+            yaw: 90.0
+            size: [0.643, 0.643, 0.643]
+            moves:
+              - value: roll
+                by: -20
+                wave: turn
+                idle: true
+          - model: loc_clock_tower_gear
+            part: "Gear"
+            rooms: [3]
+            anchor: [0, 0]
+            at: [15.1, 1.56, 2.9]
+            yaw: -90.0
+            size: [0.643, 0.643, 0.643]
+            moves:
+              - value: roll
+                by: 20
+                wave: turn
+                idle: true
+          - model: loc_clock_tower_gear
+            part: "Gear"
+            rooms: [3]
+            anchor: [0, 0]
+            at: [-0.1, 1.42, 6.1]
+            yaw: 90.0
+            size: [0.957, 0.957, 0.957]
+            moves:
+              - value: roll
+                by: -20
+                wave: turn
+                idle: true
+          - model: loc_clock_tower_gear
+            part: "Gear"
+            rooms: [3]
+            anchor: [0, 0]
+            at: [15.1, 1.42, 6.1]
+            yaw: -90.0
+            size: [0.957, 0.957, 0.957]
+            moves:
+              - value: roll
+                by: 20
+                wave: turn
+                idle: true
+          - model: loc_clock_tower_gear
+            part: "Gear"
+            rooms: [3]
+            anchor: [0, 0]
+            at: [-0.1, 1.56, 8.0]
+            yaw: 90.0
+            size: [0.643, 0.643, 0.643]
+            moves:
+              - value: roll
+                by: -20
+                wave: turn
+                idle: true
+          - model: loc_clock_tower_gear
+            part: "Gear"
+            rooms: [3]
+            anchor: [0, 0]
+            at: [15.1, 1.56, 8.0]
+            yaw: -90.0
+            size: [0.643, 0.643, 0.643]
+            moves:
+              - value: roll
+                by: 20
+                wave: turn
+                idle: true
+          - model: loc_clock_tower_clock_hands
+            part: "Hand_Hour"
+            rooms: [3]
+            anchor: [0, 0]
+            at: [2.15, 1.22, -0.13]
+            size: [1.0, 1.0, 1.0]
+            roll: -52
+          - model: loc_clock_tower_clock_hands
+            part: "Hand_Minute"
+            rooms: [3]
+            anchor: [0, 0]
+            at: [2.15, 1.22, -0.13]
+            size: [1.0, 1.0, 1.0]
+            roll: 60
+            moves:
+              - value: roll
+                by: -3
+                wave: turn
+                idle: true
+          - model: loc_clock_tower_gear
+            part: "Gear"
+            rooms: [4]
+            anchor: [0, 0]
+            at: [16.35, 1.42, -0.1]
+            yaw: 0.0
+            size: [0.957, 0.957, 0.957]
+            moves:
+              - value: roll
+                by: -20
+                wave: turn
+                idle: true
+          - model: loc_clock_tower_gear
+            part: "Gear"
+            rooms: [4]
+            anchor: [0, 0]
+            at: [18.75, 1.56, -0.1]
+            yaw: 0.0
+            size: [0.643, 0.643, 0.643]
+            moves:
+              - value: roll
+                by: 20
+                wave: turn
+                idle: true
+          - model: loc_clock_tower_gear
+            part: "Gear"
+            rooms: [4]
+            anchor: [0, 0]
+            at: [-0.1, 1.42, 1.0]
+            yaw: 90.0
+            size: [0.957, 0.957, 0.957]
+            moves:
+              - value: roll
+                by: -20
+                wave: turn
+                idle: true
+          - model: loc_clock_tower_gear
+            part: "Gear"
+            rooms: [4]
+            anchor: [0, 0]
+            at: [20.1, 1.42, 1.0]
+            yaw: -90.0
+            size: [0.957, 0.957, 0.957]
+            moves:
+              - value: roll
+                by: 20
+                wave: turn
+                idle: true
+          - model: loc_clock_tower_gear
+            part: "Gear"
+            rooms: [4]
+            anchor: [0, 0]
+            at: [-0.1, 1.56, 2.9]
+            yaw: 90.0
+            size: [0.643, 0.643, 0.643]
+            moves:
+              - value: roll
+                by: -20
+                wave: turn
+                idle: true
+          - model: loc_clock_tower_gear
+            part: "Gear"
+            rooms: [4]
+            anchor: [0, 0]
+            at: [20.1, 1.56, 2.9]
+            yaw: -90.0
+            size: [0.643, 0.643, 0.643]
+            moves:
+              - value: roll
+                by: 20
+                wave: turn
+                idle: true
+          - model: loc_clock_tower_gear
+            part: "Gear"
+            rooms: [4]
+            anchor: [0, 0]
+            at: [-0.1, 1.42, 6.35]
+            yaw: 90.0
+            size: [0.957, 0.957, 0.957]
+            moves:
+              - value: roll
+                by: -20
+                wave: turn
+                idle: true
+          - model: loc_clock_tower_gear
+            part: "Gear"
+            rooms: [4]
+            anchor: [0, 0]
+            at: [20.1, 1.42, 6.35]
+            yaw: -90.0
+            size: [0.957, 0.957, 0.957]
+            moves:
+              - value: roll
+                by: 20
+                wave: turn
+                idle: true
+          - model: loc_clock_tower_gear
+            part: "Gear"
+            rooms: [4]
+            anchor: [0, 0]
+            at: [-0.1, 1.56, 8.75]
+            yaw: 90.0
+            size: [0.643, 0.643, 0.643]
+            moves:
+              - value: roll
+                by: -20
+                wave: turn
+                idle: true
+          - model: loc_clock_tower_gear
+            part: "Gear"
+            rooms: [4]
+            anchor: [0, 0]
+            at: [20.1, 1.56, 8.75]
+            yaw: -90.0
+            size: [0.643, 0.643, 0.643]
+            moves:
+              - value: roll
+                by: 20
+                wave: turn
+                idle: true
+          - model: loc_clock_tower_clock_hands
+            part: "Hand_Hour"
+            rooms: [4]
+            anchor: [0, 0]
+            at: [4.15, 1.22, -0.13]
+            size: [1.0, 1.0, 1.0]
+            roll: -52
+          - model: loc_clock_tower_clock_hands
+            part: "Hand_Minute"
+            rooms: [4]
+            anchor: [0, 0]
+            at: [4.15, 1.22, -0.13]
+            size: [1.0, 1.0, 1.0]
+            roll: 60
+            moves:
+              - value: roll
+                by: -3
+                wave: turn
+                idle: true
+          - model: loc_clock_tower_pendulum
+            part: "Bob"
+            of: pendulum_1
+            ride: swing
+            swing_up: 0.3
+            swing_short: 0.45
+            at: [0, 0.75, 0]
+            group: pendulum
+          - model: loc_clock_tower_pendulum
+            part: "Rod"
+            of: pendulum_1
+            ride: swing
+            swing_up: 0.3
+            swing_short: 0.45
+            at: [0, 0.75, 0]
+            group: pendulum
+          - model: loc_clock_tower_pendulum
+            part: "Bob"
+            of: pendulum_2
+            ride: swing
+            swing_up: 0.3
+            swing_short: 0.45
+            at: [0, 0.75, 0]
+            group: pendulum
+          - model: loc_clock_tower_pendulum
+            part: "Rod"
+            of: pendulum_2
+            ride: swing
+            swing_up: 0.3
+            swing_short: 0.45
+            at: [0, 0.75, 0]
+            group: pendulum
+  dock:
+    dock: loading_dock
+    lever: dispatch_lever
+    pad: parcel_pad
+    panel: electric_panel
+    panel_at: [0, 4]
+    depart_s: 3.2
+    arrive_s: 4.4
+    overtime_wait_s: 6
+    parcel_min_cartons: 6
+    capacity:
+      - value: 12
+        cost: 0
+      - value: 15
+        cost: 100000
+      - value: 18
+        cost: 300000
+      - value: 24
+        cost: 900000
+      - value: 30
+        cost: 2500000
+    trip_s:
+      - value: 30
+        cost: 0
+      - value: 27
+        cost: 50000
+      - value: 24
+        cost: 250000
+      - value: 21
+        cost: 500000
+      - value: 18
+        cost: 1400000
+      - value: 15
+        cost: 2800000
+    auto_from: 5
+    stack:
+      - value: 1
+        cost: 0
+      - value: 2
+        cost: 50000
+      - value: 3
+        cost: 200000
+      - value: 4
+        cost: 600000
+      - value: 5
+        cost: 1500000
+  power:
+    fade_s: 1.5
+    near_pct: 85
+    capacity:
+      - value: 18
+        cost: 0
+      - value: 40
+        cost: 45000
+      - value: 80
+        cost: 180000
+      - value: 160
+        cost: 500000
+      - value: 500
+        cost: 1200000
+    use:
+      belt: 1
+      robot_hand: 3
+      machine: 4
+      level: 1
+  market:
+    min_pct: 65
+    max_pct: 145
+    step_pct: 15
+    drift_pct: 10
+    glut_share_pct: 50
+    supplier_up_pct: 10
+    supplier_hot_pct: 20
+    supplier_hot_at_pct: 130
+    supplier_down_pct: 10
+  boxes:
+    open_s: 1.2
+    rarities:
+      - tier: common
+        weight: 80
+        tile_pct: 1
+        tile_cap: 5000
+        model: "models/appliances/a708_parcel_common.glb"
+      - tier: rare
+        weight: 17
+        tile_pct: 25
+        tile_cap: 15000
+        model: "models/appliances/a709_parcel_rare.glb"
+      - tier: legendary
+        weight: 3
+        tile_pct: 50
+        tile_cap: 30000
+        model: "models/appliances/a710_parcel_legendary.glb"
+    effects:
+      - kind: gold_seal
+        model: "models/appliances/a716_prize_gold_seal.glb"
+        amount: [5, 15, 30]
+        uses: 12
+      - kind: quick_wrap
+        model: "models/appliances/a717_prize_quick_wrap.glb"
+        amount: [25, 25, 25]
+        seconds: [30, 60, 120]
+      - kind: hot_streak
+        model: "models/appliances/a718_prize_hot_streak.glb"
+        amount: [10, 20, 40]
+      - kind: overtime
+        model: "models/appliances/a719_prize_overtime.glb"
+        amount: [1, 2, 3]
+        uses: 1
+      - kind: license_rebate
+        model: "models/appliances/a720_prize_license_rebate.glb"
+        amount: [10, 20, 35]
+        uses: 1
+  orders:
+    board: 3
+    offer_days: 2
+    away_days: 3
+    min_cartons: 2
+    new_recipe_pct: 35
+    bonus_pct: 50
+    bonus_new_pct: 75
+    parcel_every: 5
+    parcel: rare
+    slots: [1, 1, 2, 2, 3]
+    stages:
+      - recipes: 2
+        kinds: [1, 2]
+        share_pct: [40, 60]
+        days: [2, 2]
+      - recipes: 4
+        kinds: [2, 3]
+        share_pct: [60, 90]
+        days: [3, 3]
+      - recipes: 10
+        kinds: [3, 4]
+        share_pct: [80, 120]
+        days: [3, 4]
+    customers:
+      - id: school
+        name: "factory.customer_school"
+        species: bunny
+        clothes: sailor_top
+        hat: boater
+        dishes: [garden_salad, side_salad, coleslaw, fruit_bowl, iced_peach_tea, orange_soda, iced_lemon_tea, vanilla_soft_serve, strawberry_soft_serve, corn_on_the_cob, grilled_cheese, garlic_knots, potato_wedges, mashed_potato_side, mozzarella_sticks, fried_chicken, chicken_quesadilla, frosted_cupcake, pancakes, tomato_soup, spaghetti_bolognese, fettuccine_alfredo, chow_mein, sausage_and_mash, mac_and_cheese, chicken_nuggets_platter, margherita_pizza, classic_omelette, teriyaki_chicken_bowl, shepherds_pie, multi_tier_bento_box, fish_and_chips]
+      - id: cinema
+        name: "factory.customer_cinema"
+        species: koala
+        clothes: striped_shirt
+        hat: visor
+        dishes: [garden_salad, espresso_coffee, fountain_soda, lime_soda, orange_soda, iced_raspberry_tea, nacho_basket, vanilla_soft_serve, chocolate_soft_serve, classic_cheeseburger, corn_on_the_cob, hot_dog, crispy_fries, mozzarella_sticks, onion_rings, loaded_nachos, frosted_cupcake, beef_tacos, chicken_nuggets_platter, margherita_pizza, pepperoni_pizza, artisan_calzone_supreme, triple_stack_burger_platter, club_sandwich]
+      - id: hotel
+        name: "factory.customer_hotel"
+        species: lion
+        clothes: tuxedo_jacket
+        hat: top_hat
+        dishes: [garden_salad, espresso_coffee, iced_peach_tea, iced_lemon_tea, iced_raspberry_tea, fruit_bowl, side_salad, plain_sponge_cake, classic_cheeseburger, pancakes, belgian_waffles, eggs_benedict, classic_omelette, tomato_soup, pork_chop, fettuccine_alfredo, beef_stir_fry, clam_chowder, ramen_bowl, club_sandwich, baked_salmon, steak_and_fries, beef_stew, chicken_parmigiana, french_onion_soup, master_charcuterie_board, ultimate_breakfast_feast, supreme_seafood_tower, peking_duck_banquet, lobster_thermidor_feast, gourmet_beef_wellington, gourmet_bacon_burger, grand_dim_sum_platter]
+      - id: football
+        name: "factory.customer_football"
+        species: dog
+        clothes: varsity_jacket
+        hat: cap
+        dishes: [garden_salad, fountain_soda, lime_soda, orange_soda, iced_lemon_tea, nacho_basket, coleslaw, classic_cheeseburger, hot_dog, beef_burrito, crispy_fries, potato_wedges, onion_rings, fried_chicken, chicken_quesadilla, loaded_nachos, beef_tacos, pulled_pork_sandwich, fish_taco_platter, meatball_sub, sausage_and_mash, shepherds_pie, steak_and_fries, teriyaki_chicken_bowl, gourmet_bacon_burger, triple_stack_burger_platter, full_smoked_bbq_ribs, pepperoni_pizza, fish_and_chips]
+      - id: wedding
+        name: "factory.customer_wedding"
+        species: unicorn
+        clothes: bistro_vest
+        hat: flower_crown
+        more_days: 1
+        dishes: [garden_salad, espresso_coffee, fountain_soda, iced_peach_tea, iced_raspberry_tea, fruit_bowl, side_salad, vanilla_soft_serve, strawberry_soft_serve, chocolate_soft_serve, plain_sponge_cake, frosted_cupcake, garlic_knots, belgian_waffles, baked_salmon, chicken_parmigiana, master_charcuterie_board, supreme_seafood_tower, peking_duck_banquet, royal_wedding_cake, seafood_paella_fiesta, lobster_thermidor_feast, grand_lasagna_bolognese, gourmet_beef_wellington, roasted_turkey_banquet, grand_dim_sum_platter]
+  goals:
+    list:
+      - kind: cartons
+        count: 3
+        reward: 10000
+      - kind: recipes
+        count: 1
+        reward: 2500
+      - kind: cartons
+        count: 12
+        reward: 5000
+      - kind: recipes
+        count: 3
+        reward: 10000
+      - kind: levels
+        count: 1
+        reward: 10000
+      - kind: profit
+        count: 100000
+        reward: 25000
+      - kind: room
+        count: 1
+        reward: 30000
+      - kind: cartons
+        count: 60
+        reward: 40000
+      - kind: recipes
+        count: 8
+        reward: 60000
+      - kind: profit
+        count: 500000
+        reward: 100000
+    repeat:
+      - kind: cartons
+        count: 100
+        more: 20
+        reward: 50000
+        reward_pct: 10
+      - kind: levels
+        count: 3
+        more: 1
+        reward: 50000
+        reward_pct: 10
+      - kind: profit
+        count: 600000
+        best_pct: 105
+        reward: 50000
+        reward_pct: 15
+  awards:
+    hands_s: 10
+    window_s: 60
+    belts: 50
+    steps: 4
+    day_portions: 5
+    buy_at_pct: 85
+    sell_at_pct: 115
+  xp:
+    first: 40
+    milestones: [5, 25, 100, 500, 2000]
+    milestone: 25
+    repeat_batches: 20
+    repeat: 6
+  products:
+    - dish: garden_salad
+      price: 500
+      license: 0
+      permanent: true
+    - dish: espresso_coffee
+      price: 750
+      license: 1000
+    - dish: fountain_soda
+      price: 800
+      license: 2000
+    - dish: lime_soda
+      price: 875
+      license: 3500
+    - dish: iced_peach_tea
+      price: 950
+      license: 5000
+    - dish: orange_soda
+      price: 1000
+      license: 6500
+    - dish: iced_lemon_tea
+      price: 1050
+      license: 8000
+    - dish: iced_raspberry_tea
+      price: 1125
+      license: 10000
+    - dish: nacho_basket
+      price: 1175
+      license: 12500
+    - dish: fruit_bowl
+      price: 700
+      license: 12500
+    - dish: coleslaw
+      price: 875
+      license: 12500
+    - dish: side_salad
+      price: 1075
+      license: 12500
+    - dish: vanilla_soft_serve
+      price: 1575
+      license: 15000
+    - dish: chocolate_soft_serve
+      price: 1600
+      license: 17500
+    - dish: classic_cheeseburger
+      price: 6800
+      license: 17500
+    - dish: corn_on_the_cob
+      price: 2725
+      license: 27500
+    - dish: strawberry_soft_serve
+      price: 1625
+      license: 20000
+    - dish: plain_sponge_cake
+      price: 2400
+      license: 30000
+      slices: true
+    - dish: grilled_cheese
+      price: 6175
+      license: 27500
+    - dish: garlic_knots
+      price: 2075
+      license: 27500
+    - dish: hot_dog
+      price: 6800
+      license: 27500
+    - dish: beef_burrito
+      price: 8800
+      license: 30000
+    - dish: crispy_fries
+      price: 3400
+      license: 30000
+    - dish: potato_wedges
+      price: 3400
+      license: 30000
+    - dish: mashed_potato_side
+      price: 2800
+      license: 32500
+    - dish: mozzarella_sticks
+      price: 3600
+      license: 32500
+    - dish: onion_rings
+      price: 3600
+      license: 32500
+    - dish: fried_chicken
+      price: 4400
+      license: 100000
+    - dish: pancakes
+      price: 6800
+      license: 103000
+    - dish: ultimate_breakfast_feast
+      price: 2080
+      license: 106000
+      account: true
+    - dish: classic_omelette
+      price: 8800
+      license: 150000
+    - dish: pork_chop
+      price: 8800
+      license: 167500
+    - dish: frosted_cupcake
+      price: 6800
+      license: 175000
+    - dish: chicken_quesadilla
+      price: 9800
+      license: 230000
+    - dish: royal_wedding_cake
+      price: 2400
+      license: 300000
+      account: true
+      slices: true
+    - dish: eggs_benedict
+      price: 10400
+      license: 390000
+    - dish: belgian_waffles
+      price: 8800
+      license: 402000
+    - dish: tomato_soup
+      price: 8800
+      license: 520000
+    - dish: fettuccine_alfredo
+      price: 8800
+      license: 536000
+    - dish: grand_lasagna_bolognese
+      price: 6000
+      license: 680000
+      account: true
+    - dish: spaghetti_bolognese
+      price: 12300
+      license: 712500
+    - dish: mac_and_cheese
+      price: 8750
+      license: 890000
+    - dish: loaded_nachos
+      price: 9590
+      license: 917000
+    - dish: pulled_pork_sandwich
+      price: 11400
+      license: 1170000
+    - dish: master_charcuterie_board
+      price: 2350
+      license: 1210000
+      account: true
+    - dish: meatball_sub
+      price: 14900
+      license: 1250000
+    - dish: club_sandwich
+      price: 20800
+      license: 1450000
+    - dish: fish_taco_platter
+      price: 16400
+      license: 1760000
+    - dish: clam_chowder
+      price: 22000
+      license: 2130000
+    - dish: supreme_seafood_tower
+      price: 5000
+      license: 2570000
+      account: true
+    - dish: seafood_paella_fiesta
+      price: 11100
+      license: 3110000
+      account: true
+    - dish: baked_salmon
+      price: 29400
+      license: 3770000
+    - dish: sausage_and_mash
+      price: 34500
+      license: 4560000
+    - dish: shepherds_pie
+      price: 24600
+      license: 5510000
+    - dish: roasted_turkey_banquet
+      price: 6850
+      license: 6670000
+      account: true
+    - dish: beef_stew
+      price: 28400
+      license: 8070000
+    - dish: french_onion_soup
+      price: 67300
+      license: 9770000
+    - dish: beef_tacos
+      price: 26200
+      license: 11330000
+    - dish: beef_stir_fry
+      price: 43500
+      license: 11820000
+    - dish: peking_duck_banquet
+      price: 13200
+      license: 12880000
+      account: true
+    - dish: full_smoked_bbq_ribs
+      price: 28300
+      license: 14300000
+      account: true
+    - dish: steak_and_fries
+      price: 63300
+      license: 17310000
+    - dish: chow_mein
+      price: 64600
+      license: 17800000
+    - dish: ramen_bowl
+      price: 88500
+      license: 18300000
+    - dish: multi_tier_bento_box
+      price: 30200
+      license: 18800000
+      account: true
+    - dish: lobster_thermidor_feast
+      price: 59800
+      license: 19500000
+      account: true
+    - dish: teriyaki_chicken_bowl
+      price: 158000
+      license: 24420000
+    - dish: chicken_nuggets_platter
+      price: 85100
+      license: 25880000
+    - dish: fish_and_chips
+      price: 241000
+      license: 30260000
+    - dish: triple_stack_burger_platter
+      price: 55500
+      license: 31200000
+      account: true
+    - dish: grand_dim_sum_platter
+      price: 49500
+      license: 32100000
+      account: true
+    - dish: gourmet_bacon_burger
+      price: 243000
+      license: 38000000
+    - dish: chicken_parmigiana
+      price: 237000
+      license: 39100000
+    - dish: margherita_pizza
+      price: 116000
+      license: 44250000
+    - dish: gourmet_beef_wellington
+      price: 154000
+      license: 48980000
+      account: true
+    - dish: artisan_calzone_supreme
+      price: 151000
+      license: 53790000
+      account: true
+    - dish: pepperoni_pizza
+      price: 212000
+      license: 95000000
+  equipment:
+    - station: stove
+      price: 15000
+    - station: oven
+      price: 15000
+    - station: griddle
+      price: 15000
+    - station: fryer
+      price: 15000
+    - station: mixer
+      price: 15000
+    - station: blender
+      price: 15000
+    - station: cutlery_station
+      price: 10000
+    - station: pantry
+      price: 10000
+      tier_costs: [0, 5000, 7500, 10000, 15000, 20000, 30000, 0, 45000, 60000]
+    - station: box_depot
+      price: 5000
+    - station: kitchen_counter
+      price: 5000
+    - station: trash_can
+      price: 2500
+    - station: toaster
+      price: 10000
+    - station: press_unit
+      price: 10000
+    - station: bacon_press
+      price: 10000
+    - station: sauce_station
+      price: 10000
+    - station: frosting_station
+      price: 10000
+    - station: decor_table
+      price: 10000
+    - station: garlic_knot_warmer
+      price: 10000
+    - station: soft_serve_dispenser
+      price: 10000
+      configs: [vanilla, chocolate, strawberry]
+    - station: espresso_brewer
+      price: 10000
+    - station: soda_fountain
+      price: 10000
+      configs: [cola, lime, orange]
+    - station: tea_dispenser
+      price: 10000
+      configs: [peach, lemon, raspberry]
+    - station: chip_warmer
+      price: 10000
+    - station: side_dispenser
+      price: 20000
+    - station: onion_ring_dispenser
+      price: 20000
+    - station: garlic_knot_dispenser
+      price: 20000
+    - station: salad_basket_dispenser
+      price: 20000
+    - station: potato_basket_dispenser
+      price: 20000
+    - station: coleslaw_dispenser
+      price: 20000
+    - station: mozzarella_stick_dispenser
+      price: 20000
+    - station: vanilla_cone_dispenser
+      price: 20000
+    - station: chocolate_cone_dispenser
+      price: 20000
+    - station: strawberry_cone_dispenser
+      price: 20000
+    - station: wedge_basket_dispenser
+      price: 20000
+    - station: conveyor
+      price: 10000
+    - station: split_conveyor
+      price: 20000
+    - station: combine_conveyor
+      price: 20000
+    - station: dish_assembler
+      price: 50000
+    - station: splitter
+      price: 30000
+    - station: robot_hand
+      price: 50000
+    - station: patty_crate
+      price: 5000
+      configs: [patty_raw]
+    - station: ground_meat_bin
+      price: 5000
+      configs: [ground_beef]
+    - station: poultry_crate
+      price: 5000
+      configs: [chicken_raw]
+    - station: turkey_breast_crate
+      price: 5000
+      configs: [turkey_breast]
+    - station: whole_turkey_crate
+      price: 5000
+      configs: [turkey_whole]
+    - station: duck_crate
+      price: 5000
+      configs: [duck_whole]
+    - station: pork_rib_rack
+      price: 5000
+      configs: [pork_chop_raw]
+    - station: rib_tray
+      price: 5000
+      configs: [ribs_raw]
+    - station: bacon_tray
+      price: 5000
+      configs: [bacon_raw]
+    - station: ham_board
+      price: 5000
+      configs: [ham]
+    - station: pork_shoulder_tray
+      price: 5000
+      configs: [pork_shoulder]
+    - station: sausage_bin
+      price: 5000
+      configs: [sausage_raw]
+    - station: meatball_bin
+      price: 5000
+      configs: [meatball_raw]
+    - station: pepperoni_bin
+      price: 5000
+      configs: [pepperoni_stick]
+    - station: steak_roast_box
+      price: 5000
+      configs: [steak_raw]
+    - station: beef_strip_box
+      price: 5000
+      configs: [beef_strips]
+    - station: tenderloin_box
+      price: 5000
+      configs: [tenderloin]
+    - station: seafood_bin
+      price: 5000
+      configs: [shrimp]
+    - station: lobster_tank
+      price: 5000
+      configs: [lobster]
+    - station: mussel_bin
+      price: 5000
+      configs: [mussels]
+    - station: clam_bin
+      price: 5000
+      configs: [clams]
+    - station: oyster_bin
+      price: 5000
+      configs: [oysters]
+    - station: crab_leg_bin
+      price: 5000
+      configs: [crab_legs]
+    - station: salmon_counter
+      price: 5000
+      configs: [salmon_fillet]
+    - station: fresh_fish_depot
+      price: 5000
+      configs: [white_fish]
+    - station: flour_sack
+      price: 5000
+      configs: [flour]
+    - station: bun_depot
+      price: 5000
+      configs: [bun]
+    - station: hoagie_roll_depot
+      price: 5000
+      configs: [hoagie_roll]
+    - station: bread_sacks
+      price: 5000
+      configs: [bread_slice]
+    - station: english_muffin_basket
+      price: 5000
+      configs: [english_muffin]
+    - station: tortilla_box
+      price: 5000
+      configs: [tortilla]
+    - station: rice_noodle_sack
+      price: 5000
+      configs: [rice]
+    - station: noodle_crate
+      price: 5000
+      configs: [noodles]
+    - station: pasta_bin
+      price: 5000
+      configs: [spaghetti_raw]
+    - station: macaroni_bin
+      price: 5000
+      configs: [macaroni_raw]
+    - station: fettuccine_bin
+      price: 5000
+      configs: [fettuccine_raw]
+    - station: tomato_crate
+      price: 5000
+      configs: [tomato]
+    - station: greens_box
+      price: 5000
+      configs: [lettuce]
+    - station: cabbage_box
+      price: 5000
+      configs: [cabbage]
+    - station: spinach_box
+      price: 5000
+      configs: [spinach]
+    - station: potato_sack
+      price: 5000
+      configs: [potato]
+    - station: onion_basket
+      price: 5000
+      configs: [onion]
+    - station: onion_carrot_basket
+      price: 5000
+      configs: [carrot]
+    - station: jalapeno_crate
+      price: 5000
+      configs: [jalapeno]
+    - station: kernel_corn_crate
+      price: 5000
+      configs: [corn]
+    - station: veggie_pepper_bin
+      price: 5000
+      configs: [mushroom]
+    - station: broccoli_crate
+      price: 5000
+      configs: [broccoli]
+    - station: pickle_barrel
+      price: 5000
+      configs: [pickles]
+    - station: corn_crate
+      price: 5000
+      configs: [corn_cob]
+    - station: lemon_basket
+      price: 5000
+      configs: [lemon]
+    - station: fruit_basket
+      price: 5000
+      configs: [berries]
+    - station: melon_crate
+      price: 5000
+      configs: [melon]
+    - station: cranberry_basket
+      price: 5000
+      configs: [cranberries]
+    - station: lime_basket
+      price: 5000
+      configs: [lime]
+    - station: cheddar_block_rack
+      price: 5000
+      configs: [cheddar]
+    - station: cheese_rack
+      price: 5000
+      configs: [cheddar_sliced]
+    - station: mozzarella_tub
+      price: 5000
+      configs: [mozzarella]
+    - station: parmesan_shelf
+      price: 5000
+      configs: [parmesan]
+    - station: egg_butter_station
+      price: 5000
+      configs: [egg]
+    - station: mustard_shelf
+      price: 5000
+      configs: [mustard]
+    - station: ketchup_shelf
+      price: 5000
+      configs: [ketchup]
+    - station: cocktail_sauce_shelf
+      price: 5000
+      configs: [cocktail_sauce]
+    - station: bbq_sauce_shelf
+      price: 5000
+      configs: [bbq_sauce]
+    - station: soy_sauce_shelf
+      price: 5000
+      configs: [soy_sauce]
+    - station: condiment_rack
+      price: 5000
+      configs: [marinara]
+    - station: teriyaki_shelf
+      price: 5000
+      configs: [teriyaki_sauce]
+    - station: hollandaise_pot
+      price: 5000
+      configs: [hollandaise]
+    - station: gravy_pot
+      price: 5000
+      configs: [gravy]
+    - station: spice_rub_pot
+      price: 5000
+      configs: [spice_rub]
+    - station: syrup_shelf
+      price: 5000
+      configs: [syrup]
+    - station: cream_jug_stand
+      price: 5000
+      configs: [cream]
+    - station: broth_cream_jugs
+      price: 5000
+      configs: [broth]
+    - station: cake_batter_tub
+      price: 5000
+      configs: [cake_batter]
+    - station: cupcake_batter_tub
+      price: 5000
+      configs: [cupcake_batter]
+    - station: pancake_batter_tub
+      price: 5000
+      configs: [pancake_batter]
+    - station: batter_tub
+      price: 5000
+      configs: [fry_batter]
+    - station: food_launcher
+      price: 15000
+starting_loadout:
+  always:
+    - station: front_door
+      count: 1
+    - station: trash_can
+      count: 1
+    - station: kitchen_counter
+      count: 5
+  starter_dish_required_stations: true
+  takeaway:
+    - station: service_counter
+      count: 1
+  dine_in:
+    - station: service_counter
+      count: 1
+    - station: dining_table
+      count: 2
+    - station: plate_depot
+      count: 1
+    - station: sink
+      count: 1
+  coop_extra_per_player:
+    - station: kitchen_counter
+      count: 1
+additional_pool_by_starter:
+  classic_cheeseburger: [beef_burrito, steak_and_fries, teriyaki_chicken_bowl, pork_chop, sausage_and_mash, fish_taco_platter, gourmet_bacon_burger]
+  tomato_soup: [teriyaki_chicken_bowl, beef_stew, shepherds_pie, chow_mein, french_onion_soup, clam_chowder, eggs_benedict, sausage_and_mash, fettuccine_alfredo]
+  spaghetti_bolognese: [beef_burrito, steak_and_fries, teriyaki_chicken_bowl, pork_chop, beef_stew, shepherds_pie, chow_mein, french_onion_soup, clam_chowder, eggs_benedict, sausage_and_mash, fettuccine_alfredo, fish_taco_platter, gourmet_bacon_burger]
+  plain_sponge_cake: [chicken_parmigiana, pork_chop, shepherds_pie, loaded_nachos, french_onion_soup, pulled_pork_sandwich, pepperoni_pizza, frosted_cupcake]
+  margherita_pizza: [chicken_parmigiana, steak_and_fries, teriyaki_chicken_bowl, chicken_nuggets_platter, pork_chop, beef_stew, shepherds_pie, chow_mein, loaded_nachos, french_onion_soup, clam_chowder, eggs_benedict, fettuccine_alfredo, pulled_pork_sandwich, fish_taco_platter, pepperoni_pizza, frosted_cupcake, gourmet_bacon_burger]
+  grilled_cheese: [beef_burrito, steak_and_fries, teriyaki_chicken_bowl, pork_chop, sausage_and_mash, fish_taco_platter, gourmet_bacon_burger]
+  hot_dog: [beef_burrito, steak_and_fries, teriyaki_chicken_bowl, pork_chop, sausage_and_mash, fish_taco_platter, gourmet_bacon_burger]
+  baked_salmon: [chicken_parmigiana, steak_and_fries, teriyaki_chicken_bowl, chicken_nuggets_platter, pork_chop, beef_stew, shepherds_pie, chow_mein, loaded_nachos, french_onion_soup, clam_chowder, eggs_benedict, pulled_pork_sandwich, fish_taco_platter, pepperoni_pizza, frosted_cupcake, gourmet_bacon_burger]
+  pancakes: [beef_burrito, steak_and_fries, teriyaki_chicken_bowl, pork_chop, sausage_and_mash, fettuccine_alfredo, fish_taco_platter, pepperoni_pizza, gourmet_bacon_burger]
+  fried_chicken: [chicken_parmigiana, steak_and_fries, chicken_nuggets_platter]
+  beef_tacos: [beef_burrito, steak_and_fries, teriyaki_chicken_bowl, chicken_nuggets_platter, pork_chop, beef_stew, chow_mein, french_onion_soup, clam_chowder, eggs_benedict, sausage_and_mash, fish_taco_platter, pepperoni_pizza, gourmet_bacon_burger]
+  fish_and_chips: [chicken_parmigiana, steak_and_fries, teriyaki_chicken_bowl, chicken_nuggets_platter, beef_stew, chow_mein, french_onion_soup, clam_chowder, eggs_benedict, fish_taco_platter, pepperoni_pizza, gourmet_bacon_burger]
+  mac_and_cheese: [chicken_parmigiana, teriyaki_chicken_bowl, pork_chop, beef_stew, shepherds_pie, chow_mein, loaded_nachos, french_onion_soup, clam_chowder, eggs_benedict, sausage_and_mash, fettuccine_alfredo, pulled_pork_sandwich, pepperoni_pizza, frosted_cupcake]
+  meatball_sub: [chicken_parmigiana, teriyaki_chicken_bowl, pork_chop, beef_stew, shepherds_pie, chow_mein, loaded_nachos, french_onion_soup, clam_chowder, eggs_benedict, sausage_and_mash, fettuccine_alfredo, pulled_pork_sandwich, pepperoni_pizza, frosted_cupcake]
+  classic_omelette: [beef_burrito, steak_and_fries, teriyaki_chicken_bowl, chicken_nuggets_platter, pork_chop, beef_stew, chow_mein, french_onion_soup, clam_chowder, eggs_benedict, sausage_and_mash, fettuccine_alfredo, fish_taco_platter, pepperoni_pizza, gourmet_bacon_burger]
+  club_sandwich: [beef_burrito, steak_and_fries, teriyaki_chicken_bowl, pork_chop, sausage_and_mash, fish_taco_platter, gourmet_bacon_burger]
+  chicken_quesadilla: [beef_burrito, steak_and_fries, teriyaki_chicken_bowl, pork_chop, sausage_and_mash, fish_taco_platter, gourmet_bacon_burger]
+  beef_stir_fry: [steak_and_fries, teriyaki_chicken_bowl, chicken_nuggets_platter, beef_stew, shepherds_pie, chow_mein, french_onion_soup, clam_chowder, eggs_benedict, sausage_and_mash, fettuccine_alfredo, fish_taco_platter, pepperoni_pizza, gourmet_bacon_burger]
+  belgian_waffles: [chicken_parmigiana, pork_chop, shepherds_pie, loaded_nachos, french_onion_soup, fettuccine_alfredo, pulled_pork_sandwich, pepperoni_pizza, frosted_cupcake]
+  ramen_bowl: [beef_burrito, steak_and_fries, teriyaki_chicken_bowl, pork_chop, beef_stew, shepherds_pie, chow_mein, french_onion_soup, clam_chowder, eggs_benedict, sausage_and_mash, fettuccine_alfredo, fish_taco_platter, gourmet_bacon_burger]
+  royal_wedding_cake: [chicken_parmigiana, pork_chop, shepherds_pie, loaded_nachos, french_onion_soup, fettuccine_alfredo, pulled_pork_sandwich, pepperoni_pizza, frosted_cupcake]
+  triple_stack_burger_platter: [beef_burrito, steak_and_fries, teriyaki_chicken_bowl, pork_chop, sausage_and_mash, fish_taco_platter, gourmet_bacon_burger]
+  artisan_calzone_supreme: [chicken_parmigiana, steak_and_fries, teriyaki_chicken_bowl, chicken_nuggets_platter, pork_chop, beef_stew, shepherds_pie, chow_mein, loaded_nachos, french_onion_soup, clam_chowder, eggs_benedict, fettuccine_alfredo, pulled_pork_sandwich, fish_taco_platter, pepperoni_pizza, frosted_cupcake, gourmet_bacon_burger]
+  grand_lasagna_bolognese: [chicken_parmigiana, teriyaki_chicken_bowl, pork_chop, beef_stew, shepherds_pie, chow_mein, loaded_nachos, french_onion_soup, clam_chowder, eggs_benedict, sausage_and_mash, fettuccine_alfredo, pulled_pork_sandwich, pepperoni_pizza, frosted_cupcake]
+  ultimate_breakfast_feast: [chicken_parmigiana, beef_burrito, steak_and_fries, teriyaki_chicken_bowl, chicken_nuggets_platter, pork_chop, beef_stew, shepherds_pie, chow_mein, french_onion_soup, clam_chowder, eggs_benedict, sausage_and_mash, fettuccine_alfredo, fish_taco_platter, pepperoni_pizza, gourmet_bacon_burger]
+  full_smoked_bbq_ribs: [chicken_parmigiana, beef_burrito, steak_and_fries, teriyaki_chicken_bowl, chicken_nuggets_platter, pork_chop, beef_stew, shepherds_pie, chow_mein, loaded_nachos, french_onion_soup, clam_chowder, eggs_benedict, sausage_and_mash, pulled_pork_sandwich, fish_taco_platter, pepperoni_pizza, frosted_cupcake, gourmet_bacon_burger]
+  seafood_paella_fiesta: [chicken_parmigiana, steak_and_fries, teriyaki_chicken_bowl, chicken_nuggets_platter, beef_stew, shepherds_pie, chow_mein, french_onion_soup, clam_chowder, eggs_benedict, sausage_and_mash, fettuccine_alfredo, fish_taco_platter, pepperoni_pizza, gourmet_bacon_burger]
+  gourmet_beef_wellington: [chicken_parmigiana, beef_burrito, steak_and_fries, teriyaki_chicken_bowl, chicken_nuggets_platter, pork_chop, beef_stew, shepherds_pie, chow_mein, loaded_nachos, french_onion_soup, clam_chowder, eggs_benedict, sausage_and_mash, fettuccine_alfredo, pulled_pork_sandwich, fish_taco_platter, pepperoni_pizza, frosted_cupcake, gourmet_bacon_burger]
+  multi_tier_bento_box: [chicken_parmigiana, beef_burrito, steak_and_fries, teriyaki_chicken_bowl, chicken_nuggets_platter, pork_chop, beef_stew, shepherds_pie, chow_mein, french_onion_soup, clam_chowder, eggs_benedict, sausage_and_mash, fettuccine_alfredo, fish_taco_platter, pepperoni_pizza, gourmet_bacon_burger]
+  master_charcuterie_board: [chicken_parmigiana, steak_and_fries, teriyaki_chicken_bowl, chicken_nuggets_platter, pork_chop, beef_stew, shepherds_pie, chow_mein, loaded_nachos, french_onion_soup, clam_chowder, eggs_benedict, fettuccine_alfredo, pulled_pork_sandwich, fish_taco_platter, pepperoni_pizza, frosted_cupcake, gourmet_bacon_burger]
+  lobster_thermidor_feast: [chicken_parmigiana, steak_and_fries, teriyaki_chicken_bowl, chicken_nuggets_platter, pork_chop, beef_stew, shepherds_pie, chow_mein, loaded_nachos, french_onion_soup, clam_chowder, eggs_benedict, sausage_and_mash, fettuccine_alfredo, pulled_pork_sandwich, fish_taco_platter, pepperoni_pizza, frosted_cupcake, gourmet_bacon_burger]
+  peking_duck_banquet: [chicken_parmigiana, steak_and_fries, teriyaki_chicken_bowl, chicken_nuggets_platter, pork_chop, beef_stew, shepherds_pie, chow_mein, loaded_nachos, french_onion_soup, clam_chowder, eggs_benedict, sausage_and_mash, fettuccine_alfredo, pulled_pork_sandwich, fish_taco_platter, pepperoni_pizza, frosted_cupcake, gourmet_bacon_burger]
+  supreme_seafood_tower: [chicken_parmigiana, steak_and_fries, teriyaki_chicken_bowl, chicken_nuggets_platter, beef_stew, shepherds_pie, chow_mein, french_onion_soup, clam_chowder, eggs_benedict, sausage_and_mash, fettuccine_alfredo, fish_taco_platter, pepperoni_pizza, gourmet_bacon_burger]
+  roasted_turkey_banquet: [chicken_parmigiana, steak_and_fries, teriyaki_chicken_bowl, chicken_nuggets_platter, pork_chop, beef_stew, shepherds_pie, chow_mein, loaded_nachos, french_onion_soup, clam_chowder, eggs_benedict, sausage_and_mash, fettuccine_alfredo, pulled_pork_sandwich, fish_taco_platter, pepperoni_pizza, frosted_cupcake, gourmet_bacon_burger]
+  grand_dim_sum_platter: [chicken_parmigiana, steak_and_fries, teriyaki_chicken_bowl, chicken_nuggets_platter, beef_stew, shepherds_pie, chow_mein, french_onion_soup, clam_chowder, eggs_benedict, sausage_and_mash, fettuccine_alfredo, fish_taco_platter, pepperoni_pizza, gourmet_bacon_burger]
+quests:
+  daily_per_day: 3
+  weekly_per_week: 5
+  stamps_daily: 20
+  stamps_weekly: 60
+  free_swaps_per_day: 1

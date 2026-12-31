@@ -1,0 +1,177 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "definitions": {
+    "entry": {
+      "additionalProperties": false,
+      "properties": {
+        "colour_roles": {
+          "additionalProperties": {
+            "pattern": "^#[0-9A-Fa-f]{6}$",
+            "type": "string"
+          },
+          "type": "object"
+        },
+        "door": {
+          "description": "The front door's leaf: swings (default), slides or none.",
+          "enum": [
+            "swing",
+            "slide",
+            "none"
+          ]
+        },
+        "floor": {
+          "pattern": "^#[0-9A-Fa-f]{6}$",
+          "type": "string"
+        },
+        "floor_pattern": {
+          "description": "The game's floor tile image.",
+          "type": "string"
+        },
+        "furniture": {
+          "additionalProperties": {
+            "pattern": "^#[0-9A-Fa-f]{6}$",
+            "type": "string"
+          },
+          "description": "Furniture role colours (wood, top, upholstery, cloth...) for appliances that follow the theme.",
+          "type": "object"
+        },
+        "id": {
+          "description": "This entry's own id.",
+          "pattern": "^[a-z0-9_]{1,64}$",
+          "type": "string"
+        },
+        "kit": {
+          "description": "The game's room kit a super theme builds from.",
+          "type": "string"
+        },
+        "model": {
+          "description": "A glTF binary (.glb) under models/.",
+          "pattern": "^([a-z0-9_]+:)?models/[a-z0-9_/.-]+\\.glb$",
+          "type": "string"
+        },
+        "name": {
+          "description": "Plain text, or @key for a string in lang/.",
+          "type": "string"
+        },
+        "palette": {
+          "additionalProperties": {
+            "pattern": "^#[0-9A-Fa-f]{6}$",
+            "type": "string"
+          },
+          "type": "object"
+        },
+        "price_gems": {
+          "maximum": 100000.0,
+          "minimum": 0.0,
+          "type": "integer"
+        },
+        "rarity": {
+          "type": "string"
+        },
+        "season": {
+          "maximum": 1000.0,
+          "minimum": 1.0,
+          "type": "integer"
+        },
+        "signature_prop": {
+          "type": "string"
+        },
+        "size": {
+          "enum": [
+            "7x5",
+            "10x6",
+            "12x8",
+            "14x9",
+            "16x10",
+            "18x10",
+            "20x10"
+          ]
+        },
+        "variants": {
+          "items": {
+            "additionalProperties": false,
+            "properties": {
+              "colours": {
+                "additionalProperties": {
+                  "pattern": "^#[0-9A-Fa-f]{6}$",
+                  "type": "string"
+                },
+                "type": "object"
+              },
+              "furniture": {
+                "additionalProperties": {
+                  "pattern": "^#[0-9A-Fa-f]{6}$",
+                  "type": "string"
+                },
+                "description": "Furniture role colours of this variant; a role left out takes the theme's.",
+                "type": "object"
+              },
+              "id": {
+                "type": "string"
+              },
+              "name": {
+                "description": "Plain text, or @key for a string in lang/.",
+                "type": "string"
+              },
+              "price_gems": {
+                "maximum": 100000.0,
+                "minimum": 0.0,
+                "type": "integer"
+              }
+            },
+            "required": [
+              "id",
+              "name"
+            ],
+            "type": "object"
+          },
+          "type": "array"
+        },
+        "wall": {
+          "pattern": "^#[0-9A-Fa-f]{6}$",
+          "type": "string"
+        },
+        "wall_spans": {
+          "description": "Wall spans the super theme's kit takes, per room size.",
+          "items": {},
+          "type": "array"
+        },
+        "welcome_mat": {
+          "additionalProperties": false,
+          "description": "The welcome mat at the front door.",
+          "properties": {
+            "shape": {
+              "description": "The mat's shape (default rect).",
+              "enum": [
+                "rect",
+                "arch"
+              ]
+            },
+            "texture": {
+              "description": "The game's mat image; left out: the plain coir mat.",
+              "type": "string"
+            }
+          },
+          "type": "object"
+        }
+      },
+      "required": [
+        "id",
+        "name"
+      ],
+      "type": "object"
+    }
+  },
+  "description": "Room themes (normal and super).",
+  "oneOf": [
+    {
+      "$ref": "#/definitions/entry"
+    },
+    {
+      "items": {
+        "$ref": "#/definitions/entry"
+      },
+      "type": "array"
+    }
+  ]
+}

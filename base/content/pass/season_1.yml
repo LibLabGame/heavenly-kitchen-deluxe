@@ -1,0 +1,377 @@
+# Heavenly Kitchen base content 1.0.0, generated for modders. Do not edit: see README.md.
+id: season_1
+season: 1
+name: "Grand Opening"
+days: 28
+price_usd: 4.99
+stamps_per_tier: 75
+tiers:
+  - tier: 1
+    stamps_total: 75
+    pass:
+      id: clothes_tint_ribbon_red
+      type: clothes_tint
+      name: "Ribbon Red"
+      color: "#D9443A"
+    free:
+      id: hat_hachimaki
+      type: hat
+      name: "Hachimaki Headband"
+      hat: hachimaki
+  - tier: 2
+    stamps_total: 150
+    pass:
+      id: stamp_scissors_stamp
+      type: stamp
+      name: "Scissors Stamp"
+      color: "#2F7FD6"
+    free:
+      id: hat_bow_ribbon
+      type: hat
+      name: "Big Bow"
+      hat: bow_ribbon
+  - tier: 3
+    stamps_total: 225
+    pass:
+      id: card_back_red_carpet
+      type: card_back
+      name: "Red Carpet"
+      color: "#C0392B"
+    free:
+      id: stamp_smiley_stamp
+      type: stamp
+      name: "Smiley Stamp"
+      color: "#E07A1F"
+  - tier: 4
+    stamps_total: 300
+    pass:
+      id: hat_tint_sunset_orange
+      type: hat_tint
+      name: "Sunset Orange"
+      color: "#E0732C"
+    free:
+      id: clothes_knit_sweater
+      type: clothes
+      name: "Knit Sweater"
+      clothes: knit_sweater
+  - tier: 5
+    stamps_total: 375
+    pass:
+      id: plate_brass_plate
+      type: plate
+      name: "Brass Plate"
+      color: "#C9A24B"
+    free:
+      id: diamonds_10
+      type: diamonds
+      name: "10 Diamonds"
+      amount: 10
+  - tier: 6
+    stamps_total: 450
+    pass:
+      id: hat_tint_ribbon_red_cap
+      type: hat_tint
+      name: "Ribbon Red Cap"
+      color: "#D9443A"
+      hat: cap
+      "hatColor": 1
+    free:
+      id: clothes_tint_butter_yellow
+      type: clothes_tint
+      name: "Butter Yellow"
+      color: "#F2D36B"
+  - tier: 7
+    stamps_total: 525
+    pass:
+      id: clothes_tint_velvet_plum
+      type: clothes_tint
+      name: "Velvet Plum"
+      color: "#6D2F6E"
+    free:
+      id: hat_bucket_hat
+      type: hat
+      name: "Bucket Hat"
+      hat: bucket_hat
+  - tier: 8
+    stamps_total: 600
+    pass:
+      id: stamp_star_stamp
+      type: stamp
+      name: "Star Stamp"
+      color: "#D92B2B"
+    free:
+      id: clothes_happi_jacket
+      type: clothes
+      name: "Happi Jacket"
+      clothes: happi_jacket
+  - tier: 9
+    stamps_total: 675
+    pass:
+      id: licence_cream_licence
+      type: licence
+      name: "Cream Licence"
+      color: "#FFF6DF"
+    free:
+      id: card_back_checker_back
+      type: card_back
+      name: "Checker Back"
+      color: "#2FAE5B"
+  - tier: 10
+    stamps_total: 750
+    pass:
+      id: hat_tint_night_blue_beanie
+      type: hat_tint
+      name: "Night Blue Beanie"
+      color: "#27477C"
+      hat: beanie
+      "hatColor": 1
+    free:
+      id: diamonds_15
+      type: diamonds
+      name: "15 Diamonds"
+      amount: 15
+  - tier: 11
+    stamps_total: 825
+    pass:
+      id: card_back_confetti
+      type: card_back
+      name: "Confetti"
+      color: "#8E44AD"
+    free:
+      id: clothes_sailor_top
+      type: clothes
+      name: "Sailor Top"
+      clothes: sailor_top
+  - tier: 12
+    stamps_total: 900
+    pass:
+      id: hat_tint_midnight_blue
+      type: hat_tint
+      name: "Midnight Blue"
+      color: "#1F2F5C"
+    free:
+      id: hat_tint_cherry_red
+      type: hat_tint
+      name: "Cherry Red"
+      color: "#C0272D"
+  - tier: 13
+    stamps_total: 975
+    pass:
+      id: clothes_tint_champagne
+      type: clothes_tint
+      name: "Champagne"
+      color: "#F0DDB0"
+    free:
+      id: hat_boater
+      type: hat
+      name: "Boater Hat"
+      hat: boater
+  - tier: 14
+    stamps_total: 1050
+    pass:
+      id: stamp_fork_and_knife_stamp
+      type: stamp
+      name: "Fork and Knife Stamp"
+      color: "#2FAE5B"
+    free:
+      id: hat_sailor_cap
+      type: hat
+      name: "Sailor Cap"
+      hat: sailor_cap
+  - tier: 15
+    stamps_total: 1125
+    pass:
+      id: room_theme_opening_night
+      type: room_theme
+      name: "Opening Night"
+      wall: "#1B2C52"
+      floor: "#D9B15A"
+    free:
+      id: plate_copper_plate
+      type: plate
+      name: "Copper Plate"
+      color: "#C87A3E"
+  - tier: 16
+    stamps_total: 1200
+    pass:
+      id: plate_silver_plate
+      type: plate
+      name: "Silver Plate"
+      color: "#B9C2CC"
+    free:
+      id: diamonds_20
+      type: diamonds
+      name: "20 Diamonds"
+      amount: 20
+  - tier: 17
+    stamps_total: 1275
+    pass:
+      id: card_back_golden_scissors
+      type: card_back
+      name: "Golden Scissors"
+      color: "#D4A017"
+    free:
+      id: clothes_puffer_vest
+      type: clothes
+      name: "Puffer Vest"
+      clothes: puffer_vest
+  - tier: 18
+    stamps_total: 1350
+    pass:
+      id: licence_night_licence
+      type: licence
+      name: "Night Licence"
+      color: "#9FB3D9"
+    free:
+      id: clothes_tint_mint_cream
+      type: clothes_tint
+      name: "Mint Cream"
+      color: "#B7E3C7"
+  - tier: 19
+    stamps_total: 1425
+    pass:
+      id: clothes_tint_royal_blue
+      type: clothes_tint
+      name: "Royal Blue"
+      color: "#2F5FD6"
+    free:
+      id: clothes_kimono_robe
+      type: clothes
+      name: "Kimono Robe"
+      clothes: kimono_robe
+  - tier: 20
+    stamps_total: 1500
+    pass:
+      id: hat_tint_champagne_toque
+      type: hat_tint
+      name: "Champagne Toque"
+      color: "#F0DDB0"
+      hat: toque
+      "hatColor": 1
+    free:
+      id: diamonds_20
+      type: diamonds
+      name: "20 Diamonds"
+      amount: 20
+  - tier: 21
+    stamps_total: 1575
+    pass:
+      id: hat_tint_rose_gold
+      type: hat_tint
+      name: "Rose Gold"
+      color: "#E8A79A"
+    free:
+      id: stamp_thumbs_up_stamp
+      type: stamp
+      name: "Thumbs Up Stamp"
+      color: "#2F7FD6"
+  - tier: 22
+    stamps_total: 1650
+    pass:
+      id: stamp_crown_stamp
+      type: stamp
+      name: "Crown Stamp"
+      color: "#C9A24B"
+    free:
+      id: hat_flower_crown
+      type: hat
+      name: "Flower Crown"
+      hat: flower_crown
+  - tier: 23
+    stamps_total: 1725
+    pass:
+      id: card_back_fireworks
+      type: card_back
+      name: "Fireworks"
+      color: "#1B2C52"
+    free:
+      id: hat_pom_beanie
+      type: hat
+      name: "Pom-Pom Beanie"
+      hat: pom_beanie
+  - tier: 24
+    stamps_total: 1800
+    pass:
+      id: plate_gold_plate
+      type: plate
+      name: "Gold Plate"
+      color: "#E8C35A"
+    free:
+      id: card_back_crossed_spatulas
+      type: card_back
+      name: "Crossed Spatulas"
+      color: "#B5651D"
+  - tier: 25
+    stamps_total: 1875
+    pass:
+      id: clothes_tint_tuxedo_black
+      type: clothes_tint
+      name: "Tuxedo Black"
+      color: "#2E2E33"
+    free:
+      id: diamonds_25
+      type: diamonds
+      name: "25 Diamonds"
+      amount: 25
+  - tier: 26
+    stamps_total: 1950
+    pass:
+      id: licence_gold_licence
+      type: licence
+      name: "Gold Licence"
+      color: "#E8C35A"
+    free:
+      id: clothes_tropical_shirt
+      type: clothes
+      name: "Tropical Shirt"
+      clothes: tropical_shirt
+  - tier: 27
+    stamps_total: 2025
+    pass:
+      id: stamp_heavenly_stamp
+      type: stamp
+      name: "Heavenly Stamp"
+      color: "#6D4FD6"
+    free:
+      id: hat_tint_seafoam
+      type: hat_tint
+      name: "Seafoam"
+      color: "#6FD0C0"
+  - tier: 28
+    stamps_total: 2100
+    pass:
+      id: hat_tint_pure_white
+      type: hat_tint
+      name: "Pure White"
+      color: "#F5F5F5"
+    free:
+      id: clothes_tuxedo_jacket
+      type: clothes
+      name: "Tuxedo Jacket"
+      clothes: tuxedo_jacket
+  - tier: 29
+    stamps_total: 2175
+    pass:
+      id: hat_tint_golden_toque
+      type: hat_tint
+      name: "Golden Toque"
+      color: "#E8B82E"
+      hat: toque
+      "hatColor": 2
+    free:
+      id: diamonds_30
+      type: diamonds
+      name: "30 Diamonds"
+      amount: 30
+  - tier: 30
+    stamps_total: 2250
+    pass:
+      id: room_theme_ribbon_cutting
+      type: room_theme
+      name: "Ribbon Cutting"
+      wall: "#D9443A"
+      floor: "#F0D9B5"
+    free:
+      id: pin_grand_opening_pin
+      type: pin
+      name: "Grand Opening Pin"

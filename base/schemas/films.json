@@ -1,0 +1,81 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "definitions": {
+    "entry": {
+      "additionalProperties": false,
+      "properties": {
+        "dish": {
+          "description": "The one dish this film is for.",
+          "pattern": "^([a-z0-9_.-]+:)?[a-z0-9_/]+$",
+          "type": "string"
+        },
+        "gestures": {
+          "description": "The host's moves: joint turns over time, degrees."
+        },
+        "graphics": {
+          "description": "Titles, cards and stickers: pictures and texts in a 2098 x 1220 frame."
+        },
+        "host": {
+          "description": "The host's model, rig, parts, colours and voice."
+        },
+        "id": {
+          "description": "This entry's own id.",
+          "pattern": "^[a-z0-9_]{1,64}$",
+          "type": "string"
+        },
+        "kinds": {
+          "description": "What a step at an appliance with this process icon is: cook, chop, mix, pour."
+        },
+        "kitchen": {
+          "description": "Films in a kitchen of the game instead of the set: its room, its appliances and where the host starts, or how to plan one for each dish."
+        },
+        "looks": {
+          "description": "Several whole sets of graphics by name, for a planned kitchen: each dish is drawn in one."
+        },
+        "marks": {
+          "description": "Named places on the set, metres."
+        },
+        "max_seconds": {
+          "description": "Longer recipes play their steps faster to fit, at most twice as fast.",
+          "maximum": 600.0,
+          "minimum": 10.0,
+          "type": "number"
+        },
+        "music": {
+          "description": "A music cue.",
+          "type": "string"
+        },
+        "set": {
+          "description": "The set's model, atlas, background and light."
+        },
+        "shots": {
+          "description": "The cut, in order.",
+          "items": {},
+          "type": "array"
+        },
+        "standard": {
+          "description": "The film of every dish that has none of its own.",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "id",
+        "host",
+        "shots"
+      ],
+      "type": "object"
+    }
+  },
+  "description": "The Recipe Tutorial's cooking videos (docs/design/MODS.md, Films): who hosts them, where, and shot by shot.",
+  "oneOf": [
+    {
+      "$ref": "#/definitions/entry"
+    },
+    {
+      "items": {
+        "$ref": "#/definitions/entry"
+      },
+      "type": "array"
+    }
+  ]
+}

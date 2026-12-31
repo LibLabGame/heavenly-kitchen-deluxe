@@ -1,0 +1,94 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "definitions": {
+    "entry": {
+      "additionalProperties": false,
+      "properties": {
+        "icon": {
+          "description": "A PNG under icons/.",
+          "pattern": "^([a-z0-9_]+:)?icons/[a-z0-9_/.-]+\\.png$",
+          "type": "string"
+        },
+        "id": {
+          "description": "This entry's own id.",
+          "pattern": "^[a-z0-9_]{1,64}$",
+          "type": "string"
+        },
+        "name": {
+          "description": "Plain text, or @key for a string in lang/.",
+          "type": "string"
+        },
+        "target": {
+          "maximum": 1000000000.0,
+          "minimum": 1.0,
+          "type": "integer"
+        },
+        "text": {
+          "description": "Plain text, or @key for a string in lang/.",
+          "type": "string"
+        },
+        "trigger": {
+          "enum": [
+            "appliance_upgrades",
+            "batches_finished",
+            "cards_picked",
+            "cash_earned",
+            "challenge_days",
+            "chef_upgrades",
+            "cookoff_dish_wins",
+            "cookoff_dishes",
+            "cookoff_distinct_dishes",
+            "cookoff_minigames",
+            "cookoff_perfects",
+            "cookoff_stars",
+            "cookoff_streaks",
+            "customers_served",
+            "cuts_at_station",
+            "days_reached",
+            "full_stack_carries",
+            "great_streak",
+            "great_tips",
+            "loans_paid",
+            "orders_no_walkout_streak",
+            "perfect_tips",
+            "portions_from_batch",
+            "quick_play_shifts",
+            "second_round_served",
+            "served_over_half_patience",
+            "shifts_finished",
+            "shifts_low_walkouts",
+            "shifts_no_burn",
+            "shifts_no_trash",
+            "shifts_world_event",
+            "snacks_given",
+            "spills_mopped",
+            "stations_moved",
+            "stations_placed",
+            "timers_set",
+            "tips_earned",
+            "tips_full_stack"
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "trigger",
+        "target"
+      ],
+      "type": "object"
+    }
+  },
+  "description": "Achievements.",
+  "oneOf": [
+    {
+      "$ref": "#/definitions/entry"
+    },
+    {
+      "items": {
+        "$ref": "#/definitions/entry"
+      },
+      "type": "array"
+    }
+  ]
+}

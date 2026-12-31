@@ -1,0 +1,111 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "definitions": {
+    "entry": {
+      "additionalProperties": false,
+      "properties": {
+        "appliances": {
+          "items": {
+            "description": "An id in appliances: bare, alias:id (base:griddle) or in full.",
+            "pattern": "^([a-z0-9_.-]+:)?[a-z0-9_/]+$",
+            "type": "string"
+          },
+          "type": "array"
+        },
+        "desc": {
+          "description": "Plain text, or @key for a string in lang/.",
+          "type": "string"
+        },
+        "dishes": {
+          "items": {
+            "description": "An id in dishes: bare, alias:id (base:griddle) or in full.",
+            "pattern": "^([a-z0-9_.-]+:)?[a-z0-9_/]+$",
+            "type": "string"
+          },
+          "type": "array"
+        },
+        "emblem": {
+          "type": "string"
+        },
+        "event": {
+          "description": "An economy events.pool id: that world event runs every day of the challenge.",
+          "type": "string"
+        },
+        "family": {
+          "type": "string"
+        },
+        "goal_stars": {
+          "maximum": 5.0,
+          "minimum": 1.0,
+          "type": "integer"
+        },
+        "id": {
+          "description": "This entry's own id.",
+          "pattern": "^[a-z0-9_]{1,64}$",
+          "type": "string"
+        },
+        "modifiers": {
+          "additionalProperties": false,
+          "properties": {
+            "auto_reveal_orders": {},
+            "ban_stations": {},
+            "base_patience_mult": {},
+            "bill_mult": {},
+            "burn_time_mult": {},
+            "daily_card_auto": {},
+            "daily_card_hidden": {},
+            "extra_items_per_round": {},
+            "force_debuff": {},
+            "hint_ordered_priority": {},
+            "lock_layout_after_day": {},
+            "lock_stat": {},
+            "max_service_counters": {},
+            "oil_slow_seconds_mult": {},
+            "oil_spawn_mult": {},
+            "order_visible_per_extra_item": {},
+            "order_visible_seconds": {},
+            "patience_bars_hidden": {},
+            "patience_decay_mult": {},
+            "progress_bars_hidden": {},
+            "reroll_disabled": {},
+            "rounds_weights": {},
+            "second_round_chance": {},
+            "service_mode": {},
+            "snack_patience_mult": {},
+            "spawn_mult": {},
+            "stack_order_flips_daily": {},
+            "starting_kitchen_counters": {},
+            "time_scale": {},
+            "tip_mult": {},
+            "tip_tiers_paid": {},
+            "upgrade_cost_mult": {}
+          },
+          "type": "object"
+        },
+        "name": {
+          "description": "Plain text, or @key for a string in lang/.",
+          "type": "string"
+        },
+        "reward": {}
+      },
+      "required": [
+        "id",
+        "name",
+        "modifiers"
+      ],
+      "type": "object"
+    }
+  },
+  "description": "Weekly Challenge pins (modifier sets).",
+  "oneOf": [
+    {
+      "$ref": "#/definitions/entry"
+    },
+    {
+      "items": {
+        "$ref": "#/definitions/entry"
+      },
+      "type": "array"
+    }
+  ]
+}

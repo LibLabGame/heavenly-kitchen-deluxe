@@ -1,0 +1,2581 @@
+# Heavenly Kitchen base content 1.0.0, generated for modders. Do not edit: see README.md.
+- id: garden_rammy
+  standard: true
+  music: mus_market
+  max_seconds: 600
+  kitchen:
+    walk: 0.62
+    show: kitchen_counter
+    extras: [service_counter, trash_can]
+    card: step
+    card_cue: sfx_card_deal
+    card_across: [-1400, 0]
+    themes: [classic_diner, cozy_bistro, fresh_market, seaside_shack, neon_night, garden_terrace, alpine_lodge, candy_parlor, desert_cantina, harvest_barn, jungle_hut, royal_tea_room, space_station, noodle_bar, midnight_jazz]
+    dish_themes:
+      spaghetti_bolognese: rustic_trattoria
+      margherita_pizza: rustic_trattoria
+      grand_lasagna_bolognese: rustic_trattoria
+      fettuccine_alfredo: rustic_trattoria
+      artisan_calzone_supreme: midnight_jazz
+      pepperoni_pizza: classic_diner
+      classic_cheeseburger: classic_diner
+      hot_dog: classic_diner
+      ramen_bowl: japanese_ryokan
+      multi_tier_bento_box: japanese_ryokan
+      teriyaki_chicken_bowl: noodle_bar
+      beef_stir_fry: noodle_bar
+      peking_duck_banquet: traditional_chinese
+      grand_dim_sum_platter: traditional_chinese
+      chow_mein: traditional_chinese
+      beef_tacos: mexican_hacienda
+      chicken_quesadilla: mexican_hacienda
+      fish_taco_platter: mexican_hacienda
+      beef_burrito: desert_cantina
+      loaded_nachos: desert_cantina
+      nacho_basket: desert_cantina
+      french_onion_soup: parisian_bistro
+      lobster_thermidor_feast: parisian_bistro
+      classic_omelette: parisian_bistro
+      eggs_benedict: parisian_bistro
+      seafood_paella_fiesta: andalusian_tapas
+      master_charcuterie_board: andalusian_tapas
+      gourmet_bacon_burger: diner_1950s
+      triple_stack_burger_platter: diner_1950s
+      pancakes: diner_1950s
+      crispy_fries: diner_1950s
+      vanilla_soft_serve: diner_1950s
+      fountain_soda: diner_1950s
+      fish_and_chips: seaside_shack
+      clam_chowder: seaside_shack
+      supreme_seafood_tower: seaside_shack
+      baked_salmon: seaside_shack
+      full_smoked_bbq_ribs: harvest_barn
+      pulled_pork_sandwich: harvest_barn
+      roasted_turkey_banquet: harvest_barn
+      corn_on_the_cob: harvest_barn
+      royal_wedding_cake: royal_tea_room
+      gourmet_beef_wellington: royal_tea_room
+      iced_raspberry_tea: royal_tea_room
+      frosted_cupcake: candy_parlor
+      strawberry_soft_serve: candy_parlor
+      plain_sponge_cake: candy_parlor
+      sausage_and_mash: alpine_lodge
+      beef_stew: alpine_lodge
+      belgian_waffles: alpine_lodge
+      iced_lemon_tea: thai_lanna
+      fruit_bowl: thai_lanna
+      iced_peach_tea: moroccan
+  host:
+    name: "film.host"
+    model: "models/characters/film_host.glb"
+    rig: rig_rat
+    parts: [animal_rat, face_eyes_rat, face_mouth_rat, hair_rat, hat_rat, clothes_rat]
+    colours:
+      hair: "#F6CD58"
+      hair_shade: "#E2B03E"
+      cloth_main: "#FFFFFF"
+      cloth_light: "#ECEEF4"
+      cloth_dark: "#2B3350"
+      hat: "#FFFFFF"
+      accent: "#D63C36"
+      white: "#FFFFFF"
+    voice: sfx_talk_bright
+    voice_pitch: 3
+    voice_spread: 3.5
+    syllable: 0.068
+    talk_mouths: [laugh, o, grin, neutral]
+  kinds:
+    whisk: mix
+    blender: mix
+    soda: pour
+    coffee: pour
+    teapot: pour
+    soft_serve: pour
+  looks:
+    marker:
+      title:
+        in: 0.38
+        out: 0.28
+        turn: -3
+        layers:
+          - image: "textures/film/swash_big.png"
+            at: [1049, 768]
+            size: [1560, 224]
+            enter: wipe
+            slice: [110, 60, 150, 60]
+            hugs: 70
+            align: left
+            delay: 0.12
+          - text: "{dish}"
+            style: title
+            colour: "#FFFFFF"
+            outline: "#1A1024"
+            outline_width: 14
+            text_size: 186
+            at: [1069, 742]
+            size: [1560, 210]
+            align: left
+            delay: 0.2
+          - text: "film.title_small"
+            style: title
+            colour: "#FFFFFF"
+            outline: "#1A1024"
+            outline_width: 7
+            text_size: 92
+            at: [1069, 594]
+            size: [1560, 110]
+            align: left
+          - image: "textures/film/mark_sparkle.png"
+            at: [1800, 540]
+            size: [128, 159]
+            enter: pop
+            boil: 3
+            pulse: 0.05
+            delay: 0.55
+          - image: "textures/film/mark_sparkle.png"
+            at: [1908, 680]
+            size: [75, 94]
+            enter: pop
+            boil: 3
+            pulse: 0.05
+            delay: 0.68
+          - image: "textures/film/mark_sparkle.png"
+            at: [196, 820]
+            size: [93, 116]
+            enter: pop
+            boil: 3
+            pulse: 0.05
+            delay: 0.62
+      look_here:
+        in: 0.3
+        out: 0.2
+        layers:
+          - image: "textures/film/mark_look_here.png"
+            at: [0, -60]
+            size: [586, 248]
+            enter: pop
+            boil: 2.2
+      makes:
+        in: 0.3
+        out: 0.22
+        turn: -4
+        layers:
+          - image: "textures/film/swash.png"
+            at: [0, 22]
+            size: [600, 119]
+            enter: wipe
+            slice: [90, 40, 130, 40]
+            hugs: 34
+          - text: "film.makes"
+            style: title
+            colour: "#FFFFFF"
+            outline: "#1A1024"
+            outline_width: 8
+            text_size: 104
+            at: [0, 0]
+            size: [820, 150]
+            delay: 0.1
+      callout_left:
+        in: 0.34
+        out: 0.24
+        turn: 2
+        layers:
+          - image: "textures/film/mark_ring.png"
+            at: [0, 0]
+            size: [305, 271]
+            enter: sweep
+            starts: 128
+            boil: 2
+          - image: "textures/film/mark_arrow.png"
+            at: [-220, -133]
+            size: [230, 132]
+            enter: wipe
+            turn: -19
+            delay: 0.22
+            boil: 2
+          - image: "textures/film/swash.png"
+            at: [-520, -268]
+            size: [560, 119]
+            enter: wipe
+            slice: [90, 40, 130, 40]
+            hugs: 34
+            align: right
+            delay: 0.42
+          - text: "{item}"
+            style: title
+            colour: "#FFFFFF"
+            outline: "#1A1024"
+            outline_width: 8
+            text_size: 108
+            at: [-520, -290]
+            size: [560, 150]
+            align: right
+            delay: 0.34
+      callout_right:
+        in: 0.34
+        out: 0.24
+        turn: -2
+        layers:
+          - image: "textures/film/mark_ring.png"
+            at: [0, 0]
+            size: [305, 271]
+            enter: sweep
+            starts: 128
+            boil: 2
+          - image: "textures/film/mark_arrow.png"
+            at: [220, -133]
+            size: [-230, 132]
+            enter: wipe
+            turn: 19
+            delay: 0.22
+            boil: 2
+          - image: "textures/film/swash.png"
+            at: [520, -268]
+            size: [560, 119]
+            enter: wipe
+            slice: [90, 40, 130, 40]
+            hugs: 34
+            align: left
+            delay: 0.42
+          - text: "{item}"
+            style: title
+            colour: "#FFFFFF"
+            outline: "#1A1024"
+            outline_width: 8
+            text_size: 108
+            at: [520, -290]
+            size: [560, 150]
+            align: left
+            delay: 0.34
+      step_cook:
+        in: 0.34
+        out: 0.24
+        turn: -5
+        layers:
+          - image: "textures/film/swash.png"
+            at: [1740, 388]
+            size: [480, 119]
+            enter: wipe
+            slice: [90, 40, 130, 40]
+            hugs: 34
+            delay: 0.16
+          - text: "film.step"
+            style: title
+            colour: "#FFFFFF"
+            outline: "#1A1024"
+            outline_width: 7
+            text_size: 88
+            at: [1740, 246]
+            size: [480, 110]
+          - text: "film.do_cook"
+            style: title
+            colour: "#FFFFFF"
+            outline: "#1A1024"
+            outline_width: 11
+            text_size: 150
+            at: [1740, 364]
+            size: [480, 190]
+            delay: 0.1
+      step_chop:
+        in: 0.34
+        out: 0.24
+        turn: -5
+        layers:
+          - image: "textures/film/swash.png"
+            at: [1740, 388]
+            size: [480, 119]
+            enter: wipe
+            slice: [90, 40, 130, 40]
+            hugs: 34
+            delay: 0.16
+          - text: "film.step"
+            style: title
+            colour: "#FFFFFF"
+            outline: "#1A1024"
+            outline_width: 7
+            text_size: 88
+            at: [1740, 246]
+            size: [480, 110]
+          - text: "film.do_chop"
+            style: title
+            colour: "#FFFFFF"
+            outline: "#1A1024"
+            outline_width: 11
+            text_size: 150
+            at: [1740, 364]
+            size: [480, 190]
+            delay: 0.1
+      step_mix:
+        in: 0.34
+        out: 0.24
+        turn: -5
+        layers:
+          - image: "textures/film/swash.png"
+            at: [1740, 388]
+            size: [480, 119]
+            enter: wipe
+            slice: [90, 40, 130, 40]
+            hugs: 34
+            delay: 0.16
+          - text: "film.step"
+            style: title
+            colour: "#FFFFFF"
+            outline: "#1A1024"
+            outline_width: 7
+            text_size: 88
+            at: [1740, 246]
+            size: [480, 110]
+          - text: "film.do_mix"
+            style: title
+            colour: "#FFFFFF"
+            outline: "#1A1024"
+            outline_width: 11
+            text_size: 150
+            at: [1740, 364]
+            size: [480, 190]
+            delay: 0.1
+      step_pour:
+        in: 0.34
+        out: 0.24
+        turn: -5
+        layers:
+          - image: "textures/film/swash.png"
+            at: [1740, 388]
+            size: [480, 119]
+            enter: wipe
+            slice: [90, 40, 130, 40]
+            hugs: 34
+            delay: 0.16
+          - text: "film.step"
+            style: title
+            colour: "#FFFFFF"
+            outline: "#1A1024"
+            outline_width: 7
+            text_size: 88
+            at: [1740, 246]
+            size: [480, 110]
+          - text: "film.do_pour"
+            style: title
+            colour: "#FFFFFF"
+            outline: "#1A1024"
+            outline_width: 11
+            text_size: 150
+            at: [1740, 364]
+            size: [480, 190]
+            delay: 0.1
+      step_assemble:
+        in: 0.34
+        out: 0.24
+        turn: -5
+        layers:
+          - image: "textures/film/swash.png"
+            at: [1740, 388]
+            size: [480, 119]
+            enter: wipe
+            slice: [90, 40, 130, 40]
+            hugs: 34
+            delay: 0.16
+          - text: "film.step"
+            style: title
+            colour: "#FFFFFF"
+            outline: "#1A1024"
+            outline_width: 7
+            text_size: 88
+            at: [1740, 246]
+            size: [480, 110]
+          - text: "film.do_assemble"
+            style: title
+            colour: "#FFFFFF"
+            outline: "#1A1024"
+            outline_width: 11
+            text_size: 150
+            at: [1740, 364]
+            size: [480, 190]
+            delay: 0.1
+      done_left:
+        in: 0.24
+        out: 0.2
+        layers:
+          - image: "textures/film/mark_tick.png"
+            at: [-78, 106]
+            size: [204, 183]
+            enter: wipe
+            boil: 2
+      busy_cook_left:
+        in: 0.3
+        out: 0.22
+        layers:
+          - image: "textures/film/mark_steam.png"
+            at: [120, -120]
+            size: [170, 156]
+            enter: rise
+            every: 1.1
+            boil: 3
+          - image: "textures/film/mark_clock.png"
+            at: [-66, 116]
+            size: [170, 166]
+            enter: pop
+            boil: 1.5
+            delay: 0.15
+          - image: "textures/film/mark_clock_hand.png"
+            at: [-66, 116]
+            size: [35, 100]
+            enter: pop
+            spin: 300
+            delay: 0.15
+      done_right:
+        in: 0.24
+        out: 0.2
+        layers:
+          - image: "textures/film/mark_tick.png"
+            at: [78, 106]
+            size: [204, 183]
+            enter: wipe
+            boil: 2
+      busy_cook_right:
+        in: 0.3
+        out: 0.22
+        layers:
+          - image: "textures/film/mark_steam.png"
+            at: [-120, -120]
+            size: [170, 156]
+            enter: rise
+            every: 1.1
+            boil: 3
+          - image: "textures/film/mark_clock.png"
+            at: [66, 116]
+            size: [170, 166]
+            enter: pop
+            boil: 1.5
+            delay: 0.15
+          - image: "textures/film/mark_clock_hand.png"
+            at: [66, 116]
+            size: [35, 100]
+            enter: pop
+            spin: 300
+            delay: 0.15
+      busy_mix:
+        in: 0.45
+        out: 0.25
+        layers:
+          - image: "textures/film/mark_stir.png"
+            at: [0, -10]
+            size: [440, 350]
+            enter: sweep
+            starts: 148
+            every: 1.15
+            boil: 1.5
+      busy_chop_left:
+        in: 0.12
+        out: 0.1
+        layers:
+          - image: "textures/film/mark_cuts.png"
+            at: [-150, -80]
+            size: [189, 133]
+            enter: wipe
+            every: 0.42
+            boil: 4
+      busy_chop_right:
+        in: 0.12
+        out: 0.1
+        layers:
+          - image: "textures/film/mark_cuts.png"
+            at: [150, -80]
+            size: [189, 133]
+            enter: wipe
+            every: 0.42
+            boil: 4
+      busy_pour:
+        in: 0.16
+        out: 0.14
+        layers:
+          - image: "textures/film/mark_pop.png"
+            at: [0, -170]
+            size: [275, 118]
+            enter: pop
+            every: 0.6
+            boil: 3
+      busy_assemble:
+        in: 0.16
+        out: 0.14
+        layers:
+          - image: "textures/film/mark_pop.png"
+            at: [0, -170]
+            size: [275, 118]
+            enter: pop
+            every: 0.6
+            boil: 3
+      end_card:
+        in: 0.42
+        out: 0.25
+        layers:
+          - box: true
+            colour: "#180C22"
+            opacity: 0.74
+            at: [1049, 610]
+            size: [2400, 1500]
+            enter: fade
+          - image: "ui/art/fx_parcel_glow.png"
+            at: [1049, 500]
+            size: [1750, 1750]
+            enter: pop
+            colour: "#FFD773"
+            opacity: 0.8
+            delay: 0.1
+          - image: "ui/art/fx_parcel_rays.png"
+            at: [1049, 500]
+            size: [2700, 2700]
+            enter: pop
+            colour: "#FFE08A"
+            opacity: 0.62
+            spin: 9
+            delay: 0.1
+          - image: "textures/film/swash_big.png"
+            at: [1049, 922]
+            size: [600, 224]
+            enter: wipe
+            slice: [110, 60, 150, 60]
+            hugs: 60
+            delay: 0.45
+          - text: "{dish}"
+            style: title
+            colour: "#FFFFFF"
+            outline: "#1A1024"
+            outline_width: 13
+            text_size: 168
+            at: [1049, 900]
+            size: [1700, 200]
+            delay: 0.55
+          - image: "{dish}"
+            at: [1049, 450]
+            size: [900, 900]
+            enter: pop
+            turn: -3
+            pulse: 0.012
+            delay: 0.25
+          - image: "textures/film/mark_sparkle.png"
+            at: [410, 280]
+            size: [150, 187]
+            enter: pop
+            boil: 3
+            pulse: 0.05
+            delay: 0.6
+          - image: "textures/film/mark_sparkle.png"
+            at: [1690, 230]
+            size: [108, 135]
+            enter: pop
+            boil: 3
+            pulse: 0.05
+            delay: 0.72
+          - image: "textures/film/mark_sparkle.png"
+            at: [1760, 660]
+            size: [158, 196]
+            enter: pop
+            boil: 3
+            pulse: 0.05
+            delay: 0.66
+          - image: "textures/film/mark_sparkle.png"
+            at: [330, 700]
+            size: [90, 112]
+            enter: pop
+            boil: 3
+            pulse: 0.05
+            delay: 0.8
+    paper:
+      title:
+        in: 0.36
+        out: 0.26
+        turn: -2
+        layers:
+          - image: "textures/film/paper_red.png"
+            at: [1049, 742]
+            size: [1700, 320]
+            enter: left
+            slice: [190, 140, 190, 100]
+            hugs: 90
+            boil: 0.45
+            align: left
+            hugs_text: "{dish}"
+          - text: "{dish}"
+            style: title
+            colour: "#FFFCF3"
+            text_size: 176
+            at: [1049, 748]
+            size: [1520, 210]
+            boil: 0.45
+            align: left
+            enter: left
+          - image: "textures/film/paper_yellow.png"
+            at: [1069, 568]
+            size: [1600, 171]
+            enter: drop
+            slice: [60, 60, 60, 60]
+            hugs: 60
+            boil: 0.45
+            align: left
+            hugs_text: "film.title_small"
+            turn: -1
+            delay: 0.22
+          - text: "film.title_small"
+            style: title
+            colour: "#2A1A4A"
+            text_size: 88
+            at: [1069, 566]
+            size: [1480, 110]
+            boil: 0.45
+            align: left
+            turn: -1
+            delay: 0.22
+      look_here:
+        in: 0.3
+        out: 0.2
+        layers:
+          - image: "textures/film/paper_scraps.png"
+            at: [0, -40]
+            size: [620, 290]
+            enter: pop
+            boil: 2.2
+      makes:
+        in: 0.3
+        out: 0.22
+        turn: -4
+        layers:
+          - image: "textures/film/paper_yellow.png"
+            at: [0, 0]
+            size: [700, 171]
+            enter: pop
+            slice: [60, 60, 60, 60]
+            hugs: 64
+            boil: 0.45
+          - text: "film.makes"
+            style: title
+            colour: "#2A1A4A"
+            text_size: 104
+            at: [0, -2]
+            size: [620, 150]
+            boil: 0.45
+            enter: pop
+      busy_mix:
+        in: 0.45
+        out: 0.25
+        layers:
+          - image: "textures/film/paper_stir.png"
+            at: [0, -10]
+            size: [480, 390]
+            enter: sweep
+            starts: 148
+            every: 1.15
+            boil: 1.5
+      end_card:
+        in: 0.42
+        out: 0.25
+        layers:
+          - box: true
+            colour: "#180C22"
+            opacity: 0.74
+            at: [1049, 610]
+            size: [2400, 1500]
+            enter: fade
+          - image: "ui/art/fx_parcel_glow.png"
+            at: [1049, 500]
+            size: [1750, 1750]
+            enter: pop
+            colour: "#FFD773"
+            opacity: 0.8
+            delay: 0.1
+          - image: "ui/art/fx_parcel_rays.png"
+            at: [1049, 500]
+            size: [2700, 2700]
+            enter: pop
+            colour: "#FFE08A"
+            opacity: 0.62
+            spin: 9
+            delay: 0.1
+          - image: "{dish}"
+            at: [1049, 450]
+            size: [900, 900]
+            enter: pop
+            turn: -3
+            pulse: 0.012
+            delay: 0.25
+          - image: "textures/film/paper_red.png"
+            at: [1049, 922]
+            size: [1000, 320]
+            enter: drop
+            slice: [190, 140, 190, 100]
+            hugs: 96
+            boil: 0.45
+            delay: 0.45
+          - text: "{dish}"
+            style: title
+            colour: "#FFFCF3"
+            text_size: 164
+            at: [1049, 928]
+            size: [1560, 200]
+            boil: 0.45
+            delay: 0.45
+            enter: drop
+      callout_left:
+        in: 0.34
+        out: 0.24
+        turn: -2
+        layers:
+          - image: "textures/film/paper_arrow.png"
+            at: [-193, -126]
+            size: [270, 197]
+            enter: pop
+            delay: 0.2
+            boil: 1.6
+            pulse: 0.035
+          - image: "textures/film/paper_label.png"
+            at: [-520, -236]
+            size: [700, 206]
+            enter: drop
+            slice: [150, 120, 60, 60]
+            hugs: 70
+            boil: 0.45
+            delay: 0.1
+          - text: "{item}"
+            style: title
+            colour: "#2A1A4A"
+            text_size: 92
+            at: [-520, -226]
+            size: [500, 130]
+            boil: 0.45
+            delay: 0.1
+            enter: drop
+          - image: "{item}"
+            at: [-520, -420]
+            size: [270, 270]
+            enter: pop
+            turn: -5
+            delay: 0.3
+            boil: 1
+      busy_chop_left:
+        in: 0.12
+        out: 0.1
+        layers:
+          - image: "textures/film/paper_cuts.png"
+            at: [-160, -80]
+            size: [240, 200]
+            enter: pop
+            every: 0.42
+            boil: 4
+      done_left:
+        in: 0.26
+        out: 0.2
+        layers:
+          - image: "textures/film/paper_tick.png"
+            at: [-78, 110]
+            size: [207, 198]
+            enter: pop
+            boil: 1.5
+      busy_cook_left:
+        in: 0.3
+        out: 0.22
+        layers:
+          - image: "textures/film/paper_clock.png"
+            at: [-66, 116]
+            size: [184, 186]
+            enter: pop
+            boil: 1.5
+          - image: "textures/film/paper_clock_hand.png"
+            at: [-66, 114]
+            size: [32, 90]
+            enter: pop
+            spin: 300
+            delay: 0.1
+      callout_right:
+        in: 0.34
+        out: 0.24
+        turn: 2
+        layers:
+          - image: "textures/film/paper_arrow.png"
+            at: [193, -126]
+            size: [-270, 197]
+            enter: pop
+            delay: 0.2
+            boil: 1.6
+            pulse: 0.035
+          - image: "textures/film/paper_label.png"
+            at: [520, -236]
+            size: [700, 206]
+            enter: drop
+            slice: [150, 120, 60, 60]
+            hugs: 70
+            boil: 0.45
+            delay: 0.1
+          - text: "{item}"
+            style: title
+            colour: "#2A1A4A"
+            text_size: 92
+            at: [520, -226]
+            size: [500, 130]
+            boil: 0.45
+            delay: 0.1
+            enter: drop
+          - image: "{item}"
+            at: [520, -420]
+            size: [270, 270]
+            enter: pop
+            turn: 5
+            delay: 0.3
+            boil: 1
+      busy_chop_right:
+        in: 0.12
+        out: 0.1
+        layers:
+          - image: "textures/film/paper_cuts.png"
+            at: [160, -80]
+            size: [240, 200]
+            enter: pop
+            every: 0.42
+            boil: 4
+      done_right:
+        in: 0.26
+        out: 0.2
+        layers:
+          - image: "textures/film/paper_tick.png"
+            at: [78, 110]
+            size: [207, 198]
+            enter: pop
+            boil: 1.5
+      busy_cook_right:
+        in: 0.3
+        out: 0.22
+        layers:
+          - image: "textures/film/paper_clock.png"
+            at: [66, 116]
+            size: [184, 186]
+            enter: pop
+            boil: 1.5
+          - image: "textures/film/paper_clock_hand.png"
+            at: [66, 114]
+            size: [32, 90]
+            enter: pop
+            spin: 300
+            delay: 0.1
+      busy_pour:
+        in: 0.16
+        out: 0.14
+        layers:
+          - image: "textures/film/paper_scraps.png"
+            at: [0, -180]
+            size: [430, 201]
+            enter: pop
+            every: 0.6
+            boil: 3
+      busy_assemble:
+        in: 0.16
+        out: 0.14
+        layers:
+          - image: "textures/film/paper_scraps.png"
+            at: [0, -180]
+            size: [430, 201]
+            enter: pop
+            every: 0.6
+            boil: 3
+      step_cook:
+        in: 0.34
+        out: 0.24
+        turn: -4
+        layers:
+          - image: "textures/film/paper_teal.png"
+            at: [1740, 392]
+            size: [640, 266]
+            enter: drop
+            slice: [170, 130, 170, 90]
+            hugs: 84
+            boil: 0.45
+            hugs_text: "film.do_cook"
+          - text: "film.do_cook"
+            style: title
+            colour: "#FFFCF3"
+            text_size: 146
+            at: [1740, 398]
+            size: [470, 190]
+            boil: 0.45
+            enter: drop
+          - image: "textures/film/paper_yellow.png"
+            at: [1740, 232]
+            size: [480, 171]
+            enter: drop
+            slice: [60, 60, 60, 60]
+            hugs: 50
+            boil: 0.45
+            hugs_text: "film.step"
+            turn: 3
+            delay: 0.18
+          - text: "film.step"
+            style: title
+            colour: "#2A1A4A"
+            text_size: 84
+            at: [1740, 229]
+            size: [440, 110]
+            boil: 0.45
+            turn: 3
+            delay: 0.18
+            enter: drop
+      step_chop:
+        in: 0.34
+        out: 0.24
+        turn: -4
+        layers:
+          - image: "textures/film/paper_teal.png"
+            at: [1740, 392]
+            size: [640, 266]
+            enter: drop
+            slice: [170, 130, 170, 90]
+            hugs: 84
+            boil: 0.45
+            hugs_text: "film.do_chop"
+          - text: "film.do_chop"
+            style: title
+            colour: "#FFFCF3"
+            text_size: 146
+            at: [1740, 398]
+            size: [470, 190]
+            boil: 0.45
+            enter: drop
+          - image: "textures/film/paper_yellow.png"
+            at: [1740, 232]
+            size: [480, 171]
+            enter: drop
+            slice: [60, 60, 60, 60]
+            hugs: 50
+            boil: 0.45
+            hugs_text: "film.step"
+            turn: 3
+            delay: 0.18
+          - text: "film.step"
+            style: title
+            colour: "#2A1A4A"
+            text_size: 84
+            at: [1740, 229]
+            size: [440, 110]
+            boil: 0.45
+            turn: 3
+            delay: 0.18
+            enter: drop
+      step_mix:
+        in: 0.34
+        out: 0.24
+        turn: -4
+        layers:
+          - image: "textures/film/paper_teal.png"
+            at: [1740, 392]
+            size: [640, 266]
+            enter: drop
+            slice: [170, 130, 170, 90]
+            hugs: 84
+            boil: 0.45
+            hugs_text: "film.do_mix"
+          - text: "film.do_mix"
+            style: title
+            colour: "#FFFCF3"
+            text_size: 146
+            at: [1740, 398]
+            size: [470, 190]
+            boil: 0.45
+            enter: drop
+          - image: "textures/film/paper_yellow.png"
+            at: [1740, 232]
+            size: [480, 171]
+            enter: drop
+            slice: [60, 60, 60, 60]
+            hugs: 50
+            boil: 0.45
+            hugs_text: "film.step"
+            turn: 3
+            delay: 0.18
+          - text: "film.step"
+            style: title
+            colour: "#2A1A4A"
+            text_size: 84
+            at: [1740, 229]
+            size: [440, 110]
+            boil: 0.45
+            turn: 3
+            delay: 0.18
+            enter: drop
+      step_pour:
+        in: 0.34
+        out: 0.24
+        turn: -4
+        layers:
+          - image: "textures/film/paper_teal.png"
+            at: [1740, 392]
+            size: [640, 266]
+            enter: drop
+            slice: [170, 130, 170, 90]
+            hugs: 84
+            boil: 0.45
+            hugs_text: "film.do_pour"
+          - text: "film.do_pour"
+            style: title
+            colour: "#FFFCF3"
+            text_size: 146
+            at: [1740, 398]
+            size: [470, 190]
+            boil: 0.45
+            enter: drop
+          - image: "textures/film/paper_yellow.png"
+            at: [1740, 232]
+            size: [480, 171]
+            enter: drop
+            slice: [60, 60, 60, 60]
+            hugs: 50
+            boil: 0.45
+            hugs_text: "film.step"
+            turn: 3
+            delay: 0.18
+          - text: "film.step"
+            style: title
+            colour: "#2A1A4A"
+            text_size: 84
+            at: [1740, 229]
+            size: [440, 110]
+            boil: 0.45
+            turn: 3
+            delay: 0.18
+            enter: drop
+      step_assemble:
+        in: 0.34
+        out: 0.24
+        turn: -4
+        layers:
+          - image: "textures/film/paper_teal.png"
+            at: [1740, 392]
+            size: [640, 266]
+            enter: drop
+            slice: [170, 130, 170, 90]
+            hugs: 84
+            boil: 0.45
+            hugs_text: "film.do_assemble"
+          - text: "film.do_assemble"
+            style: title
+            colour: "#FFFCF3"
+            text_size: 146
+            at: [1740, 398]
+            size: [470, 190]
+            boil: 0.45
+            enter: drop
+          - image: "textures/film/paper_yellow.png"
+            at: [1740, 232]
+            size: [480, 171]
+            enter: drop
+            slice: [60, 60, 60, 60]
+            hugs: 50
+            boil: 0.45
+            hugs_text: "film.step"
+            turn: 3
+            delay: 0.18
+          - text: "film.step"
+            style: title
+            colour: "#2A1A4A"
+            text_size: 84
+            at: [1740, 229]
+            size: [440, 110]
+            boil: 0.45
+            turn: 3
+            delay: 0.18
+            enter: drop
+    type:
+      title:
+        in: 0.34
+        out: 0.24
+        turn: -1.2
+        layers:
+          - image: "textures/film/type_band.png"
+            at: [1049, 738]
+            size: [2360, 284]
+            enter: wipe
+          - text: "film.title_small"
+            style: title
+            colour: "#FFC928"
+            text_size: 78
+            at: [1069, 658]
+            size: [1720, 100]
+            align: left
+            enter: left
+            delay: 0.18
+          - text: "{dish}"
+            style: title
+            colour: "#FFFFFF"
+            text_size: 160
+            at: [929, 763]
+            size: [1440, 190]
+            align: left
+            enter: left
+            delay: 0.26
+          - image: "{dish}"
+            at: [1800, 694]
+            size: [390, 390]
+            enter: pop
+            turn: 4
+            delay: 0.36
+      look_here:
+        in: 0.26
+        out: 0.18
+        layers:
+          - image: "textures/film/type_burst.png"
+            at: [0, -40]
+            size: [640, 300]
+            enter: pop
+            pulse: 0.05
+      makes:
+        in: 0.28
+        out: 0.2
+        turn: -3
+        layers:
+          - image: "textures/film/type_tag.png"
+            at: [0, 0]
+            size: [760, 190]
+            enter: wipe
+            slice: [90, 40, 90, 50]
+            hugs: 76
+          - text: "film.makes"
+            style: title
+            colour: "#FFFFFF"
+            text_size: 104
+            at: [0, -6]
+            size: [620, 150]
+            delay: 0.12
+      busy_mix:
+        in: 0.3
+        out: 0.2
+        layers:
+          - image: "textures/film/type_stir.png"
+            at: [0, -10]
+            size: [480, 390]
+            enter: pop
+            spin: 200
+      busy_pour:
+        in: 0.16
+        out: 0.14
+        layers:
+          - image: "textures/film/type_burst.png"
+            at: [0, -180]
+            size: [430, 202]
+            enter: pop
+            every: 0.6
+      end_card:
+        in: 0.42
+        out: 0.25
+        layers:
+          - box: true
+            colour: "#180C22"
+            opacity: 0.74
+            at: [1049, 610]
+            size: [2400, 1500]
+            enter: fade
+          - image: "ui/art/fx_parcel_glow.png"
+            at: [1049, 500]
+            size: [1750, 1750]
+            enter: pop
+            colour: "#FFD773"
+            opacity: 0.8
+            delay: 0.1
+          - image: "ui/art/fx_parcel_rays.png"
+            at: [1049, 500]
+            size: [2700, 2700]
+            enter: pop
+            colour: "#FFE08A"
+            opacity: 0.62
+            spin: 9
+            delay: 0.1
+          - image: "textures/film/type_band.png"
+            at: [1049, 934]
+            size: [2360, 340]
+            enter: wipe
+            delay: 0.4
+          - text: "{dish}"
+            style: title
+            colour: "#FFFFFF"
+            text_size: 180
+            at: [1049, 928]
+            size: [1800, 210]
+            delay: 0.55
+            enter: rise
+          - image: "{dish}"
+            at: [1049, 450]
+            size: [900, 900]
+            enter: pop
+            turn: -3
+            pulse: 0.012
+            delay: 0.25
+      busy_assemble:
+        in: 0.16
+        out: 0.14
+        layers:
+          - image: "textures/film/type_burst.png"
+            at: [0, -180]
+            size: [430, 202]
+            enter: pop
+            every: 0.6
+      callout_left:
+        in: 0.28
+        out: 0.2
+        layers:
+          - text: "{item}"
+            style: title
+            colour: "#E23B39"
+            outline: "#1A1024"
+            outline_width: 9
+            text_size: 116
+            at: [-520, -462]
+            size: [560, 150]
+            delay: 0.3
+            enter: rise
+          - text: "{item}"
+            style: title
+            colour: "#FFC928"
+            outline: "#1A1024"
+            outline_width: 9
+            text_size: 116
+            at: [-520, -364]
+            size: [560, 150]
+            delay: 0.22
+            enter: rise
+          - text: "{item}"
+            style: title
+            colour: "#FFFFFF"
+            outline: "#1A1024"
+            outline_width: 9
+            text_size: 116
+            at: [-520, -262]
+            size: [560, 150]
+            delay: 0.14
+          - image: "textures/film/type_arrow.png"
+            at: [-173, -111]
+            size: [270, 200]
+            enter: pop
+            delay: 0.05
+            pulse: 0.06
+      busy_chop_left:
+        in: 0.12
+        out: 0.1
+        layers:
+          - image: "textures/film/type_cuts.png"
+            at: [-160, -80]
+            size: [260, 210]
+            enter: pop
+            every: 0.42
+      done_left:
+        in: 0.22
+        out: 0.18
+        layers:
+          - image: "textures/film/type_tick.png"
+            at: [-78, 108]
+            size: [216, 189]
+            enter: pop
+      busy_cook_left:
+        in: 0.26
+        out: 0.2
+        layers:
+          - image: "textures/film/type_clock.png"
+            at: [-66, 116]
+            size: [184, 184]
+            enter: pop
+          - image: "textures/film/type_clock_hand.png"
+            at: [-66, 116]
+            size: [32, 96]
+            enter: pop
+            spin: 300
+            delay: 0.1
+      step_cook_left:
+        in: 0.32
+        out: 0.24
+        motion: left
+        pivot: [0, 610]
+        layers:
+          - image: "textures/film/type_panel.png"
+            at: [400, 610]
+            size: [800, 1300]
+            enter: none
+          - text: "{n}"
+            style: title
+            colour: "#FFC928"
+            text_size: 430
+            at: [330, 370]
+            size: [440, 460]
+            delay: 0.18
+          - text: "film.do_cook"
+            style: title
+            colour: "#FFFFFF"
+            text_size: 140
+            at: [320, 690]
+            size: [440, 190]
+            delay: 0.28
+      step_chop_left:
+        in: 0.32
+        out: 0.24
+        motion: left
+        pivot: [0, 610]
+        layers:
+          - image: "textures/film/type_panel.png"
+            at: [400, 610]
+            size: [800, 1300]
+            enter: none
+          - text: "{n}"
+            style: title
+            colour: "#FFC928"
+            text_size: 430
+            at: [330, 370]
+            size: [440, 460]
+            delay: 0.18
+          - text: "film.do_chop"
+            style: title
+            colour: "#FFFFFF"
+            text_size: 140
+            at: [320, 690]
+            size: [440, 190]
+            delay: 0.28
+      step_mix_left:
+        in: 0.32
+        out: 0.24
+        motion: left
+        pivot: [0, 610]
+        layers:
+          - image: "textures/film/type_panel.png"
+            at: [400, 610]
+            size: [800, 1300]
+            enter: none
+          - text: "{n}"
+            style: title
+            colour: "#FFC928"
+            text_size: 430
+            at: [330, 370]
+            size: [440, 460]
+            delay: 0.18
+          - text: "film.do_mix"
+            style: title
+            colour: "#FFFFFF"
+            text_size: 140
+            at: [320, 690]
+            size: [440, 190]
+            delay: 0.28
+      step_pour_left:
+        in: 0.32
+        out: 0.24
+        motion: left
+        pivot: [0, 610]
+        layers:
+          - image: "textures/film/type_panel.png"
+            at: [400, 610]
+            size: [800, 1300]
+            enter: none
+          - text: "{n}"
+            style: title
+            colour: "#FFC928"
+            text_size: 430
+            at: [330, 370]
+            size: [440, 460]
+            delay: 0.18
+          - text: "film.do_pour"
+            style: title
+            colour: "#FFFFFF"
+            text_size: 140
+            at: [320, 690]
+            size: [440, 190]
+            delay: 0.28
+      step_assemble_left:
+        in: 0.32
+        out: 0.24
+        motion: left
+        pivot: [0, 610]
+        layers:
+          - image: "textures/film/type_panel.png"
+            at: [400, 610]
+            size: [800, 1300]
+            enter: none
+          - text: "{n}"
+            style: title
+            colour: "#FFC928"
+            text_size: 430
+            at: [330, 370]
+            size: [440, 460]
+            delay: 0.18
+          - text: "film.do_assemble"
+            style: title
+            colour: "#FFFFFF"
+            text_size: 140
+            at: [320, 690]
+            size: [440, 190]
+            delay: 0.28
+      callout_right:
+        in: 0.28
+        out: 0.2
+        layers:
+          - text: "{item}"
+            style: title
+            colour: "#E23B39"
+            outline: "#1A1024"
+            outline_width: 9
+            text_size: 116
+            at: [520, -462]
+            size: [560, 150]
+            delay: 0.3
+            enter: rise
+          - text: "{item}"
+            style: title
+            colour: "#FFC928"
+            outline: "#1A1024"
+            outline_width: 9
+            text_size: 116
+            at: [520, -364]
+            size: [560, 150]
+            delay: 0.22
+            enter: rise
+          - text: "{item}"
+            style: title
+            colour: "#FFFFFF"
+            outline: "#1A1024"
+            outline_width: 9
+            text_size: 116
+            at: [520, -262]
+            size: [560, 150]
+            delay: 0.14
+          - image: "textures/film/type_arrow.png"
+            at: [173, -111]
+            size: [-270, 200]
+            enter: pop
+            delay: 0.05
+            pulse: 0.06
+      busy_chop_right:
+        in: 0.12
+        out: 0.1
+        layers:
+          - image: "textures/film/type_cuts.png"
+            at: [160, -80]
+            size: [260, 210]
+            enter: pop
+            every: 0.42
+      done_right:
+        in: 0.22
+        out: 0.18
+        layers:
+          - image: "textures/film/type_tick.png"
+            at: [78, 108]
+            size: [216, 189]
+            enter: pop
+      busy_cook_right:
+        in: 0.26
+        out: 0.2
+        layers:
+          - image: "textures/film/type_clock.png"
+            at: [66, 116]
+            size: [184, 184]
+            enter: pop
+          - image: "textures/film/type_clock_hand.png"
+            at: [66, 116]
+            size: [32, 96]
+            enter: pop
+            spin: 300
+            delay: 0.1
+      step_cook_right:
+        in: 0.32
+        out: 0.24
+        motion: right
+        pivot: [2098, 610]
+        layers:
+          - image: "textures/film/type_panel.png"
+            at: [1698, 610]
+            size: [-800, 1300]
+            enter: none
+          - text: "{n}"
+            style: title
+            colour: "#FFC928"
+            text_size: 430
+            at: [1768, 370]
+            size: [440, 460]
+            delay: 0.18
+          - text: "film.do_cook"
+            style: title
+            colour: "#FFFFFF"
+            text_size: 140
+            at: [1778, 690]
+            size: [440, 190]
+            delay: 0.28
+      step_chop_right:
+        in: 0.32
+        out: 0.24
+        motion: right
+        pivot: [2098, 610]
+        layers:
+          - image: "textures/film/type_panel.png"
+            at: [1698, 610]
+            size: [-800, 1300]
+            enter: none
+          - text: "{n}"
+            style: title
+            colour: "#FFC928"
+            text_size: 430
+            at: [1768, 370]
+            size: [440, 460]
+            delay: 0.18
+          - text: "film.do_chop"
+            style: title
+            colour: "#FFFFFF"
+            text_size: 140
+            at: [1778, 690]
+            size: [440, 190]
+            delay: 0.28
+      step_mix_right:
+        in: 0.32
+        out: 0.24
+        motion: right
+        pivot: [2098, 610]
+        layers:
+          - image: "textures/film/type_panel.png"
+            at: [1698, 610]
+            size: [-800, 1300]
+            enter: none
+          - text: "{n}"
+            style: title
+            colour: "#FFC928"
+            text_size: 430
+            at: [1768, 370]
+            size: [440, 460]
+            delay: 0.18
+          - text: "film.do_mix"
+            style: title
+            colour: "#FFFFFF"
+            text_size: 140
+            at: [1778, 690]
+            size: [440, 190]
+            delay: 0.28
+      step_pour_right:
+        in: 0.32
+        out: 0.24
+        motion: right
+        pivot: [2098, 610]
+        layers:
+          - image: "textures/film/type_panel.png"
+            at: [1698, 610]
+            size: [-800, 1300]
+            enter: none
+          - text: "{n}"
+            style: title
+            colour: "#FFC928"
+            text_size: 430
+            at: [1768, 370]
+            size: [440, 460]
+            delay: 0.18
+          - text: "film.do_pour"
+            style: title
+            colour: "#FFFFFF"
+            text_size: 140
+            at: [1778, 690]
+            size: [440, 190]
+            delay: 0.28
+      step_assemble_right:
+        in: 0.32
+        out: 0.24
+        motion: right
+        pivot: [2098, 610]
+        layers:
+          - image: "textures/film/type_panel.png"
+            at: [1698, 610]
+            size: [-800, 1300]
+            enter: none
+          - text: "{n}"
+            style: title
+            colour: "#FFC928"
+            text_size: 430
+            at: [1768, 370]
+            size: [440, 460]
+            delay: 0.18
+          - text: "film.do_assemble"
+            style: title
+            colour: "#FFFFFF"
+            text_size: 140
+            at: [1778, 690]
+            size: [440, 190]
+            delay: 0.28
+  shots:
+    - id: opening
+      chapter: "film.chapter_intro"
+      seconds: 0.1
+      rest: 0
+      views:
+        - frame: show
+          yaw: -22
+          tilt: 34
+          away: 3.3
+        - frame: show
+          yaw: 24
+          tilt: 30
+          away: 3.0
+        - frame: show
+          yaw: 0
+          tilt: 60
+          away: 3.8
+        - frame: show
+          yaw: -8
+          tilt: 20
+          away: 2.6
+    - id: title_card
+      seconds: 2.8
+      rest: 0
+      cues:
+        - cue: sfx_celebrity_sparkle
+          at: 0.3
+      say:
+        - text: ["film.cold_1", "film.cold_2", "film.cold_3"]
+          from: 0.25
+      views:
+        - frame: show
+          yaw: 8
+          tilt: 26
+          away: 2.3
+          ease: 3.4
+        - frame: show
+          yaw: -10
+          tilt: 36
+          away: 2.5
+          ease: 3.4
+        - frame: show
+          yaw: 0
+          tilt: 28
+          away: 2.2
+          ease: 3.4
+        - frame: show
+          yaw: 20
+          tilt: 40
+          away: 3.1
+          ease: 3.4
+    - id: hello
+      seconds: 5.4
+      rest: 0
+      say:
+        - text: ["film.hello_1", "film.hello_2", "film.hello_3"]
+          from: 0.15
+      kitchen:
+        - do: look
+          t: 0
+          value: 6
+        - do: wave
+          t: 0.9
+          value: 2.8
+      views:
+        - frame: host
+          yaw: 0
+          tilt: 24
+          away: 5.5
+          ease: 1.7
+          window: [-0.5, 0.5, 0.0, 0.72]
+        - frame: host
+          yaw: 20
+          tilt: 18
+          away: 4.4
+          ease: 1.7
+          window: [-0.7, 0.1, 0.0, 0.72]
+        - frame: host
+          yaw: 6
+          tilt: 32
+          away: 6.2
+          ease: 1.7
+          window: [-0.5, 0.5, 0.0, 0.72]
+        - frame: host
+          yaw: -20
+          tilt: 30
+          away: 4.6
+          ease: 1.7
+          window: [-0.1, 0.7, 0.0, 0.72]
+      overlays:
+        - graphic: look_here
+          joint: head
+          from: 0.5
+          to: 5.0
+        - graphic: title
+          from: 1.2
+          to: 5.15
+          cue: sfx_film_whoosh
+    - id: take_front
+      each: beat
+      beats: [take]
+      chapter: "film.step"
+      seconds: 4.2
+      rest: 0.7
+      kitchen:
+        - do: look
+          t: 0.05
+          value: 1.1
+        - do: beat
+          t: 0.8
+      say:
+        - text: ["film.take_1", "film.take_2", "film.take_3", "film.take_4", "film.take_5", "film.take_6"]
+          from: 0.15
+      overlays:
+        - graphic: callout
+          joint: station
+          from: 1.0
+          cue: sfx_film_whoosh
+      view:
+        frame: beat
+        yaw: 0
+        tilt: 42
+        away: 5.9
+        ease: 1.3
+    - id: take_side
+      each: beat
+      beats: [take]
+      chapter: "film.step"
+      seconds: 4.2
+      rest: 0.7
+      kitchen:
+        - do: look
+          t: 0.05
+          value: 1.1
+        - do: beat
+          t: 0.8
+      say:
+        - text: ["film.take_1", "film.take_2", "film.take_3", "film.take_4", "film.take_5", "film.take_6"]
+          from: 0.15
+      overlays:
+        - graphic: callout
+          joint: station
+          from: 1.0
+          cue: sfx_film_whoosh
+      view:
+        frame: beat
+        yaw: 13
+        tilt: 36
+        away: 5.4
+        ease: 1.3
+    - id: take_high
+      each: beat
+      beats: [take]
+      chapter: "film.step"
+      seconds: 4.2
+      rest: 0.7
+      kitchen:
+        - do: look
+          t: 0.05
+          value: 1.1
+        - do: beat
+          t: 0.8
+      say:
+        - text: ["film.take_1", "film.take_2", "film.take_3", "film.take_4", "film.take_5", "film.take_6"]
+          from: 0.15
+      overlays:
+        - graphic: callout
+          joint: station
+          from: 1.0
+          cue: sfx_film_whoosh
+      view:
+        frame: beat
+        yaw: -7
+        tilt: 51
+        away: 5.7
+        ease: 1.3
+    - id: put_front
+      each: beat
+      beats: [put]
+      when: [cook]
+      chapter: "film.step"
+      seconds: 3.2
+      rest: 0.4
+      kitchen:
+        - do: look
+          t: 0.05
+          value: 0.7
+        - do: beat
+          t: 0.4
+        - do: look
+          t: 2.0
+          value: 1.2
+      say:
+        - text: ["film.cook_1", "film.cook_2", "film.cook_3", "film.cook_4"]
+          from: 0.15
+      view:
+        frame: beat
+        yaw: 0
+        tilt: 42
+        away: 5.4
+        ease: 2.0
+    - id: put_low
+      each: beat
+      beats: [put]
+      when: [cook]
+      chapter: "film.step"
+      seconds: 3.2
+      rest: 0.4
+      kitchen:
+        - do: look
+          t: 0.05
+          value: 0.7
+        - do: beat
+          t: 0.4
+        - do: look
+          t: 2.0
+          value: 1.2
+      say:
+        - text: ["film.cook_1", "film.cook_2", "film.cook_3", "film.cook_4"]
+          from: 0.15
+      view:
+        frame: beat
+        yaw: -11
+        tilt: 33
+        away: 5.0
+        ease: 2.0
+    - id: put_board
+      each: beat
+      beats: [put]
+      when: [chop]
+      chapter: "film.step"
+      seconds: 3.0
+      rest: 0.4
+      kitchen:
+        - do: look
+          t: 0.05
+          value: 0.7
+        - do: beat
+          t: 0.4
+        - do: look
+          t: 2.0
+          value: 1.2
+      say:
+        - text: ["film.put_1", "film.put_2", "film.put_3", "film.put_4"]
+          from: 0.15
+      view:
+        frame: beat
+        yaw: 8
+        tilt: 44
+        away: 5.2
+        ease: 1.8
+    - id: put_bowl
+      each: beat
+      beats: [put]
+      when: [mix]
+      chapter: "film.step"
+      seconds: 3.0
+      rest: 0.4
+      kitchen:
+        - do: look
+          t: 0.05
+          value: 0.7
+        - do: beat
+          t: 0.4
+        - do: look
+          t: 2.0
+          value: 1.2
+      say:
+        - text: ["film.put_1", "film.put_3", "film.put_4"]
+          from: 0.15
+      view:
+        frame: beat
+        yaw: 8
+        tilt: 44
+        away: 5.2
+        ease: 1.8
+    - id: put_cup
+      each: beat
+      beats: [put]
+      when: [pour]
+      chapter: "film.step"
+      seconds: 3.0
+      rest: 0.4
+      kitchen:
+        - do: look
+          t: 0.05
+          value: 0.7
+        - do: beat
+          t: 0.4
+        - do: look
+          t: 2.0
+          value: 1.2
+      say:
+        - text: ["film.pour_2"]
+          from: 0.15
+      view:
+        frame: beat
+        yaw: -8
+        tilt: 36
+        away: 5.0
+        ease: 1.8
+    - id: bench
+      each: beat
+      beats: [put]
+      when: [assemble]
+      chapter: "film.step"
+      seconds: 3.6
+      rest: 0.8
+      kitchen:
+        - do: look
+          t: 0.05
+          value: 0.7
+        - do: beat
+          t: 0.4
+        - do: look
+          t: 2.0
+          value: 1.2
+      say:
+        - text: ["film.bench_1", "film.bench_2", "film.bench_3"]
+          from: 0.15
+      view:
+        frame: beat
+        yaw: 5
+        tilt: 41
+        away: 5.2
+        ease: 1.8
+    - id: join_close
+      each: beat
+      beats: [join]
+      chapter: "film.step"
+      seconds: 3.6
+      rest: 1.1
+      kitchen:
+        - do: look
+          t: 0.05
+          value: 1.0
+        - do: beat
+          t: 0.6
+      say:
+        - text: ["film.join_1", "film.join_2", "film.join_3", "film.join_4"]
+          from: 0.15
+      view:
+        frame: beat
+        yaw: 7
+        tilt: 40
+        away: 4.8
+        ease: 1.8
+    - id: join_top
+      each: beat
+      beats: [join]
+      chapter: "film.step"
+      seconds: 3.6
+      rest: 1.1
+      kitchen:
+        - do: look
+          t: 0.05
+          value: 1.0
+        - do: beat
+          t: 0.6
+      say:
+        - text: ["film.join_1", "film.join_2", "film.join_3", "film.join_4"]
+          from: 0.15
+      view:
+        frame: beat
+        yaw: -6
+        tilt: 52
+        away: 4.9
+        ease: 1.8
+    - id: build_close
+      each: beat
+      beats: [build]
+      chapter: "film.step"
+      seconds: 4.0
+      rest: 1.9
+      kitchen:
+        - do: look
+          t: 0.05
+          value: 1.0
+        - do: beat
+          t: 0.6
+      say:
+        - text: ["film.assemble_1", "film.assemble_2", "film.assemble_3"]
+          from: 0.15
+      view:
+        frame: beat
+        yaw: -7
+        tilt: 38
+        away: 4.7
+        ease: 1.8
+    - id: build_food
+      each: beat
+      beats: [build]
+      chapter: "film.step"
+      seconds: 4.0
+      rest: 1.9
+      kitchen:
+        - do: look
+          t: 0.05
+          value: 1.0
+        - do: beat
+          t: 0.6
+      say:
+        - text: ["film.assemble_1", "film.assemble_2", "film.assemble_3"]
+          from: 0.15
+      view:
+        frame: beat
+        yaw: 10
+        tilt: 34
+        away: 3.9
+        ease: 1.8
+    - id: build_top
+      each: beat
+      beats: [build]
+      chapter: "film.step"
+      seconds: 4.0
+      rest: 1.9
+      kitchen:
+        - do: look
+          t: 0.05
+          value: 1.0
+        - do: beat
+          t: 0.6
+      say:
+        - text: ["film.assemble_1", "film.assemble_2", "film.assemble_3"]
+          from: 0.15
+      view:
+        frame: beat
+        yaw: 8
+        tilt: 50
+        away: 4.8
+        ease: 1.8
+    - id: wait_near
+      each: beat
+      beats: [wait]
+      when: [cook]
+      chapter: "film.step"
+      seconds: 2.6
+      rest: 0.15
+      kitchen:
+        - do: look
+          t: 0.1
+          value: 1.9
+      say:
+        - text: ["film.wait_1", "film.wait_2", "film.wait_3", "film.wait_4", "film.wait_5"]
+          from: 0.15
+      overlays:
+        - graphic: busy
+          joint: station
+          from: 0.1
+      view:
+        frame: beat
+        yaw: -9
+        tilt: 36
+        away: 4.3
+        ease: 2.2
+    - id: wait_food
+      each: beat
+      beats: [wait]
+      when: [cook]
+      chapter: "film.step"
+      seconds: 2.6
+      rest: 0.15
+      kitchen:
+        - do: look
+          t: 0.1
+          value: 1.9
+      say:
+        - text: ["film.wait_1", "film.wait_2", "film.wait_3", "film.wait_4", "film.wait_5"]
+          from: 0.15
+      overlays:
+        - graphic: busy
+          joint: station
+          from: 0.1
+      view:
+        frame: beat
+        yaw: 10
+        tilt: 38
+        away: 3.4
+        ease: 2.2
+    - id: wait_high
+      each: beat
+      beats: [wait]
+      when: [cook]
+      chapter: "film.step"
+      seconds: 2.6
+      rest: 0.15
+      kitchen:
+        - do: look
+          t: 0.1
+          value: 1.9
+      say:
+        - text: ["film.wait_1", "film.wait_2", "film.wait_3", "film.wait_4", "film.wait_5"]
+          from: 0.15
+      overlays:
+        - graphic: busy
+          joint: station
+          from: 0.1
+      view:
+        frame: beat
+        yaw: 6
+        tilt: 48
+        away: 4.5
+        ease: 2.2
+    - id: wait_near_turning
+      each: beat
+      beats: [wait]
+      when: [chop, mix, pour, assemble]
+      chapter: "film.step"
+      seconds: 2.6
+      rest: 0.15
+      kitchen:
+        - do: look
+          t: 0.1
+          value: 1.9
+      say:
+        - text: ["film.wait_1", "film.wait_2", "film.wait_4", "film.wait_5"]
+          from: 0.15
+      overlays:
+        - graphic: busy
+          joint: station
+          from: 0.1
+      view:
+        frame: beat
+        yaw: -9
+        tilt: 36
+        away: 4.3
+        ease: 2.2
+    - id: wait_food_turning
+      each: beat
+      beats: [wait]
+      when: [chop, mix, pour, assemble]
+      chapter: "film.step"
+      seconds: 2.6
+      rest: 0.15
+      kitchen:
+        - do: look
+          t: 0.1
+          value: 1.9
+      say:
+        - text: ["film.wait_1", "film.wait_2", "film.wait_4", "film.wait_5"]
+          from: 0.15
+      overlays:
+        - graphic: busy
+          joint: station
+          from: 0.1
+      view:
+        frame: beat
+        yaw: 10
+        tilt: 38
+        away: 3.4
+        ease: 2.2
+    - id: wait_high_turning
+      each: beat
+      beats: [wait]
+      when: [chop, mix, pour, assemble]
+      chapter: "film.step"
+      seconds: 2.6
+      rest: 0.15
+      kitchen:
+        - do: look
+          t: 0.1
+          value: 1.9
+      say:
+        - text: ["film.wait_1", "film.wait_2", "film.wait_4", "film.wait_5"]
+          from: 0.15
+      overlays:
+        - graphic: busy
+          joint: station
+          from: 0.1
+      view:
+        frame: beat
+        yaw: 6
+        tilt: 48
+        away: 4.5
+        ease: 2.2
+    - id: work_chop
+      each: beat
+      beats: [work]
+      when: [chop]
+      chapter: "film.step"
+      seconds: 2.6
+      rest: 0.15
+      kitchen:
+        - do: look
+          t: 0.05
+          value: 1.1
+        - do: beat
+          t: 0.1
+      say:
+        - text: ["film.chop_1", "film.chop_2", "film.chop_3", "film.chop_4"]
+          from: 0.15
+      overlays:
+        - graphic: busy
+          joint: station
+          from: 0.1
+      view:
+        frame: beat
+        yaw: -8
+        tilt: 40
+        away: 4.4
+        ease: 2.0
+    - id: work_mix
+      each: beat
+      beats: [work]
+      when: [mix]
+      chapter: "film.step"
+      seconds: 2.6
+      rest: 0.15
+      kitchen:
+        - do: look
+          t: 0.05
+          value: 1.1
+        - do: beat
+          t: 0.1
+      say:
+        - text: ["film.mix_1", "film.mix_2"]
+          from: 0.15
+      overlays:
+        - graphic: busy
+          joint: station
+          from: 0.1
+      view:
+        frame: beat
+        yaw: 8
+        tilt: 46
+        away: 4.4
+        ease: 2.0
+    - id: work_hands
+      each: beat
+      beats: [work]
+      when: [cook, pour, assemble]
+      chapter: "film.step"
+      seconds: 2.6
+      rest: 0.15
+      kitchen:
+        - do: look
+          t: 0.05
+          value: 1.1
+        - do: beat
+          t: 0.1
+      say:
+        - text: ["film.work_1", "film.work_2"]
+          from: 0.15
+      overlays:
+        - graphic: busy
+          joint: station
+          from: 0.1
+      view:
+        frame: beat
+        yaw: 8
+        tilt: 43
+        away: 4.5
+        ease: 2.0
+    - id: press_top
+      each: beat
+      beats: [press]
+      chapter: "film.step"
+      seconds: 3.0
+      rest: 0.5
+      kitchen:
+        - do: look
+          t: 0.05
+          value: 1.1
+        - do: beat
+          t: 1.0
+      say:
+        - text: ["film.pour_1"]
+          from: 0.15
+      view:
+        frame: beat
+        yaw: 8
+        tilt: 38
+        away: 5.0
+        ease: 1.8
+    - id: lift_front
+      each: beat
+      beats: [lift]
+      when: [cook, mix, pour]
+      chapter: "film.step"
+      seconds: 3.4
+      rest: 0.7
+      kitchen:
+        - do: look
+          t: 0.05
+          value: 0.9
+        - do: beat
+          t: 1.0
+        - do: look
+          t: 2.1
+          value: 1.2
+      say:
+        - text: ["film.lift_1", "film.lift_2", "film.lift_3", "film.lift_4", "film.lift_5", "film.lift_6", "film.lift_7", "film.lift_8", "film.lift_9", "film.lift_10"]
+          from: 0.15
+      overlays:
+        - graphic: done
+          joint: station
+          from: 0
+          to: 2.4
+          cue: sfx_tick
+      view:
+        frame: beat
+        yaw: 0
+        tilt: 40
+        away: 5.2
+        ease: 1.6
+    - id: lift_low
+      each: beat
+      beats: [lift]
+      when: [cook, mix, pour]
+      chapter: "film.step"
+      seconds: 3.4
+      rest: 0.7
+      kitchen:
+        - do: look
+          t: 0.05
+          value: 0.9
+        - do: beat
+          t: 1.0
+        - do: look
+          t: 2.1
+          value: 1.2
+      say:
+        - text: ["film.lift_1", "film.lift_2", "film.lift_3", "film.lift_4", "film.lift_5", "film.lift_6", "film.lift_7", "film.lift_8", "film.lift_9", "film.lift_10"]
+          from: 0.15
+      overlays:
+        - graphic: done
+          joint: station
+          from: 0
+          to: 2.4
+          cue: sfx_tick
+      view:
+        frame: beat
+        yaw: 10
+        tilt: 33
+        away: 5.0
+        ease: 1.6
+    - id: lift_front_by_hand
+      each: beat
+      beats: [lift]
+      when: [chop, assemble]
+      chapter: "film.step"
+      seconds: 3.4
+      rest: 0.7
+      kitchen:
+        - do: look
+          t: 0.05
+          value: 0.9
+        - do: beat
+          t: 1.0
+        - do: look
+          t: 2.1
+          value: 1.2
+      say:
+        - text: ["film.lift_2", "film.lift_3", "film.lift_4", "film.lift_5", "film.lift_6", "film.lift_7", "film.lift_8", "film.lift_9", "film.lift_10"]
+          from: 0.15
+      overlays:
+        - graphic: done
+          joint: station
+          from: 0
+          to: 2.4
+          cue: sfx_tick
+      view:
+        frame: beat
+        yaw: 0
+        tilt: 40
+        away: 5.2
+        ease: 1.6
+    - id: lift_low_by_hand
+      each: beat
+      beats: [lift]
+      when: [chop, assemble]
+      chapter: "film.step"
+      seconds: 3.4
+      rest: 0.7
+      kitchen:
+        - do: look
+          t: 0.05
+          value: 0.9
+        - do: beat
+          t: 1.0
+        - do: look
+          t: 2.1
+          value: 1.2
+      say:
+        - text: ["film.lift_2", "film.lift_3", "film.lift_4", "film.lift_5", "film.lift_6", "film.lift_7", "film.lift_8", "film.lift_9", "film.lift_10"]
+          from: 0.15
+      overlays:
+        - graphic: done
+          joint: station
+          from: 0
+          to: 2.4
+          cue: sfx_tick
+      view:
+        frame: beat
+        yaw: 10
+        tilt: 33
+        away: 5.0
+        ease: 1.6
+    - id: share_batch
+      each: beat
+      beats: [share]
+      chapter: "film.step"
+      seconds: 4.0
+      rest: 0.4
+      kitchen:
+        - do: beat
+          t: 0.2
+        - do: look
+          t: 1.4
+          value: 1.8
+      say:
+        - text: ["film.batch"]
+          from: 0.15
+      overlays:
+        - graphic: makes
+          at: [1590, 470]
+          from: 0.6
+          to: 3.9
+          cue: sfx_film_whoosh
+      view:
+        frame: beat
+        yaw: 7
+        tilt: 36
+        away: 5.2
+        ease: 1.8
+        window: [-0.8, 0.4, -0.5, 0.86]
+    - id: take_portion
+      each: beat
+      beats: [portion]
+      chapter: "film.step"
+      seconds: 3.0
+      rest: 0.7
+      kitchen:
+        - do: look
+          t: 0.05
+          value: 0.7
+        - do: beat
+          t: 0.6
+        - do: look
+          t: 1.7
+          value: 1.6
+      say:
+        - text: ["film.portion_1", "film.portion_2"]
+          from: 0.15
+      view:
+        frame: beat
+        yaw: -8
+        tilt: 40
+        away: 4.3
+        ease: 1.6
+    - id: ready_to_eat
+      single_portion: true
+      chapter: "film.chapter_plating"
+      seconds: 5.2
+      rest: 1.2
+      cues:
+        - cue: sfx_celebrity_sparkle
+          at: 1.6
+      say:
+        - text: ["film.plate_1", "film.plate_2", "film.plate_3"]
+          from: 0.15
+      kitchen:
+        - do: look
+          t: 0
+          value: 12
+        - do: present
+          t: 0.4
+        - do: face
+          t: 1.9
+      views:
+        - frame: host
+          yaw: 0
+          tilt: 24
+          away: 4.8
+          ease: 1.6
+          window: [-0.5, 0.5, -0.62, 0.9]
+        - frame: host
+          yaw: -16
+          tilt: 18
+          away: 4.4
+          ease: 1.6
+          window: [-0.5, 0.5, -0.62, 0.9]
+        - frame: host
+          yaw: 14
+          tilt: 32
+          away: 5.2
+          ease: 1.6
+          window: [-0.5, 0.5, -0.62, 0.9]
+        - frame: host
+          yaw: 6
+          tilt: 16
+          away: 4.2
+          ease: 1.6
+          window: [-0.5, 0.5, -0.62, 0.9]
+    - id: portion_up
+      multi_portion: true
+      chapter: "film.chapter_plating"
+      seconds: 5.6
+      rest: 1.2
+      cues:
+        - cue: sfx_celebrity_sparkle
+          at: 0.3
+      say:
+        - text: ["film.one_1", "film.one_2"]
+          from: 0.15
+      kitchen:
+        - do: look
+          t: 0
+          value: 12
+        - do: present
+          t: 0.3
+        - do: face
+          t: 1.8
+      views:
+        - frame: host
+          yaw: 0
+          tilt: 24
+          away: 4.8
+          ease: 2.4
+          window: [-0.5, 0.5, -0.62, 0.9]
+        - frame: host
+          yaw: -16
+          tilt: 18
+          away: 4.4
+          ease: 2.4
+          window: [-0.5, 0.5, -0.62, 0.9]
+        - frame: host
+          yaw: 14
+          tilt: 32
+          away: 5.2
+          ease: 2.4
+          window: [-0.5, 0.5, -0.62, 0.9]
+        - frame: host
+          yaw: 6
+          tilt: 16
+          away: 4.2
+          ease: 2.4
+          window: [-0.5, 0.5, -0.62, 0.9]
+    - id: bye
+      chapter: "film.chapter_outro"
+      seconds: 9.4
+      rest: 0
+      cues:
+        - cue: sfx_celebrity_sparkle
+          at: 5.7
+      overlays:
+        - graphic: end_card
+          from: 5.4
+          cue: sfx_film_whoosh
+      say:
+        - text: ["film.outro_1", "film.tip_1", "film.tip_2", "film.outro_2", "film.tip_3", "film.tip_4", "film.tip_5"]
+          from: 0.15
+          to: 5.4
+      kitchen:
+        - do: look
+          t: 0
+          value: 9
+        - do: wave
+          t: 0.2
+          value: 3.0
+      views:
+        - frame: host
+          yaw: -8
+          tilt: 22
+          away: 5.6
+          ease: 2.4
+          window: [-0.5, 0.5, -0.5, 0.9]
+        - frame: host
+          yaw: 4
+          tilt: 28
+          away: 7.0
+          ease: 2.4
+          window: [-0.5, 0.5, -0.5, 0.9]
+        - frame: host
+          yaw: -14
+          tilt: 26
+          away: 5.0
+          ease: 2.4
+          window: [-0.6, 0.4, -0.5, 0.9]
+        - frame: host
+          yaw: 12
+          tilt: 20
+          away: 6.4
+          ease: 2.4
+          window: [-0.4, 0.6, -0.5, 0.9]

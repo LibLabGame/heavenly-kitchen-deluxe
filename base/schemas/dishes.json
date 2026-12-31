@@ -1,0 +1,238 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "definitions": {
+    "entry": {
+      "additionalProperties": false,
+      "properties": {
+        "base_patience_s": {
+          "maximum": 600.0,
+          "minimum": 0.0,
+          "type": "number"
+        },
+        "category": {
+          "enum": [
+            "normal_starter",
+            "challenging_starter",
+            "additional_main",
+            "side",
+            "snack"
+          ]
+        },
+        "core_appliances": {
+          "description": "Filled in by hkmodc; leave it out.",
+          "items": {
+            "description": "An id in appliances: bare, alias:id (base:griddle) or in full.",
+            "pattern": "^([a-z0-9_.-]+:)?[a-z0-9_/]+$",
+            "type": "string"
+          },
+          "type": "array"
+        },
+        "final_item": {
+          "description": "The item handed over; the last step's output when left out.",
+          "pattern": "^([a-z0-9_.-]+:)?[a-z0-9_/]+$",
+          "type": "string"
+        },
+        "icon": {
+          "description": "A PNG under icons/.",
+          "pattern": "^([a-z0-9_]+:)?icons/[a-z0-9_/.-]+\\.png$",
+          "type": "string"
+        },
+        "id": {
+          "description": "This entry's own id.",
+          "pattern": "^[a-z0-9_]{1,64}$",
+          "type": "string"
+        },
+        "model": {
+          "description": "A glTF binary (.glb) under models/.",
+          "pattern": "^([a-z0-9_]+:)?models/[a-z0-9_/.-]+\\.glb$",
+          "type": "string"
+        },
+        "name": {
+          "description": "Plain text, or @key for a string in lang/.",
+          "type": "string"
+        },
+        "note": {
+          "description": "A note for the author; the game does not show it.",
+          "type": "string"
+        },
+        "patience_restore_pct": {
+          "maximum": 1000.0,
+          "minimum": 0.0,
+          "type": "number"
+        },
+        "portions": {
+          "maximum": 100.0,
+          "minimum": 1.0,
+          "type": "integer"
+        },
+        "price_diamonds": {
+          "description": "A Challenging Starter's Recipe Book price in diamonds (GDD 13.1).",
+          "maximum": 100000.0,
+          "minimum": 0.0,
+          "type": "integer"
+        },
+        "price_per_portion": {
+          "maximum": 1000000.0,
+          "minimum": 0.0,
+          "type": "integer"
+        },
+        "processing_steps": {
+          "description": "Filled in by hkmodc; leave it out.",
+          "maximum": 100.0,
+          "minimum": 0.0,
+          "type": "integer"
+        },
+        "raw_items": {
+          "description": "Filled in by hkmodc; leave it out.",
+          "items": {
+            "description": "An id in items: bare, alias:id (base:griddle) or in full.",
+            "pattern": "^([a-z0-9_.-]+:)?[a-z0-9_/]+$",
+            "type": "string"
+          },
+          "type": "array"
+        },
+        "required_stations": {
+          "description": "Filled in by hkmodc; leave it out.",
+          "items": {
+            "description": "An id in appliances: bare, alias:id (base:griddle) or in full.",
+            "pattern": "^([a-z0-9_.-]+:)?[a-z0-9_/]+$",
+            "type": "string"
+          },
+          "type": "array"
+        },
+        "shared_core_options": {
+          "items": {
+            "description": "An id in appliances: bare, alias:id (base:griddle) or in full.",
+            "pattern": "^([a-z0-9_.-]+:)?[a-z0-9_/]+$",
+            "type": "string"
+          },
+          "type": "array"
+        },
+        "steps": {
+          "items": {
+            "additionalProperties": false,
+            "properties": {
+              "finish_with_work": {
+                "description": "In an assembly of three to six ingredients, work the final join.",
+                "type": "boolean"
+              },
+              "inputs": {
+                "items": {
+                  "description": "An id in items: bare, alias:id (base:griddle) or in full.",
+                  "pattern": "^([a-z0-9_.-]+:)?[a-z0-9_/]+$",
+                  "type": "string"
+                },
+                "type": "array"
+              },
+              "loop_sound": {
+                "description": "Optional STATE loop cue override for this step.",
+                "type": "string"
+              },
+              "output": {
+                "description": "An id in items: bare, alias:id (base:griddle) or in full.",
+                "pattern": "^([a-z0-9_.-]+:)?[a-z0-9_/]+$",
+                "type": "string"
+              },
+              "process_icon": {
+                "description": "Optional recipe process chip override.",
+                "enum": [
+                  "flame",
+                  "knife",
+                  "whisk",
+                  "blender",
+                  "toast",
+                  "microwave",
+                  "press",
+                  "sauce",
+                  "piping_bag",
+                  "sparkle",
+                  "heat_waves",
+                  "soft_serve",
+                  "coffee",
+                  "soda",
+                  "teapot",
+                  "bubbles",
+                  "combine",
+                  "split",
+                  "bag",
+                  "power",
+                  "music",
+                  "tv"
+                ]
+              },
+              "ready_model": {
+                "description": "Optional model of the output while it waits in the appliance that made it (#1886).",
+                "pattern": "^([a-z0-9_]+:)?models/[a-z0-9_/.-]+\\.glb$",
+                "type": "string"
+              },
+              "seconds": {
+                "maximum": 600.0,
+                "minimum": 0.0,
+                "type": "number"
+              },
+              "served_in": {
+                "description": "The empty ware (a bowl) the chef must hold to take the output out of the appliance (#2036).",
+                "pattern": "^([a-z0-9_.-]+:)?[a-z0-9_/]+$",
+                "type": "string"
+              },
+              "station": {
+                "description": "An appliance id, or a verb: assemble, counter_cut, counter_combine.",
+                "examples": [
+                  "assemble",
+                  "counter_cut",
+                  "counter_combine",
+                  "base:griddle"
+                ],
+                "type": "string"
+              },
+              "working_model": {
+                "description": "Optional recipe-specific food model during cooking.",
+                "pattern": "^([a-z0-9_]+:)?models/[a-z0-9_/.-]+\\.glb$",
+                "type": "string"
+              },
+              "yield": {
+                "maximum": 100.0,
+                "minimum": 1.0,
+                "type": "integer"
+              }
+            },
+            "required": [
+              "station",
+              "inputs",
+              "output"
+            ],
+            "type": "object"
+          },
+          "type": "array"
+        },
+        "unlock": {
+          "type": "string"
+        },
+        "variant": {
+          "description": "Dispenser flavour this dish is (GDD 7.2).",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "category",
+        "portions",
+        "steps"
+      ],
+      "type": "object"
+    }
+  },
+  "description": "Dishes and their steps.",
+  "oneOf": [
+    {
+      "$ref": "#/definitions/entry"
+    },
+    {
+      "items": {
+        "$ref": "#/definitions/entry"
+      },
+      "type": "array"
+    }
+  ]
+}

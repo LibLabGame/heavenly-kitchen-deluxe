@@ -1,0 +1,160 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "definitions": {
+    "entry": {
+      "additionalProperties": false,
+      "properties": {
+        "binding": {
+          "description": "Audio binding type (SOUNDS.md 1.1).",
+          "enum": [
+            "event",
+            "state",
+            "ui"
+          ]
+        },
+        "bpm": {
+          "description": "Track tempo in BPM (music).",
+          "maximum": 400.0,
+          "minimum": 0.0,
+          "type": "number"
+        },
+        "bus": {
+          "description": "Music streams tracks. Music effects follow Music as one-shots or state loops.",
+          "enum": [
+            "music",
+            "music_effect",
+            "sfx",
+            "ui",
+            "world",
+            "ambience"
+          ]
+        },
+        "category": {
+          "description": "Voice budget category (SOUNDS.md 1.2.1).",
+          "enum": [
+            "ui",
+            "chef",
+            "appliance_loop",
+            "appliance_oneshot",
+            "customer",
+            "ambience",
+            "music"
+          ]
+        },
+        "cooldown": {
+          "description": "Minimum seconds between plays.",
+          "maximum": 600.0,
+          "minimum": 0.0,
+          "type": "number"
+        },
+        "energy": {
+          "description": "Service energy tag (SOUNDS.md 2.6).",
+          "enum": [
+            "any",
+            "high",
+            "low",
+            "rush",
+            "outage"
+          ]
+        },
+        "file": {
+          "description": "An Ogg Vorbis file under music/ or sounds/.",
+          "pattern": "^(music|sounds)/[a-z0-9_/.-]+\\.ogg$",
+          "type": "string"
+        },
+        "id": {
+          "description": "The cue id.",
+          "pattern": "^[a-z0-9_.]{1,64}$",
+          "type": "string"
+        },
+        "loop": {
+          "type": "boolean"
+        },
+        "max_length": {
+          "description": "Hard length budget or track length in seconds.",
+          "maximum": 3600.0,
+          "minimum": 0.01,
+          "type": "number"
+        },
+        "max_voices": {
+          "description": "Per-sound instance cap (SOUNDS.md 1.2.4).",
+          "maximum": 16.0,
+          "minimum": 1.0,
+          "type": "integer"
+        },
+        "music_in": {
+          "description": "Stinger: seconds until the next screen's music comes in at full level (SOUNDS.md 2.9).",
+          "maximum": 60.0,
+          "minimum": 0.0,
+          "type": "number"
+        },
+        "pitch": {
+          "description": "Pitch rule note.",
+          "type": "string"
+        },
+        "pitch_jitter": {
+          "description": "Random pitch spread (e.g. 0.03 for +/-3%).",
+          "maximum": 0.5,
+          "minimum": 0.0,
+          "type": "number"
+        },
+        "pitch_semitones": {
+          "description": "Base pitch offset in semitones.",
+          "maximum": 24.0,
+          "minimum": -24.0,
+          "type": "number"
+        },
+        "priority": {
+          "description": "Voice stealing priority (SOUNDS.md 1.2.2).",
+          "enum": [
+            "ambience",
+            "state_loop",
+            "appliance_done",
+            "chef_action",
+            "urgent_alert",
+            "money_ui"
+          ]
+        },
+        "prompt": {
+          "description": "Production prompt.",
+          "type": "string"
+        },
+        "seamless": {
+          "description": "Music: the file loops on its last sample, with no crossfade (SOUNDS.md 2.2.1).",
+          "type": "boolean"
+        },
+        "source": {
+          "description": "Library file origin: site, licence, files cut from (SOUNDS.md 5.6).",
+          "type": "string"
+        },
+        "variants": {
+          "description": "Variant file count (_v1.._vN).",
+          "maximum": 16.0,
+          "minimum": 1.0,
+          "type": "integer"
+        },
+        "volume": {
+          "maximum": 1.0,
+          "minimum": 0.0,
+          "type": "number"
+        }
+      },
+      "required": [
+        "file",
+        "id"
+      ],
+      "type": "object"
+    }
+  },
+  "oneOf": [
+    {
+      "$ref": "#/definitions/entry"
+    },
+    {
+      "items": {
+        "$ref": "#/definitions/entry"
+      },
+      "type": "array"
+    }
+  ]
+}

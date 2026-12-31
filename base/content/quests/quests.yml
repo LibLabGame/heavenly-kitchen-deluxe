@@ -1,0 +1,421 @@
+# Heavenly Kitchen base content 1.0.0, generated for modders. Do not edit: see README.md.
+- id: d_serve_30
+  period: daily
+  text: "Serve 30 customers"
+  target: 30
+  stat: customers_served
+  bucket: service
+- id: d_serve_50
+  period: daily
+  text: "Serve 50 customers"
+  target: 50
+  stat: customers_served
+  bucket: service
+- id: d_takeaway_or_table_20
+  period: daily
+  text: "Serve 20 orders in a row with no walkouts"
+  target: 20
+  stat: orders_no_walkout_streak
+  bucket: service
+- id: d_second_round_8
+  period: daily
+  text: "Serve 8 second-round orders"
+  target: 8
+  stat: second_round_served
+  bucket: service
+- id: d_snack_6
+  period: daily
+  text: "Hand out 6 snacks"
+  target: 6
+  stat: snacks_given
+  bucket: service
+- id: d_shift_full
+  period: daily
+  text: "Finish a full shift"
+  target: 1
+  stat: shifts_finished
+  bucket: service
+- id: d_shift_two
+  period: daily
+  text: "Finish 2 shifts"
+  target: 2
+  stat: shifts_finished
+  bucket: service
+- id: d_no_walkout_shift
+  period: daily
+  text: "Finish a shift with 2 walkouts or fewer"
+  target: 1
+  stat: shifts_low_walkouts
+  bucket: service
+- id: d_batch_5
+  period: daily
+  text: "Serve 5 portions from one batch"
+  target: 5
+  stat: portions_from_batch
+  bucket: service
+- id: d_carry_full_5
+  period: daily
+  text: "Carry a full stack 5 times"
+  target: 5
+  stat: full_stack_carries
+  bucket: service
+- id: d_hand_off_15
+  period: daily
+  text: "Serve 15 in a row at GREAT or better"
+  target: 15
+  stat: great_streak
+  bucket: service
+- id: d_serve_fast_10
+  period: daily
+  text: "Serve 10 customers at over half patience"
+  target: 10
+  stat: served_over_half_patience
+  bucket: service
+- id: d_perfect_8
+  period: daily
+  text: "Earn 8 PERFECT tips"
+  target: 8
+  stat: perfect_tips
+  bucket: skill
+- id: d_perfect_15
+  period: daily
+  text: "Earn 15 PERFECT tips"
+  target: 15
+  stat: perfect_tips
+  bucket: skill
+- id: d_great_20
+  period: daily
+  text: "Earn 20 GREAT or better tips"
+  target: 20
+  stat: great_tips
+  bucket: skill
+- id: d_earn_800
+  period: daily
+  text: "Earn $800 in shifts"
+  target: 800
+  stat: cash_earned
+  bucket: skill
+- id: d_earn_1500
+  period: daily
+  text: "Earn $1,500 in shifts"
+  target: 1500
+  stat: cash_earned
+  bucket: skill
+- id: d_tips_250
+  period: daily
+  text: "Earn $250 in tips"
+  target: 250
+  stat: tips_earned
+  bucket: skill
+- id: d_tips_500
+  period: daily
+  text: "Earn $500 in tips"
+  target: 500
+  stat: tips_earned
+  bucket: skill
+- id: d_no_burn_shift
+  period: daily
+  text: "Finish a shift without burning food"
+  target: 1
+  stat: shifts_no_burn
+  bucket: skill
+- id: d_no_trash_shift
+  period: daily
+  text: "Finish a shift without trashing food"
+  target: 1
+  stat: shifts_no_trash
+  bucket: skill
+- id: d_fast_chop_12
+  period: daily
+  text: "Finish 12 cuts at a Cutlery Station"
+  target: 12
+  stat: cuts_at_station
+  bucket: skill
+- id: d_full_tray_tip
+  period: daily
+  text: "Earn 5 tips while carrying a full stack"
+  target: 5
+  stat: tips_full_stack
+  bucket: skill
+- id: d_rain_shift
+  period: daily
+  text: "Finish a shift during a world event"
+  target: 1
+  stat: shifts_world_event
+  bucket: skill
+- id: d_upgrade_1
+  period: daily
+  text: "Upgrade an appliance"
+  target: 1
+  stat: appliance_upgrades
+  bucket: kitchen
+- id: d_upgrade_2
+  period: daily
+  text: "Upgrade 2 appliances"
+  target: 2
+  stat: appliance_upgrades
+  bucket: kitchen
+- id: d_chef_stat_1
+  period: daily
+  text: "Upgrade a chef stat"
+  target: 1
+  stat: chef_upgrades
+  bucket: kitchen
+- id: d_mop_5
+  period: daily
+  text: "Mop 5 oil spills"
+  target: 5
+  stat: spills_mopped
+  bucket: kitchen
+- id: d_mop_3
+  period: daily
+  text: "Mop 3 oil spills"
+  target: 3
+  stat: spills_mopped
+  bucket: kitchen
+- id: d_draft_card
+  period: daily
+  text: "Pick a daily card"
+  target: 1
+  stat: cards_picked
+  bucket: kitchen
+- id: d_draft_two
+  period: daily
+  text: "Pick 2 daily cards"
+  target: 2
+  stat: cards_picked
+  bucket: kitchen
+- id: d_rearrange
+  period: daily
+  text: "Move 3 stations in Planning"
+  target: 3
+  stat: stations_moved
+  bucket: kitchen
+- id: d_buy_station
+  period: daily
+  text: "Place a new station"
+  target: 1
+  stat: stations_placed
+  bucket: kitchen
+- id: d_timer_set
+  period: daily
+  text: "Set an appliance timer"
+  target: 1
+  stat: timers_set
+  bucket: kitchen
+- id: d_day_end
+  period: daily
+  text: "Reach the next day in any franchise"
+  target: 1
+  stat: days_reached
+  bucket: kitchen
+- id: d_quick_play
+  period: daily
+  text: "Finish a Quick Play shift"
+  target: 1
+  stat: quick_play_shifts
+  bucket: kitchen
+- id: d_cookoff_dish
+  period: daily
+  text: "Finish a dish in Cook-Off"
+  target: 1
+  stat: cookoff_dishes
+  bucket: kitchen
+- id: d_cookoff_new_dish
+  period: daily
+  text: "Finish 2 different dishes in Cook-Off"
+  target: 2
+  stat: cookoff_distinct_dishes
+  bucket: kitchen
+- id: d_cookoff_minigames
+  period: daily
+  text: "Finish 3 minigames in Cook-Off"
+  target: 3
+  stat: cookoff_minigames
+  bucket: service
+- id: d_cookoff_win
+  period: daily
+  text: "Win a dish in Cook-Off"
+  target: 1
+  stat: cookoff_dish_wins
+  bucket: service
+- id: d_cookoff_perfect
+  period: daily
+  text: "Get 10 PERFECT marks in Cook-Off"
+  target: 10
+  stat: cookoff_perfects
+  bucket: skill
+- id: d_cookoff_stars
+  period: daily
+  text: "Earn 3 stars total in Cook-Off"
+  target: 3
+  stat: cookoff_stars
+  bucket: skill
+- id: w_serve_250
+  period: weekly
+  text: "Serve 250 customers"
+  target: 250
+  stat: customers_served
+  bucket: service
+- id: w_serve_400
+  period: weekly
+  text: "Serve 400 customers"
+  target: 400
+  stat: customers_served
+  bucket: service
+- id: w_perfect_60
+  period: weekly
+  text: "Earn 60 PERFECT tips"
+  target: 60
+  stat: perfect_tips
+  bucket: skill
+- id: w_perfect_100
+  period: weekly
+  text: "Earn 100 PERFECT tips"
+  target: 100
+  stat: perfect_tips
+  bucket: skill
+- id: w_great_150
+  period: weekly
+  text: "Earn 150 GREAT or better tips"
+  target: 150
+  stat: great_tips
+  bucket: skill
+- id: w_earn_6000
+  period: weekly
+  text: "Earn $6,000 in shifts"
+  target: 6000
+  stat: cash_earned
+  bucket: skill
+- id: w_earn_10000
+  period: weekly
+  text: "Earn $10,000 in shifts"
+  target: 10000
+  stat: cash_earned
+  bucket: skill
+- id: w_tips_2000
+  period: weekly
+  text: "Earn $2,000 in tips"
+  target: 2000
+  stat: tips_earned
+  bucket: skill
+- id: w_shifts_8
+  period: weekly
+  text: "Finish 8 shifts"
+  target: 8
+  stat: shifts_finished
+  bucket: service
+- id: w_shifts_12
+  period: weekly
+  text: "Finish 12 shifts"
+  target: 12
+  stat: shifts_finished
+  bucket: service
+- id: w_low_walkouts_4
+  period: weekly
+  text: "Finish 4 shifts with 2 walkouts or fewer"
+  target: 4
+  stat: shifts_low_walkouts
+  bucket: service
+- id: w_no_burn_3
+  period: weekly
+  text: "Finish 3 shifts without burning food"
+  target: 3
+  stat: shifts_no_burn
+  bucket: skill
+- id: w_upgrades_6
+  period: weekly
+  text: "Upgrade appliances 6 times"
+  target: 6
+  stat: appliance_upgrades
+  bucket: kitchen
+- id: w_chef_4
+  period: weekly
+  text: "Upgrade chef stats 4 times"
+  target: 4
+  stat: chef_upgrades
+  bucket: kitchen
+- id: w_mop_25
+  period: weekly
+  text: "Mop 25 oil spills"
+  target: 25
+  stat: spills_mopped
+  bucket: kitchen
+- id: w_cards_5
+  period: weekly
+  text: "Pick 5 daily cards"
+  target: 5
+  stat: cards_picked
+  bucket: kitchen
+- id: w_second_round_40
+  period: weekly
+  text: "Serve 40 second-round orders"
+  target: 40
+  stat: second_round_served
+  bucket: service
+- id: w_snacks_30
+  period: weekly
+  text: "Hand out 30 snacks"
+  target: 30
+  stat: snacks_given
+  bucket: service
+- id: w_days_6
+  period: weekly
+  text: "Reach 6 new days"
+  target: 6
+  stat: days_reached
+  bucket: service
+- id: w_checkpoint
+  period: weekly
+  text: "Pay a loan at a star checkpoint"
+  target: 1
+  stat: loans_paid
+  bucket: kitchen
+- id: w_quick_play_4
+  period: weekly
+  text: "Finish 4 Quick Play shifts"
+  target: 4
+  stat: quick_play_shifts
+  bucket: service
+- id: w_weekly_challenge
+  period: weekly
+  text: "Play a day of a Weekly Challenge"
+  target: 1
+  stat: challenge_days
+  bucket: service
+- id: w_cuts_60
+  period: weekly
+  text: "Finish 60 cuts at a Cutlery Station"
+  target: 60
+  stat: cuts_at_station
+  bucket: kitchen
+- id: w_batches_12
+  period: weekly
+  text: "Serve 12 full batches"
+  target: 12
+  stat: batches_finished
+  bucket: kitchen
+- id: w_cookoff_dishes
+  period: weekly
+  text: "Finish 5 dishes in Cook-Off"
+  target: 5
+  stat: cookoff_dishes
+  bucket: kitchen
+- id: w_cookoff_wins
+  period: weekly
+  text: "Win 2 dishes in Cook-Off"
+  target: 2
+  stat: cookoff_dish_wins
+  bucket: service
+- id: w_cookoff_perfect
+  period: weekly
+  text: "Get 60 PERFECT marks in Cook-Off"
+  target: 60
+  stat: cookoff_perfects
+  bucket: skill
+- id: w_cookoff_streaks
+  period: weekly
+  text: "Reach a 10% streak bonus in 5 minigames"
+  target: 5
+  stat: cookoff_streaks
+  bucket: skill

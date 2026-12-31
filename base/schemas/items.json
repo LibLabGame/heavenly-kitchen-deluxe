@@ -1,0 +1,163 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "definitions": {
+    "entry": {
+      "additionalProperties": false,
+      "properties": {
+        "burnable": {
+          "additionalProperties": false,
+          "description": "It burns when left too long in a hot appliance.",
+          "properties": {
+            "burnt_model": {
+              "description": "Its burnt look; left out: its own model charred.",
+              "pattern": "^([a-z0-9_]+:)?models/[a-z0-9_/.-]+\\.glb$",
+              "type": "string"
+            }
+          },
+          "type": "object"
+        },
+        "doneness": {
+          "additionalProperties": false,
+          "description": "Its rare and well-done stages on a hot machine (GDD 9).",
+          "properties": {
+            "rare": {
+              "description": "An id in items: bare, alias:id (base:griddle) or in full.",
+              "pattern": "^([a-z0-9_.-]+:)?[a-z0-9_/]+$",
+              "type": "string"
+            },
+            "well_done": {
+              "description": "An id in items: bare, alias:id (base:griddle) or in full.",
+              "pattern": "^([a-z0-9_.-]+:)?[a-z0-9_/]+$",
+              "type": "string"
+            }
+          },
+          "required": [
+            "rare",
+            "well_done"
+          ],
+          "type": "object"
+        },
+        "floor_mess": {
+          "description": "A solid floor mess a chef picks up as this item and throws in a Trash (#1204).",
+          "enum": [
+            "poop"
+          ]
+        },
+        "icon": {
+          "description": "A PNG under icons/.",
+          "pattern": "^([a-z0-9_]+:)?icons/[a-z0-9_/.-]+\\.png$",
+          "type": "string"
+        },
+        "id": {
+          "description": "This entry's own id.",
+          "pattern": "^[a-z0-9_]{1,64}$",
+          "type": "string"
+        },
+        "kind": {
+          "enum": [
+            "raw",
+            "intermediate",
+            "dish",
+            "ware",
+            "waste"
+          ]
+        },
+        "mix": {
+          "additionalProperties": false,
+          "description": "How an appliance with `mixes: true` shows it while it works (#1199).",
+          "properties": {
+            "end_color": {
+              "description": "Its colour once it is mixed.",
+              "pattern": "^#[0-9A-Fa-f]{6}$",
+              "type": "string"
+            },
+            "model": {
+              "description": "What fills the bowl: one plain light model, coloured by the game.",
+              "pattern": "^([a-z0-9_]+:)?models/[a-z0-9_/.-]+\\.glb$",
+              "type": "string"
+            },
+            "start_color": {
+              "description": "Its colour when it goes in.",
+              "pattern": "^#[0-9A-Fa-f]{6}$",
+              "type": "string"
+            },
+            "stays": {
+              "description": "Done, the mix stays in the bowl until it is taken, for a result carried in a container of its own (#1886).",
+              "type": "boolean"
+            }
+          },
+          "required": [
+            "model",
+            "start_color",
+            "end_color"
+          ],
+          "type": "object"
+        },
+        "model": {
+          "description": "A glTF binary (.glb) under models/.",
+          "pattern": "^([a-z0-9_]+:)?models/[a-z0-9_/.-]+\\.glb$",
+          "type": "string"
+        },
+        "name": {
+          "description": "Plain text, or @key for a string in lang/.",
+          "type": "string"
+        },
+        "no_plate": {
+          "description": "Dine-In: self-contained item (e.g. cone, cup) exempt from mandatory plating (#1130).",
+          "type": "boolean"
+        },
+        "portion_model": {
+          "description": "A batch dish's one served portion, when its model has portions.",
+          "pattern": "^([a-z0-9_]+:)?models/[a-z0-9_/.-]+\\.glb$",
+          "type": "string"
+        },
+        "serving_plate": {
+          "description": "Dine-In: clean empty plate from a rack or washer (#1010).",
+          "type": "boolean"
+        },
+        "stack_layers": {
+          "description": "In an assembly, drawn with that item's layer models.",
+          "pattern": "^([a-z0-9_.-]+:)?[a-z0-9_/]+$",
+          "type": "string"
+        },
+        "table_number": {
+          "description": "Dine-In: the number this table-number item shows.",
+          "maximum": 9.0,
+          "minimum": 1.0,
+          "type": "integer"
+        },
+        "takeout_bag": {
+          "description": "A ware item that can be worked with one portion to prewrap a Takeout order.",
+          "type": "boolean"
+        },
+        "texture": {
+          "description": "Optional texture atlas PNG under textures/ (defaults to the food atlas).",
+          "pattern": "^([a-z0-9_]+:)?textures/[a-z0-9_/.-]+\\.png$",
+          "type": "string"
+        },
+        "used_plate": {
+          "description": "Dine-In: what a guest leaves on the table for a washer.",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "kind"
+      ],
+      "type": "object"
+    }
+  },
+  "description": "Raw, intermediate and dish items.",
+  "oneOf": [
+    {
+      "$ref": "#/definitions/entry"
+    },
+    {
+      "items": {
+        "$ref": "#/definitions/entry"
+      },
+      "type": "array"
+    }
+  ]
+}
