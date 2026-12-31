@@ -6,8 +6,10 @@ body:
   - type: markdown
     attributes:
       value: |
-        Thanks for making a mod! We add it to `mods.json` once we have checked it. Read
-        `docs/modding/README.md`, section 9, first. Being listed does not make a mod verified.
+        Thanks for making a mod! Submit this issue only; do not open a pull request or modify `mods.json`
+        yourself. Maintainers add accepted submissions to the list after reviewing them.
+        Read [Getting on the Marketplace](https://github.com/LibLabGame/heavenly-kitchen-deluxe/blob/main/docs/modding/README.md#getting-on-the-marketplace) first.
+        Being listed does not make a mod verified.
   - type: input
     id: repo
     attributes:

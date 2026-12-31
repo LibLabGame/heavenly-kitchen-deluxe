@@ -10,8 +10,9 @@ This is the public home for **Heavenly Kitchen Deluxe** mods, by LibLab Game. Th
 | `examples/` | An example mod project; added with the first compiler release |
 | Releases | `base.hkmod` (the official content) and `hkmodc` (the mod compiler) |
 
-**List your mod:** open an issue with the **Register a mod** template, or a pull request that adds your entry to
-`mods.json`. See [section 9 of the guide](docs/modding/README.md#9-getting-on-the-marketplace).
+**List your mod:** [open a Register a mod issue](https://github.com/LibLabGame/heavenly-kitchen-deluxe/issues/new?template=register-mod.yml).
+Do not open a pull request or edit `mods.json` yourself. Maintainers review submissions and update the list.
+See [Getting on the Marketplace](docs/modding/README.md#getting-on-the-marketplace).
 
 The mod system is in development: the compiler and the in-game Mod List are not released yet.
 
