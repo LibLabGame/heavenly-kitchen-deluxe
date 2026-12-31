@@ -1249,7 +1249,7 @@
   service_mode: both
 - id: dish_assembler
   name: "Dish Assembler"
-  behaviour: combiner
+  behaviour: assembler
   capacity: 4
   model: "models/appliances/a554_dish_assembler_l1_twin_chute.glb"
   process_icon: combine

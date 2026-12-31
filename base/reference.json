@@ -2983,7 +2983,7 @@
     "behaviour": "dining_table"
    },
    "dish_assembler": {
-    "behaviour": "combiner"
+    "behaviour": "assembler"
    },
    "dish_return_rack": {
     "behaviour": "dish_return"
@@ -4472,11 +4472,7 @@
    "traditional_chinese": {}
   }
  },
- "renamed": {
-  "advancement_combiner": "advancement_dish_assembler",
-  "combiner": "dish_assembler",
-  "combiner_contract": "dish_assembler_contract"
- },
+ "renamed": {},
  "strings": [
   "achievement.name",
   "achievement.name_10",

@@ -1,8 +1,5 @@
 # Heavenly Kitchen base content 1.0.0, generated for modders. Do not edit: see README.md.
-renamed:
-  combiner: dish_assembler
-  advancement_combiner: advancement_dish_assembler
-  combiner_contract: dish_assembler_contract
+renamed: {}
 version: 2
 shift_s: 240
 start_cash: 300

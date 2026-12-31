@@ -2852,7 +2852,7 @@
           "additionalProperties": false,
           "properties": {
             "behaviour": {
-              "const": "combiner"
+              "const": "assembler"
             },
             "capacity": {
               "description": "Items it holds at once (a trash takes everything: 1000000).",
@@ -3006,7 +3006,7 @@
                     "additionalProperties": false,
                     "properties": {
                       "auto_grab": {
-                        "description": "Combiner / Splitter: pulls eligible inputs directly from adjacent tiles without a conveyor (#1085).",
+                        "description": "Dish Assembler / Splitter: pulls eligible inputs directly from adjacent tiles without a conveyor (#1085).",
                         "type": "boolean"
                       },
                       "cost": {
@@ -3212,7 +3212,7 @@
                     "additionalProperties": false,
                     "properties": {
                       "auto_grab": {
-                        "description": "Combiner / Splitter: pulls eligible inputs directly from adjacent tiles without a conveyor (#1085).",
+                        "description": "Dish Assembler / Splitter: pulls eligible inputs directly from adjacent tiles without a conveyor (#1085).",
                         "type": "boolean"
                       },
                       "cost": {
